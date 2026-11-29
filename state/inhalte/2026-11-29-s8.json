@@ -1,0 +1,51 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-modul-kst-12",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Verein:",
+    "die Reihenfolge"
+  ],
+  "punkte": [
+    [
+      "Bereich bestimmen.",
+      "ok",
+      "§§ 14, 65 AO"
+    ],
+    [
+      "Einnahmen bis 50.000 €: keine KSt und GewSt.",
+      "ok",
+      "§ 64 Abs. 3 AO"
+    ],
+    [
+      "Erst dann Freibetrag 5.000 €.",
+      "ok",
+      "§ 24 S. 1 KStG"
+    ]
+  ],
+  "icon": "tabler:ball-football",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Klausurtipp",
+    "Verein:",
+    "die Reihenfolge",
+    "Bereich bestimmen.",
+    "§§ 14, 65 AO",
+    "Einnahmen bis 50.000 €: keine KSt und GewSt.",
+    "§ 64 Abs. 3 AO",
+    "Erst dann Freibetrag 5.000 €.",
+    "§ 24 S. 1 KStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

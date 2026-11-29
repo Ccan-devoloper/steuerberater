@@ -1,0 +1,74 @@
+{
+  "format": "wochenrueckblick",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Alle Klausuren",
+  "themaId": "wochenrueckblick-alle-2026-48",
+  "caption": "Wochenrückblick KW 48: je Klausur die Themen der Woche.\n\nKlausur 1 (AO, USt, ErbSt)\n1. Vorläufig festgesetzt wird, soweit ungewiss ist, ob die Voraussetzungen der Steuerentstehung eingetreten sind; rechtliche Zweifel genügen nur in den Katalogfällen; Umfang und Grund sind anzugeben (§ 165 Abs. 1 S. 1–3 AO). Geändert werden darf nur, soweit die Vorläufigkeit reicht (§ 165 Abs. 2 S. 1 AO); die Festsetzungsfrist endet nicht vor Ablauf eines Jahres, nachdem die Ungewissheit beseitigt ist und das Finanzamt davon weiß (§ 171 Abs. 8 S. 1 AO).\n2. Innergemeinschaftliche Lieferung: steuerfrei unter den Voraussetzungen des § 6a Abs. 1 UStG, aber nicht, wenn die Zusammenfassende Meldung fehlt oder fehlerhaft ist (§ 4 Nr. 1 Buchst. b UStG).\n\nKlausur 2 (Ertragsteuern)\n3. Organschaft: Mehrheit der Stimmrechte ununterbrochen ab Beginn des Wirtschaftsjahres der Organgesellschaft; mittelbare Beteiligungen zählen nur, wenn jede vermittelnde Beteiligung die Stimmenmehrheit gewährt (§ 14 Abs. 1 S. 1 Nr. 1 KStG). Das Einkommen der Organgesellschaft, auch ein negatives, wird dem Organträger zugerechnet (§ 14 Abs. 1 S. 1 KStG).\n4. Steuerpflichtige wirtschaftliche Geschäftsbetriebe eines gemeinnützigen Vereins: keine Körperschaft- und Gewerbesteuer, solange die Einnahmen einschließlich Umsatzsteuer insgesamt 50.000 € im Jahr nicht übersteigen (§ 64 Abs. 3 S. 1 AO).\n\nKlausur 3 (Buchführung und Bilanzwesen)\n5. Den Dividendenanspruch gegen eine Tochter-GmbH darf die Steuerbilanz erst mit dem Gewinnverwendungsbeschluss aktivieren (BFH vom 07.08.2000, GrS 2/99, BStBl II 2000, 632).\n6. Als Verbrauchsfolge erlaubt die Steuerbilanz nur Lifo, für gleichartige Vorräte und Bilanzierer nach § 5 EStG (§ 6 Abs. 1 Nr. 2a S. 1 EStG).\n\nZum Schluss: § 165 Abs. 1, 2 und § 171 Abs. 8 AO zum Markieren. Speichern für alle drei Klausuren 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#steuerrecht"
+  ],
+  "quellen": [
+    "§ 165 Abs. 1 S. 1, 3, Abs. 2 S. 1 AO",
+    "§ 171 Abs. 8 S. 1 AO",
+    "§ 4 Nr. 1 Buchst. b UStG",
+    "§ 6a Abs. 1 UStG",
+    "§ 14 Abs. 1 S. 1 Nr. 1 KStG",
+    "§ 64 Abs. 3 S. 1 AO",
+    "BFH vom 07.08.2000, GrS 2/99, BStBl II 2000, 632",
+    "§ 6 Abs. 1 Nr. 2a S. 1 EStG"
+  ],
+  "slug": "2026-11-29-b1",
+  "kurztitel": "Alle Klausuren: sechs Themen der Woche 48",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Wochenrückblick",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Wochenrückblick",
+      "text": "Wochenrückblick · Woche · kompakt · 6 Themen · + Markier-Guide §§ 165, 171 AO · NOVEMBER · 29 · KW 48",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in 3 Klausuren · Klausur 1 · AO und USt · §§ 165, 171 AO · § 6a UStG · Vorläufigkeit und EU-Lieferung · Klausur 2 · Körperschaftsteuer · § 14 KStG · § 64 AO · Organschaft und Verein · Klausur 3 · Bilanz · § 6 Abs. 1 Nr. 2a EStG · GrS 2/99 · Dividendenanspruch und Lifo · Am Ende: §§ 165, 171 AO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 1 · AO und USt · Vorläufig bei ungewissen Tatsachen, Rechtsfragen nur im Katalog; Änderung nur, soweit der Vermerk reicht. · § 165 Abs. 1 S. 1, 2, Abs. 2 S. 1 AO · Frist endet frühestens ein Jahr nach Klärung und Kenntnis. · § 171 Abs. 8 S. 1 AO · EU-Lieferung steuerfrei nur mit richtiger Zusammenfassender Meldung. · § 4 Nr. 1 Buchst. b, § 6a UStG"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 2 · Körperschaftsteuer · Organschaft: Stimmenmehrheit ab Beginn des Wirtschaftsjahres; mittelbar nur über Mehrheitsbeteiligungen. · § 14 Abs. 1 S. 1 Nr. 1 KStG · Das Einkommen der Tochter wird dem Organträger zugerechnet, auch ein Verlust. · § 14 Abs. 1 S. 1 KStG · Gemeinnütziger Verein: Geschäftsbetriebe bis 50.000 € Einnahmen ohne Körperschaftsteuer. · § 64 Abs. 3 S. 1 AO · Mehrheit?"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 3 · Bilanz · Dividende der Tochter-GmbH: steuerlich erst ab Gewinnverwendungsbeschluss aktivieren. · BFH vom 07.08.2000, GrS 2/99, BStBl II 2000, 632 · Verbrauchsfolge in der Steuerbilanz: nur Lifo, bei gleichartigen Vorräten. · § 6 Abs. 1 Nr. 2a S. 1 EStG · Welches Jahr?"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in allen 3 Klausuren · Verfahren · Ertragsteuern · Bilanz · Vorläufig nur so weit, · Stimmen ab Jahresbeginn, · Beschluss vor Forderung, · Lifo nur steuerlich. · Speichern für alle 3 Klausuren · Welche Klausur wackelt noch? · Weiterwischen: §§ 165, 171 AO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "§§ 165, 171 AO (Auszug) · nur Tatsachen · Vermerk · nur so weit · Frist + 1 Jahr · Vorbehalt der Nachprüfung: ganzer Bescheid offen · Vorläufigkeit: nur der Vermerk"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-quiz-k3-37",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: auf den",
+    "Bezug"
+  ],
+  "optionen": [
+    "auf den Beteiligungsbuchwert",
+    "auf den steuerfreien Bezug",
+    "auf die tatsächlichen Kosten"
+  ],
+  "richtig": 1,
+  "text": "5 % der steuerfreien Bezüge gelten als nicht abziehbar, egal wie hoch die Kosten wirklich sind.",
+  "norm": "§ 8b Abs. 5 S. 1, 2 KStG",
+  "pairId": "bilanz-quiz-k3-37",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Auflösung",
+    "B: auf den",
+    "Bezug",
+    "auf den Beteiligungsbuchwert",
+    "auf den steuerfreien Bezug",
+    "auf die tatsächlichen Kosten",
+    "5 % der steuerfreien Bezüge gelten als nicht abziehbar, egal wie hoch die Kosten wirklich sind.",
+    "§ 8b Abs. 5 S. 1, 2 KStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

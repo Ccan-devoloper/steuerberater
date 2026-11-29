@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Sonntag:",
+    "Woche planen"
+  ],
+  "punkte": [
+    [
+      "Feste Termine für Übungsklausuren.",
+      "ok",
+      null
+    ],
+    [
+      "Ein Tag nur zum Wiederholen.",
+      "ok",
+      null
+    ],
+    [
+      "Ein Abend ganz frei.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:calendar-repeat",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Sonntag:",
+    "Woche planen",
+    "Feste Termine für Übungsklausuren.",
+    "Ein Tag nur zum Wiederholen.",
+    "Ein Abend ganz frei."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

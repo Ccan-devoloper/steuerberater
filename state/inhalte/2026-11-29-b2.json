@@ -1,0 +1,85 @@
+{
+  "format": "pruefungsfrage",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-aufb-kst-t7-9",
+  "caption": "Prüfungsfrage Liquidation: Wie lang ist der Besteuerungszeitraum der GmbH in der Abwicklung?\n\n▸ Wird eine Kapitalgesellschaft nach der Auflösung abgewickelt, wird der im Abwicklungszeitraum erzielte Gewinn besteuert; der Besteuerungszeitraum soll drei Jahre nicht übersteigen (§ 11 Abs. 1 S. 1, 2 KStG). Gewinn = Abwicklungs-Endvermögen minus Abwicklungs-Anfangsvermögen (§ 11 Abs. 2 KStG).\n▸ Startpunkt ist das Wirtschaftsjahr der Auflösung. Wird mitten im Jahr aufgelöst, darf die GmbH für die Monate davor ein eigenes Rumpfjahr bilden; es zählt dann nicht zur Abwicklung. Im Insolvenzverfahren gibt es diese Wahl nicht (R 11 Abs. 1 S. 2–6 KStR).\n▸ Nach Ablauf der drei Jahre sind die weiteren Besteuerungszeiträume grundsätzlich auf je ein Jahr begrenzt (R 11 Abs. 1 S. 7 KStR).\n▸ Fall mit Rumpfjahr: 01–06/2026 normale Veranlagung, 07/2026–06/2029, 07/2029–06/2030, 07–09/2030. Ohne Rumpfjahr: 2026–2028, 2029, 01–09/2030.\n▸ Verluste zwischen den Zeiträumen: Verlustabzug mit Mindestbesteuerung (§ 8 Abs. 1 KStG, § 10d Abs. 2 EStG).\n\nZum Schluss: § 11 KStG und R 11 KStR zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#körperschaftsteuer"
+  ],
+  "quellen": [
+    "§ 11 Abs. 1 S. 1, 2, Abs. 2 KStG",
+    "R 11 Abs. 1 S. 2–7 KStR",
+    "§ 8 Abs. 1 KStG",
+    "§ 10d Abs. 2 EStG"
+  ],
+  "slug": "2026-11-29-b2",
+  "kurztitel": "Liquidation: Wie lang ist der Besteuerungszeitraum?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfungsfrage",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfungsfrage",
+      "text": "Prüfungsfrage · Liquidation: · wie lange? · § 11 Abs. 1 KStG · Die Frage · + Markier-Guide § 11 + R 11 KStR · JUNI · 30 · Auflösung",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Die Klausurfrage · Die Brix GmbH, Wirtschaftsjahr gleich Kalenderjahr, wird am 30.06.2026 aufgelöst. · Die Abwicklung dauert bis zum 30.09.2030. · Welche Besteuerungszeiträume gibt es? · Ich bin Oskar, Liquidator."
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Die Regeln · Besteuert wird der Gewinn des ganzen Abwicklungszeitraums. · § 11 Abs. 1 S. 1 KStG · Ein Besteuerungszeitraum soll höchstens drei Jahre dauern. · § 11 Abs. 1 S. 2 KStG · Danach grundsätzlich je ein Jahr. · R 11 Abs. 1 S. 7 KStR · Drei Jahre max."
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Rumpfjahr: ja oder nein? · Mit Rumpfjahr · Januar bis Juni 2026 normal veranlagen · R 11 Abs. 1 S. 3, 6 KStR · Abwicklung ab Juli 2026 · Ohne Rumpfjahr · Zeitraum beginnt im Januar 2026 · R 11 Abs. 1 S. 2 KStR · In der Insolvenz kein Wahlrecht · R 11 Abs. 1 S. 4 KStR · Wahlrecht!"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Lösung mit Rumpfjahr · 01–06/2026 · Rumpfjahr, normal · R 11 Abs. 1 S. 5 KStR · ab 07/2026 · drei Jahre · § 11 Abs. 1 S. 2 KStG · ab 07/2029 · ein Jahr · R 11 Abs. 1 S. 7 KStR · ab 07/2030 · Rest bis Ende 09/2030"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Jetzt du · Variante: Die Brix GmbH bildet kein Rumpfwirtschaftsjahr. · Wie sehen die Besteuerungszeiträume jetzt aus? · Rechnest du mit?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Lösung ohne Rumpfjahr · ab 01/2026 · drei Jahre bis 12/2028 · R 11 Abs. 1 S. 2 KStR · 2029 · ein Jahr · R 11 Abs. 1 S. 7 KStR · 2030 · Rest bis Ende 09/2030 · Kürzer!"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Verluste im Blick · Zwischen den Zeiträumen gilt der Verlustabzug mit Mindestbesteuerung. · § 8 Abs. 1 KStG, § 10d Abs. 2 EStG · Innerhalb eines Zeitraums wird alles saldiert. · Darum kann der Verzicht aufs Rumpfjahr im Verlustfall helfen. · Saldo zählt!"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Mit Rumpfjahr: Abwicklung ab Juli 2026 · drei Jahre, dann je ein Jahr · Auflösung bestimmt Start, · drei Jahre höchstens, · danach jährlich. · Speichern für Klausur 2 · Hättest du jedes Jahr veranlagt? · Weiterwischen: § 11 + R 11 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "§ 11 KStG Auflösung und Abwicklung (Auszug) · ein Zeitraum · Grenze · Vergleich · R 11 KStR (Auszug) · Start · Wahlrecht · nicht in der Insolvenz · danach jährlich · Daneben: § 8 Abs. 1 KStG, § 10d Abs. 2 EStG · Verlustabzug zwischen den Zeiträumen"
+    }
+  ]
+}

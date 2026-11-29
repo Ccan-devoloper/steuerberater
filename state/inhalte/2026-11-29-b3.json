@@ -1,0 +1,61 @@
+{
+  "format": "reel",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-aufb-bil-melzer-8-03",
+  "caption": "Zweifelhafte Forderung: brutto oder netto abschreiben? 📄\n\n▸ Ist eine Forderung nur teilweise einbringlich, wird sie einzeln auf den voraussichtlich eingehenden Betrag berichtigt; Grundlage ist der Nettobetrag ohne Umsatzsteuer. Steuerlich erfordert der niedrigere Teilwert eine voraussichtlich dauernde Wertminderung (§ 6 Abs. 1 Nr. 2 S. 2 EStG; handelsrechtlich § 253 Abs. 4 HGB).\n▸ Beispiel: 11.900 € brutto, 10.000 € netto, erwarteter Eingang 50 %: Einzelwertberichtigung 5.000 €. Die Umsatzsteuer von 1.900 € bleibt unverändert.\n▸ Die Umsatzsteuer wird erst berichtigt, wenn das Entgelt uneinbringlich geworden ist (§ 17 Abs. 2 Nr. 1 S. 1 UStG); geht später doch Geld ein, wird erneut berichtigt (§ 17 Abs. 2 Nr. 1 S. 2 UStG).\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§ 6 Abs. 1 Nr. 2 S. 2 EStG",
+    "§ 253 Abs. 4 HGB",
+    "§ 17 Abs. 2 Nr. 1 S. 1, 2 UStG"
+  ],
+  "slug": "2026-11-29-b3",
+  "kurztitel": "Wie werden zweifelhafte und normale Forderungen bewertet?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "merksatz",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Forderung wackelt: alles abschreiben?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die Forderung"
+    },
+    {
+      "art": "schritt",
+      "titel": "Wertberichtigung"
+    },
+    {
+      "art": "schritt",
+      "titel": "Erst bei Ausfall"
+    }
+  ],
+  "sprecher": [
+    "Kunde wackelt, also Forderung samt Umsatzsteuer abschreiben? Falsch. Wertberichtigt wird nur netto.",
+    "Fenjas Forderung: elftausendneunhundert Euro brutto, davon zehntausend netto. Sie rechnet mit der Hälfte.",
+    "Die Einzelwertberichtigung beträgt fünftausend Euro, gerechnet vom Nettobetrag. Die Umsatzsteuer bleibt stehen.",
+    "Erst wenn die Forderung uneinbringlich ist, wird auch die Umsatzsteuer berichtigt.",
+    "Merke: zweifelhaft netto abschreiben, uneinbringlich auch die Steuer."
+  ],
+  "dauerS": 33.851,
+  "tempo": 1
+}

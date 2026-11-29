@@ -1,0 +1,64 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-glossar-4",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Teilwert:",
+    "was ist das?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Was ein ",
+        null
+      ],
+      [
+        "Erwerber",
+        "a"
+      ]
+    ],
+    [
+      [
+        "des ganzen Betriebs",
+        null
+      ]
+    ],
+    [
+      [
+        "dafür ",
+        null
+      ],
+      [
+        "zahlen",
+        "b"
+      ],
+      [
+        " würde.",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 6 Abs. 1 Nr. 1 S. 3 EStG",
+  "groesse": 80,
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Merksatz",
+    "Teilwert:",
+    "was ist das?",
+    "Was ein Erwerber",
+    "des ganzen Betriebs",
+    "dafür zahlen würde.",
+    "§ 6 Abs. 1 Nr. 1 S. 3 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

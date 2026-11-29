@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-modul-ust-234",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "USt-Organschaft:",
+    "drei Kriterien"
+  ],
+  "norm": "§ 2 Abs. 2 Nr. 2 UStG",
+  "punkte": [
+    [
+      "Finanziell, wirtschaftlich und organisatorisch eingegliedert.",
+      "ok",
+      "§ 2 Abs. 2 Nr. 2 S. 1 UStG"
+    ],
+    [
+      "Innenleistungen im Inland: ein Unternehmen, nicht steuerbar.",
+      "warn",
+      "§ 2 Abs. 2 Nr. 2 S. 2, 3 UStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Norm des Tages",
+    "USt-Organschaft:",
+    "drei Kriterien",
+    "§ 2 Abs. 2 Nr. 2 UStG",
+    "Finanziell, wirtschaftlich und organisatorisch eingegliedert.",
+    "§ 2 Abs. 2 Nr. 2 S. 1 UStG",
+    "Innenleistungen im Inland: ein Unternehmen, nicht steuerbar.",
+    "§ 2 Abs. 2 Nr. 2 S. 2, 3 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
