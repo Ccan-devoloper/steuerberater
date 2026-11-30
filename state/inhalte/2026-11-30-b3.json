@@ -1,0 +1,63 @@
+{
+  "format": "reel",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-modul-ust-243",
+  "caption": "Geschäftsführung für die eigene OHG gegen feste Vergütung: steuerbar oder nicht? 💼\n\n▸ Gesellschafter können Leistungen als Gesellschafterbeitrag erbringen, die durch die Beteiligung am Gewinn und Verlust abgegolten werden – dann nicht steuerbar (A 1.6 Abs. 3 UStAE).\n▸ Gegen Sonderentgelt liegt ein Leistungsaustausch vor. Auf die Bezeichnung (z. B. Gewinnvorab) kommt es nicht an; wird die Vergütung bei der Gesellschaft als Aufwand behandelt, spricht das für ein Sonderentgelt (A 1.6 Abs. 4 UStAE).\n▸ Handelt der Gesellschafter dabei selbständig, ist die Leistung steuerbar (§ 1 Abs. 1 Nr. 1, § 2 Abs. 1 UStG).\n▸ Das bloße Halten der Beteiligung ist keine unternehmerische Tätigkeit (A 2.3 Abs. 2 UStAE).\n\nRechnung: 4.000 € netto × 19 % = 760 € Umsatzsteuer je Monat (§ 12 Abs. 1 UStG).\n\nSpeichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umsatzsteuer"
+  ],
+  "quellen": [
+    "A 1.6 Abs. 3, 4 UStAE",
+    "A 2.3 Abs. 2 UStAE",
+    "§ 1 Abs. 1 Nr. 1 UStG",
+    "§ 2 Abs. 1 UStG",
+    "§ 12 Abs. 1 UStG"
+  ],
+  "slug": "2026-11-30-b3",
+  "kurztitel": "Gesellschafter und Gesellschaft: Beteiligung, Leistungsaustausch und Sonderentgelt",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "rechnung",
+  "hookStil": "knall",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "4.000 € für die Geschäftsführung"
+    },
+    {
+      "art": "schritt",
+      "titel": "Der Fall"
+    },
+    {
+      "art": "schritt",
+      "titel": "Sonderentgelt"
+    },
+    {
+      "art": "schritt",
+      "titel": "Gegenprobe"
+    }
+  ],
+  "sprecher": [
+    "Viertausend Euro im Monat für die Geschäftsführung der eigenen OHG. Nicht steuerbar? Falsch.",
+    "Jule bekommt viertausend Euro netto, fest und auch in Verlustjahren. Die OHG bucht das als Aufwand.",
+    "Das ist ein Sonderentgelt. Jule handelt selbständig, also steuerbar. Neunzehn Prozent: siebenhundertsechzig Euro Umsatzsteuer im Monat.",
+    "Bekäme sie nur einen höheren Gewinnanteil, wäre das ein Gesellschafterbeitrag, nicht steuerbar.",
+    "Merke: Feste Vergütung als Aufwand ist Entgelt. Gewinnanteil nicht."
+  ],
+  "dauerS": 38.283,
+  "tempo": 1
+}

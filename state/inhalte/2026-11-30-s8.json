@@ -1,0 +1,43 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-glossar-6",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Wertaufhellung:",
+    "zählt es noch?"
+  ],
+  "punkte": [
+    [
+      "Ursache vor dem Stichtag: berücksichtigen.",
+      "ok",
+      "§ 252 Abs. 1 Nr. 4 HGB"
+    ],
+    [
+      "Ursache danach: bleibt draußen.",
+      "nein",
+      null
+    ]
+  ],
+  "icon": "tabler:bulb",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Klausurtipp",
+    "Wertaufhellung:",
+    "zählt es noch?",
+    "Ursache vor dem Stichtag: berücksichtigen.",
+    "§ 252 Abs. 1 Nr. 4 HGB",
+    "Ursache danach: bleibt draußen."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

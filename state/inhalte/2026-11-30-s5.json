@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-9",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: nicht",
+    "steuerbar"
+  ],
+  "optionen": [
+    "Steuerbar und steuerpflichtig",
+    "Nicht steuerbar, Erwerber tritt an die Stelle",
+    "Steuerbar, aber steuerfrei"
+  ],
+  "richtig": 1,
+  "text": "Geschäftsveräußerung im Ganzen an einen Unternehmer für dessen Unternehmen.",
+  "norm": "§ 1 Abs. 1a UStG",
+  "pairId": "ust-quiz-ust-9",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Auflösung",
+    "B: nicht",
+    "steuerbar",
+    "Steuerbar und steuerpflichtig",
+    "Nicht steuerbar, Erwerber tritt an die Stelle",
+    "Steuerbar, aber steuerfrei",
+    "Geschäftsveräußerung im Ganzen an einen Unternehmer für dessen Unternehmen.",
+    "§ 1 Abs. 1a UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

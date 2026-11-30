@@ -1,0 +1,63 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-modul-ao-384",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Wann darf",
+    "vollstreckt werden?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Fällig",
+        "a"
+      ],
+      [
+        ",",
+        null
+      ]
+    ],
+    [
+      [
+        "Leistungsgebot",
+        "b"
+      ],
+      [
+        ",",
+        null
+      ]
+    ],
+    [
+      [
+        "eine Woche",
+        "c"
+      ],
+      [
+        " warten.",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 254 Abs. 1 S. 1 AO",
+  "sichtbareTexte": [
+    "Abgabenordnung",
+    "Merksatz",
+    "Wann darf",
+    "vollstreckt werden?",
+    "Fällig,",
+    "Leistungsgebot,",
+    "eine Woche warten.",
+    "§ 254 Abs. 1 S. 1 AO"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

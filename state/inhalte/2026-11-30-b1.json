@@ -1,0 +1,85 @@
+{
+  "format": "pruefungsfrage",
+  "fach": "gewst",
+  "klausur": 2,
+  "fachLabel": "Gewerbesteuer",
+  "themaId": "gewst-frei-grundsteuerkuerzung-2025",
+  "caption": "Einfache Grundstückskürzung seit 2025: Welche Grundsteuer kürzt du beim Gewerbeertrag? Eine Prüfungsfrage für alle, die im zweiten Anlauf noch die alte Formel im Kopf haben.\n\n▸ Gekürzt wird die im Erhebungszeitraum als Betriebsausgabe erfasste Grundsteuer für Grundbesitz, der zum Betriebsvermögen des Unternehmers gehört (§ 9 Nr. 1 S. 1 GewStG), erstmals für den Erhebungszeitraum 2025 (§ 36 Abs. 4b S. 1 GewStG).\n▸ Bis 2024 waren es 1,2 % des Einheitswerts (§ 9 Nr. 1 S. 1 GewStG a. F.) – diese Rechnung ist überholt.\n▸ Ob Grundbesitz zum Betriebsvermögen gehört, richtet sich nach Einkommen- oder Körperschaftsteuerrecht; maßgebend ist der Stand zu Beginn des Kalenderjahres (§ 20 S. 1, 2 GewStDV).\n\nFall: Werkstatt (am 1.1. Betriebsvermögen) 2.400 € Grundsteuer als Betriebsausgabe, Lager erst ab März betrieblich genutzt (750 €). Kürzung 2026: 2.400 €. Variante mit Entnahme zum 1.7.: gekürzt werden die bis dahin gebuchten 1.200 €.\n\nZum Schluss: § 9 Nr. 1 GewStG zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#gewerbesteuer"
+  ],
+  "quellen": [
+    "§ 9 Nr. 1 S. 1 GewStG",
+    "§ 9 Nr. 1 S. 1 GewStG a. F.",
+    "§ 36 Abs. 4b S. 1 GewStG",
+    "§ 20 S. 1, 2 GewStDV"
+  ],
+  "slug": "2026-11-30-b1",
+  "kurztitel": "Einfache Grundstückskürzung seit 2025: Welche Grundsteuer wird gekürzt?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfungsfrage",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfungsfrage",
+      "text": "Prüfungsfrage · Grundsteuer · kürzen – wie viel? · § 9 Nr. 1 S. 1 GewStG · Die Frage · + Markier-Guide § 9 GewStG · Grundsteuer gebucht · 3.150 € · alles kürzen?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Die Klausurfrage · 2.400 € Grundsteuer 2026 bucht Tamara als Betriebsausgabe für die Werkstatt ihrer Tischlerei, seit Jahren Betriebsvermögen. · 750 € entfallen auf ihr privates Lager, das sie ab 1.3.2026 betrieblich nutzt. · Welche Kürzung für 2026? · Ich bin Tamara."
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Das gilt seit 2025 · Gekürzt wird die im Erhebungszeitraum als Betriebsausgabe erfasste Grundsteuer. · § 9 Nr. 1 S. 1 GewStG · Erstmals für den Erhebungszeitraum 2025. · § 36 Abs. 4b S. 1 GewStG · Der Grundbesitz muss zum Betriebsvermögen gehören. · Gebucht = gekürzt?"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Alte Formel im Kopf? · Bis 2024 wurden 1,2 % des Einheitswerts gekürzt. · § 9 Nr. 1 S. 1 GewStG a. F. · Wer so rechnet, verliert die Punkte. Heute zählt der als Betriebsausgabe gebuchte Betrag. · Kein Einheitswert mehr?"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Welcher Grundbesitz zählt? · Betriebsvermögen bestimmt sich nach Einkommen- oder Körperschaftsteuerrecht. · § 20 S. 1 GewStDV · Maßgebend ist der Stand zu Beginn des Kalenderjahres. · § 20 S. 2 GewStDV · Stichtag 1. Januar · Und das Lager?"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Lösung für Tamara · § 9 Nr. 1 S. 1 GewStG · § 20 S. 2 GewStDV · Werkstatt (BV am 1.1.) · 2.400 € · Lager (am 1.1. privat) · 0 € · Kürzung 2026 · 2.400 € · Lager erst ab 2027!"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Jetzt du · Variante: Tamara entnimmt die Werkstatt zum 1.7.2026 und vermietet sie privat. · Bis dahin bucht sie 1.200 € Grundsteuer als Betriebsausgabe. · Wie hoch ist jetzt die Kürzung? · Halbes Jahr, halbe Kürzung?"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Lösung · Am 1.1.2026 gehörte die Werkstatt zum Betriebsvermögen. · § 20 S. 2 GewStDV · 1.200 € gebucht, also 1.200 € Kürzung. Der private Teil bleibt draußen. · § 9 Nr. 1 S. 1 GewStG · Das Lager bleibt 2026 bei 0 €. · Zwei Filter!"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Kürzung = gebuchte Grundsteuer · nur für Grundbesitz, der am 1.1. Betriebsvermögen war · Gebuchte Grundsteuer, · Betriebsvermögen · am 1. Januar, · kein Einheitswert. · Speichern für Klausur 2 · Noch mit 1,2 % gerechnet? · Weiterwischen: § 9 GewStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "§ 9 GewStG Kürzungen (Auszug) · Zeitraum · Betrag · Stichtag 1.1.: § 20 GewStDV · Neben § 9 Nr. 1 notieren: § 36 Abs. 4b · Neue Fassung gilt ab Erhebungszeitraum 2025"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "gewst",
+  "klausur": 2,
+  "fachLabel": "Gewerbesteuer",
+  "themaId": "gewst-frei-schachtel-9-2a",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Dividende in",
+    "der Gewerbesteuer"
+  ],
+  "norm": "§ 9 Nr. 2a GewStG",
+  "punkte": [
+    [
+      "Mindestens 15 % zu Beginn des Erhebungszeitraums: Gewinnanteil wird gekürzt.",
+      "ok",
+      "§ 9 Nr. 2a S. 1 GewStG"
+    ],
+    [
+      "Darunter: steuerfreier Teil wird wieder hinzugerechnet.",
+      "warn",
+      "§ 8 Nr. 5 GewStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Gewerbesteuer",
+    "Norm des Tages",
+    "Dividende in",
+    "der Gewerbesteuer",
+    "§ 9 Nr. 2a GewStG",
+    "Mindestens 15 % zu Beginn des Erhebungszeitraums: Gewinnanteil wird gekürzt.",
+    "§ 9 Nr. 2a S. 1 GewStG",
+    "Darunter: steuerfreier Teil wird wieder hinzugerechnet.",
+    "§ 8 Nr. 5 GewStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

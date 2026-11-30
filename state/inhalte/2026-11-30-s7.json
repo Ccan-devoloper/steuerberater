@@ -1,0 +1,43 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Zweiter Anlauf",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "ueberzeile": "Lernstrategie",
+  "titel": [
+    "Zweiter Anlauf:",
+    "Rechtsstand prüfen"
+  ],
+  "punkte": [
+    [
+      "Alte Notizen mit dem neuen Gesetzestext abgleichen.",
+      "ok",
+      null
+    ],
+    [
+      "Geänderte Normen zuerst wiederholen.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:refresh",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Zweiter Anlauf",
+    "Lernstrategie",
+    "Zweiter Anlauf:",
+    "Rechtsstand prüfen",
+    "Alte Notizen mit dem neuen Gesetzestext abgleichen.",
+    "Geänderte Normen zuerst wiederholen."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
