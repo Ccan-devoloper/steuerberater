@@ -1,0 +1,64 @@
+{
+  "format": "reel",
+  "fach": "gewst",
+  "klausur": 2,
+  "fachLabel": "Gewerbesteuer",
+  "themaId": "gewst-frei-spenden-9-nr-5",
+  "caption": "Spende aus dem Betrieb: Warum rechnet die GmbH sie in der Gewerbesteuer erst hinzu und der Einzelunternehmer nicht? 🤝\n\n▸ Einzelunternehmer: Eine Spende aus Betriebsmitteln ist keine Betriebsausgabe, sondern eine Entnahme (§ 4 Abs. 1 S. 2 EStG); einkommensteuerlich bleibt der Sonderausgabenabzug (§ 10b EStG). Der Gewinn nach § 7 GewStG enthält sie daher nicht.\n▸ GmbH: Die Spende mindert das Einkommen über § 9 Abs. 1 Nr. 2 KStG und wird deshalb hinzugerechnet (§ 8 Nr. 9 GewStG).\n▸ Danach Kürzung für beide: Zuwendungen aus Mitteln des Gewerbebetriebs bis 20 % des um die Hinzurechnung nach § 8 Nr. 9 erhöhten Gewinns oder 4 ‰ der Summe aus Umsätzen und Löhnen (§ 9 Nr. 5 S. 1 GewStG).\n\nSpeichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#gewerbesteuer"
+  ],
+  "quellen": [
+    "§ 4 Abs. 1 S. 2 EStG",
+    "§ 10b EStG",
+    "§ 9 Abs. 1 Nr. 2 KStG",
+    "§ 7 GewStG",
+    "§ 8 Nr. 9 GewStG",
+    "§ 9 Nr. 5 S. 1 GewStG"
+  ],
+  "slug": "2026-12-01-b3",
+  "kurztitel": "Spenden in der Gewerbesteuer: GmbH oder Einzelunternehmer?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "gegensatz",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Spende aus dem Betrieb"
+    },
+    {
+      "art": "schritt",
+      "titel": "Einzelunternehmer"
+    },
+    {
+      "art": "schritt",
+      "titel": "GmbH"
+    },
+    {
+      "art": "schritt",
+      "titel": "Beide kürzen"
+    }
+  ],
+  "sprecher": [
+    "Zehntausend Euro Spende aus dem Betrieb. Bei der GmbH erst hinzurechnen, beim Einzelunternehmer nicht. Warum?",
+    "Beim Einzelunternehmer ist die Spende keine Betriebsausgabe, sondern eine Entnahme. Sie mindert den Gewinn gar nicht.",
+    "Bei der GmbH mindert sie über den Spendenabzug das Einkommen. Paragraf acht Nummer neun rechnet sie deshalb wieder hinzu.",
+    "Danach kürzen beide nach Paragraf neun Nummer fünf. Höchstens zwanzig Prozent des Gewinns.",
+    "Merke: GmbH hinzurechnen und kürzen. Einzelunternehmer nur kürzen."
+  ],
+  "dauerS": 38.75,
+  "tempo": 1
+}

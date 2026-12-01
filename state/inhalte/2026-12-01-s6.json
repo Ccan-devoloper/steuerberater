@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-glossar-7",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Bilanzen-",
+    "zusammenhang"
+  ],
+  "norm": "§ 252 Abs. 1 Nr. 1 HGB",
+  "punkte": [
+    [
+      "Eröffnungsbilanz = Schlussbilanz des Vorjahres.",
+      "ok",
+      "§ 4 Abs. 1 S. 1 EStG"
+    ],
+    [
+      "Alter Fehler, Jahr bestandskräftig: im ersten änderbaren Jahr erfolgswirksam korrigieren.",
+      "warn",
+      "R 4.4 Abs. 1 S. 9 EStR"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Norm des Tages",
+    "Bilanzen-",
+    "zusammenhang",
+    "§ 252 Abs. 1 Nr. 1 HGB",
+    "Eröffnungsbilanz = Schlussbilanz des Vorjahres.",
+    "§ 4 Abs. 1 S. 1 EStG",
+    "Alter Fehler, Jahr bestandskräftig: im ersten änderbaren Jahr erfolgswirksam korrigieren.",
+    "R 4.4 Abs. 1 S. 9 EStR"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

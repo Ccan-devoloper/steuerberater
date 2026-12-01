@@ -1,0 +1,86 @@
+{
+  "format": "rechenweg",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-aufb-bil-melzer-ue-16",
+  "caption": "Lagerhalle auf gepachtetem Grund mit Abrisspflicht: Was wird bilanziert, und wie hoch ist die AfA? Der Rechenweg für die Bilanzklausur.\n\n1. Ein fest verbundenes Gebäude wird grundsätzlich wesentlicher Bestandteil des Grundstücks und gehört dem Grundstückseigentümer (§§ 94 Abs. 1, 946 BGB).\n2. Ausnahme Scheinbestandteil: Verbindung nur zu einem vorübergehenden Zweck (§ 95 Abs. 1 S. 1 BGB). Eine Abrisspflicht zum Pachtende spricht dafür; der Erbauer bleibt Eigentümer und aktiviert das Gebäude.\n3. AfA: Regel 3 % für Betriebsgebäude, die nicht Wohnzwecken dienen (§ 7 Abs. 4 S. 1 Nr. 1 EStG); bei tatsächlicher Nutzungsdauer unter 33 Jahren nach dieser Dauer (§ 7 Abs. 4 S. 2 EStG).\n4. Im Jahr der Fertigstellung zeitanteilig (R 7.4 Abs. 2 S. 1 EStR; § 7 Abs. 1 S. 4 EStG).\n\nRechnung: 450.000 € ÷ 15 Jahre = 30.000 €, davon 6/12 = 15.000 € für 2026. Variante: Fertigstellung 15.3., Restpacht 12 Jahre: 37.500 € × 10/12 = 31.250 €.\n\nZum Schluss: § 7 Abs. 4 EStG und § 95 Abs. 1 BGB zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§§ 94 Abs. 1, 946 BGB",
+    "§ 95 Abs. 1 S. 1 BGB",
+    "§ 7 Abs. 4 S. 1 Nr. 1, S. 2 EStG",
+    "§ 7 Abs. 1 S. 4 EStG",
+    "R 7.4 Abs. 2 S. 1 EStR"
+  ],
+  "slug": "2026-12-01-b1",
+  "kurztitel": "Bauen auf fremdem Grundstück: Was wird bilanziert?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Rechenweg",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Rechenweg",
+      "text": "Rechenweg · Halle auf · fremdem Grund · § 95 Abs. 1 BGB · AfA in 4 Schritten · + Markier-Guide EStG + BGB · Baukosten · 450.000 € · AfA 2026?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Der Rechenweg · Wem gehört die Halle? · §§ 94 Abs. 1, 946 BGB · Grundsatz: dem Grundstückseigentümer · Scheinbestandteil? · § 95 Abs. 1 S. 1 BGB · nur vorübergehend verbunden · Nutzungsdauer wählen · § 7 Abs. 4 S. 2 EStG · kürzer als 33 Jahre? · Zeitanteilig rechnen · R 7.4 Abs. 2 S. 1 EStR · Monate ab Fertigstellung · Am Ende: § 7 EStG, § 95 BGB markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Der Fall · Kemal pachtet für 15 Jahre ein Grundstück und baut darauf eine Lagerhalle für seinen Großhandel. · 450.000 € Herstellungskosten, fertig am 1.7.2026. Zum Pachtende muss er die Halle abreißen. · Wie hoch ist die AfA 2026? · Ich bin Kemal."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "1 · Wem gehört die Halle? · Ein fest verbundenes Gebäude wird wesentlicher Bestandteil des Grundstücks. · §§ 94 Abs. 1, 946 BGB · Ausnahme: nur zu einem vorübergehenden Zweck verbunden. · § 95 Abs. 1 S. 1 BGB · Die Abrisspflicht zeigt genau das: Scheinbestandteil. · Also meine Halle!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "2 · Was folgt daraus? · Kemal bleibt Eigentümer: Halle als Gebäude aktivieren. · Regel: 3 % für Betriebsgebäude ohne Wohnzwecke. · § 7 Abs. 4 S. 1 Nr. 1 EStG · Unter 33 Jahren tatsächlicher Nutzung: nach dieser Dauer abschreiben. · § 7 Abs. 4 S. 2 EStG · 15 Jahre, dann Abriss."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "AfA 2026 · § 7 Abs. 4 S. 2 EStG · R 7.4 Abs. 2 S. 1 EStR · Herstellungskosten · 450.000 € · ÷ 15 Jahre = Jahres-AfA · 30.000 € · × 6/12 ab Juli · 15.000 € · Mit 3 % wären es nur 6.750 €"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Jetzt du · Variante: Die Halle wird am 15.3.2026 fertig. · Ab dann läuft die Pacht noch genau 12 Jahre, Abrisspflicht wie gehabt. · Welche AfA setzt Kemal 2026 an? · Rechnest du mit?"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Lösung · § 7 Abs. 4 S. 2 EStG · R 7.4 Abs. 2 S. 1 EStR · Herstellungskosten · 450.000 € · ÷ 12 Jahre = Jahres-AfA · 37.500 € · × 10/12 ab März · 31.250 € · März zählt voll!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Scheinbestandteil mit Abrisspflicht · 450.000 € ÷ 15 Jahre × 6/12 = 15.000 € · Abriss zum Pachtende: · eigenes Gebäude, · Pachtdauer als · Nutzungsdauer. · Speichern für Klausur 3 · Hättest du mit 3 % gerechnet? · Weiterwischen: § 7 EStG, § 95 BGB markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "§ 7 EStG, § 95 BGB (Auszug) · Regelsatz · Abriss = Ende · Grenze · Abrisspflicht · Kemal: 450.000 € : 15 × 6/12 · AfA 2026: 15.000 €"
+    }
+  ]
+}

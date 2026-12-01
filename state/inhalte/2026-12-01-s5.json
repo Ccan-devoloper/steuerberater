@@ -1,0 +1,38 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Einkommensteuer",
+  "themaId": "est-frei-quiz-sparer-pauschbetrag",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: 1.000 €"
+  ],
+  "optionen": [
+    "801 €",
+    "1.000 €",
+    "Tatsächliche Werbungskosten"
+  ],
+  "richtig": 1,
+  "text": "Zusammenveranlagt: 2.000 €. Tatsächliche Werbungskosten sind ausgeschlossen.",
+  "norm": "§ 20 Abs. 9 S. 1, 2 EStG",
+  "pairId": "est-frei-quiz-sparer-pauschbetrag",
+  "sichtbareTexte": [
+    "Einkommensteuer",
+    "Auflösung",
+    "B: 1.000 €",
+    "801 €",
+    "1.000 €",
+    "Tatsächliche Werbungskosten",
+    "Zusammenveranlagt: 2.000 €. Tatsächliche Werbungskosten sind ausgeschlossen.",
+    "§ 20 Abs. 9 S. 1, 2 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

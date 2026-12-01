@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-modul-ust-244",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Kleinunternehmer",
+    "seit 2025"
+  ],
+  "punkte": [
+    [
+      "Vorjahr bis 25.000 €, laufendes Jahr bis 100.000 €.",
+      "ok",
+      "§ 19 Abs. 1 S. 1 UStG"
+    ],
+    [
+      "Gerechnet nach vereinnahmten Entgelten, ohne Anlagevermögen.",
+      "warn",
+      "§ 19 Abs. 2 UStG"
+    ]
+  ],
+  "icon": "tabler:receipt-tax",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Klausurtipp",
+    "Kleinunternehmer",
+    "seit 2025",
+    "Vorjahr bis 25.000 €, laufendes Jahr bis 100.000 €.",
+    "§ 19 Abs. 1 S. 1 UStG",
+    "Gerechnet nach vereinnahmten Entgelten, ohne Anlagevermögen.",
+    "§ 19 Abs. 2 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
