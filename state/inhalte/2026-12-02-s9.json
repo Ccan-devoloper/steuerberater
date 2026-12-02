@@ -1,0 +1,65 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-karte-k3-29",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Wozu die",
+    "Ergänzungsbilanz?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Mehrpreis",
+        "a"
+      ],
+      [
+        " des Käufers,",
+        null
+      ]
+    ],
+    [
+      [
+        "nur für ",
+        null
+      ],
+      [
+        "ihn",
+        "b"
+      ],
+      [
+        ",",
+        null
+      ]
+    ],
+    [
+      [
+        "Gesamthand",
+        "c"
+      ],
+      [
+        " bleibt.",
+        null
+      ]
+    ]
+  ],
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Merksatz",
+    "Wozu die",
+    "Ergänzungsbilanz?",
+    "Mehrpreis des Käufers,",
+    "nur für ihn,",
+    "Gesamthand bleibt."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

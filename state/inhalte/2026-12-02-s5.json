@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-quiz-k3-24",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: mit",
+    "Ergänzungsbilanz"
+  ],
+  "optionen": [
+    "Nur Gesamthandsbilanz",
+    "Gesamthands- und Ergänzungsbilanz",
+    "Alle drei Bereiche"
+  ],
+  "richtig": 1,
+  "text": "Sonderbetriebsvermögen bleibt außen vor.",
+  "norm": "BMF vom 30.05.1997",
+  "pairId": "persg-quiz-k3-24",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Auflösung",
+    "B: mit",
+    "Ergänzungsbilanz",
+    "Nur Gesamthandsbilanz",
+    "Gesamthands- und Ergänzungsbilanz",
+    "Alle drei Bereiche",
+    "Sonderbetriebsvermögen bleibt außen vor.",
+    "BMF vom 30.05.1997"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

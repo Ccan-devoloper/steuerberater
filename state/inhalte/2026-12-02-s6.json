@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-modul-erbst-502",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Erbschaftsteuer:",
+    "erst die Vorfragen"
+  ],
+  "norm": "§ 1 Abs. 1 ErbStG",
+  "punkte": [
+    [
+      "Erwerb von Todes wegen oder Schenkung?",
+      "ok",
+      "§§ 3, 7 ErbStG"
+    ],
+    [
+      "Dann Steuerpflicht, Steuerklasse, Stichtag, erst danach bewerten.",
+      "warn",
+      "§§ 2, 15, 9, 11 ErbStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Erbschaftsteuer",
+    "Norm des Tages",
+    "Erbschaftsteuer:",
+    "erst die Vorfragen",
+    "§ 1 Abs. 1 ErbStG",
+    "Erwerb von Todes wegen oder Schenkung?",
+    "§§ 3, 7 ErbStG",
+    "Dann Steuerpflicht, Steuerklasse, Stichtag, erst danach bewerten.",
+    "§§ 2, 15, 9, 11 ErbStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

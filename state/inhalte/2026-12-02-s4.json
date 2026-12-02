@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-quiz-k3-24",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Kapitalkonto",
+    "nach § 15a EStG?"
+  ],
+  "optionen": [
+    "Nur Gesamthandsbilanz",
+    "Gesamthands- und Ergänzungsbilanz",
+    "Alle drei Bereiche"
+  ],
+  "pairId": "persg-quiz-k3-24",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Prüfungsfrage",
+    "Kapitalkonto",
+    "nach § 15a EStG?",
+    "Nur Gesamthandsbilanz",
+    "Gesamthands- und Ergänzungsbilanz",
+    "Alle drei Bereiche",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

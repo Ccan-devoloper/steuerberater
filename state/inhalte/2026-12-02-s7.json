@@ -1,0 +1,42 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Jeder Abschnitt",
+    "endet mit Ergebnis"
+  ],
+  "punkte": [
+    [
+      "Ergebnis mit Norm in einem Satz.",
+      "ok",
+      null
+    ],
+    [
+      "Auch bei Zeitnot: Ergebnis hinschreiben.",
+      "warn",
+      null
+    ]
+  ],
+  "icon": "tabler:flag-check",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Jeder Abschnitt",
+    "endet mit Ergebnis",
+    "Ergebnis mit Norm in einem Satz.",
+    "Auch bei Zeitnot: Ergebnis hinschreiben."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

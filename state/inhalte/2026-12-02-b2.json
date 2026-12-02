@@ -1,0 +1,86 @@
+{
+  "format": "schema",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-3-04",
+  "caption": "Wohnsitz nach § 8 AO in 4 Schritten – das Prüfschema für die Ertragsteuerklausur mit internationalem Bezug.\n\n1. Wohnung: feste Räume, die sich auf Dauer zum Wohnen eignen; eine bescheidene Bleibe genügt (AEAO zu § 8).\n2. Innehaben: Die Wohnung steht jederzeit als Bleibe zur Verfügung; bei Vermietung an Fremde fehlt es daran (§ 8 AO; AEAO zu § 8).\n3. Umstände, die auf Beibehalten und Benutzen schließen lassen; Nutzung über bloße Besuche hinaus, keine Mindesttage; mehrere Wohnsitze im In- und Ausland möglich (§ 8 AO; AEAO zu § 8).\n4. Folge: unbeschränkte Einkommensteuerpflicht (§ 1 Abs. 1 S. 1 EStG); danach Ansässigkeit nach DBA (Art. 4 Abs. 2 OECD-MA).\n\nAchtung: An- und Abmeldung beim Meldeamt entscheiden nicht, es zählen die tatsächlichen Verhältnisse (AEAO zu § 8).\n\nFall: Sven arbeitet in Zürich, behält seine eingerichtete Wohnung in Freiburg und nutzt sie regelmäßig: Wohnsitz im Inland. Vermietet er sie für drei Jahre an Fremde, endet der Wohnsitz: Die Wohnung dient nur noch der Vermögensverwaltung (AEAO zu § 8, Nr. 6).\n\nZum Schluss: § 8 AO, § 1 Abs. 1 EStG und AEAO zu § 8 zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "§ 8 AO",
+    "AEAO zu § 8",
+    "§ 9 AO",
+    "§ 1 Abs. 1 S. 1 EStG",
+    "Art. 4 Abs. 2 OECD-MA"
+  ],
+  "slug": "2026-12-02-b2",
+  "kurztitel": "Wann begründet eine Wohnung einen Wohnsitz nach § 8 AO?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · Wohnsitz · in Deutschland? · § 8 AO · in 4 Schritten · + Markier-Guide § 8 + AEAO",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Wohnsitz prüfen · Wohnung vorhanden? · AEAO zu § 8 · auf Dauer zum Wohnen geeignet · Innehaben? · § 8 AO · jederzeit verfügbar · Beibehalten und benutzen? · § 8 AO · äußere Umstände würdigen · Folge ziehen · § 1 Abs. 1 S. 1 EStG · unbeschränkt steuerpflichtig · Am Ende: § 8 AO + AEAO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "1–2 · Wohnung, Innehaben · Feste Räume, auf Dauer zum Wohnen geeignet; eine bescheidene Bleibe genügt. · AEAO zu § 8 · Kurzfristige Notunterkünfte reichen nicht. · Innehaben: jederzeit als Bleibe verfügbar, Miete genügt. · AEAO zu § 8 · An Fremde vermietet: kein Innehaben. · Schlüssel in der Hand?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "3 · Beibehalten und benutzen · Äußere Umstände entscheiden, nicht Absichten. · § 8 AO · Nutzung über bloße Besuche hinaus, Mindesttage gibt es nicht. · AEAO zu § 8 · An- oder Abmeldung beim Meldeamt ist egal. · AEAO zu § 8 · Formular egal?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Der Fall · Sven arbeitet ab 2026 in Zürich und mietet dort eine Wohnung. · Seine eingerichtete Mietwohnung in Freiburg behält er und ist jedes zweite Wochenende dort. · Ist Sven in Deutschland unbeschränkt steuerpflichtig? · Ich bin Sven."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Lösung · Freiburg: Wohnung, jederzeit verfügbar, regelmäßig genutzt. · § 8 AO · Also Wohnsitz im Inland und unbeschränkte Steuerpflicht. · § 1 Abs. 1 S. 1 EStG · Zwei Wohnsitze sind möglich, erst danach die Ansässigkeit nach dem DBA. · Art. 4 Abs. 2 OECD-MA · Zwei Wohnsitze!"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Jetzt du · Variante: Sven vermietet die Freiburger Wohnung ab Januar für drei Jahre an Fremde. · Er ist nur noch für Besuche bei Freunden in Deutschland. · Hat er noch einen Wohnsitz in Deutschland? · Und jetzt?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Lösung · An Fremde vermietet: Sven kann nicht mehr jederzeit darüber verfügen. · AEAO zu § 8, Nr. 6 · Kein Wohnsitz im Inland mehr. · Unbeschränkt nur noch bei gewöhnlichem Aufenthalt. · § 9 AO · Innehaben fehlt!"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Wohnung + Innehaben + Umstände = Wohnsitz · Meldeamt egal · mehrere Wohnsitze möglich · Bleibe vorhanden, · jederzeit verfügbar, · Umstände sprechen · für Rückkehr. · Speichern für Klausur 2 · Wo hast du einen Wohnsitz? · Weiterwischen: § 8 + AEAO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "§ 8 AO Wohnsitz · § 1 EStG (Auszug) · Bleibe · Verfügung · Prognose · Folge · AEAO zu § 8 (Auszug) · Meldeamt egal · Innehaben · Wohnsitz endet · Svens Variante · Daneben: § 9 AO · Gewöhnlicher Aufenthalt als zweiter Anknüpfungspunkt"
+    }
+  ]
+}
