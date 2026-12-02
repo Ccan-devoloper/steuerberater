@@ -1,0 +1,707 @@
+{
+  "datum": "2026-12-16",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "fehlerfalle",
+        "themaId": "persg-karte-k3-28",
+        "themaTitel": "Realteilung oder Sachwertabfindung?",
+        "fach": "persg",
+        "klausur": 3
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "schema",
+        "themaId": "ust-aufb-ust-m-b04-15",
+        "themaTitel": "Welche Lieferung ist im Reihengeschäft die bewegte?",
+        "fach": "ust",
+        "klausur": 1
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "est-aufb-est-ks2-17-03",
+        "themaTitel": "Wie misst man die 1-%-Grenze des § 17 EStG richtig?",
+        "fach": "est",
+        "klausur": 2
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "kst-quiz-kst-13"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "kst-quiz-kst-13"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "umwst-aufb-umw-2-25"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "ust-karte-ust-12"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "gewst-aufb-gewst-ks-10"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "fehlerfalle",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-karte-k3-28",
+      "caption": "Klausurfalle Personengesellschaften: Sachwertabfindung ist nicht automatisch Realteilung.\n\nFall: Teodor scheidet aus einer KG aus und erhält ein Grundstück (Buchwert = Kapitalkonto 200.000 €, gemeiner Wert 500.000 €). Die anderen machen mit der KG weiter.\n\n▸ Geht das Wirtschaftsgut in ein Betriebsvermögen des Ausscheidenden, liegt eine unechte Realteilung vor; Buchwerte sind fortzuführen, wenn die stillen Reserven steuerverhaftet bleiben (§ 16 Abs. 3 S. 2 EStG; BMF vom 19.12.2018, Rn. 2, BStBl. I 2019 S. 6).\n▸ Gelangen die übertragenen Einzelwirtschaftsgüter vollständig ins Privatvermögen, liegt keine Realteilung vor (BMF vom 19.12.2018, Rn. 2). Teodor veräußert seinen Mitunternehmeranteil: 500.000 € − 200.000 € = 300.000 € (§ 16 Abs. 1 S. 1 Nr. 2, Abs. 2 S. 1 EStG).\n▸ Sperrfrist: Veräußerung oder Entnahme übertragener wesentlicher Betriebsgrundlagen, Grund und Boden oder Gebäude bis drei Jahre nach Abgabe der Erklärung der Mitunternehmerschaft für das Jahr der Realteilung führt rückwirkend zum gemeinen Wert (§ 16 Abs. 3 S. 3 EStG).\n▸ Übertragung auf eine Körperschaft: gemeiner Wert (§ 16 Abs. 3 S. 4 EStG).\n\nZum Schluss: § 16 Abs. 3 EStG und BMF vom 19.12.2018, Rn. 2 zum Markieren. Speichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#personengesellschaften"
+      ],
+      "quellen": [
+        "§ 16 Abs. 1 S. 1 Nr. 2, Abs. 2 S. 1 EStG",
+        "§ 16 Abs. 3 S. 2, 3, 4 EStG",
+        "BMF vom 19.12.2018, Rn. 2 (BStBl. I 2019 S. 6)"
+      ],
+      "slug": "2026-12-16-b1",
+      "kurztitel": "Realteilung oder Sachwertabfindung?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Klausurfalle",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Klausurfalle",
+          "text": "Klausurfalle · Sachwert raus: · Realteilung? · § 16 Abs. 3 S. 2 EStG · Achtung · + Markier-Guide § 16 + BMF",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Der Fall · Teodor scheidet aus einer KG aus. Abfindung: ein Grundstück der KG. · Buchwert und Teodors Kapitalkonto: je 200.000 €. Gemeiner Wert: 500.000 €. · Die KG läuft mit den anderen weiter. · Buchwert, oder?"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Wohin geht das Grundstück? · Betriebsvermögen · Teodor nutzt es im eigenen Betrieb · Unechte Realteilung: Buchwert · § 16 Abs. 3 S. 2 EStG · Privatvermögen · Teodor vermietet es privat · Sachwertabfindung: Gewinn · § 16 Abs. 1 S. 1 Nr. 2 EStG · Kommt drauf an"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Privat heißt: keine Realteilung · Landet der Sachwert ganz im Privatvermögen, liegt keine Realteilung vor. · BMF vom 19.12.2018, Rn. 2 · Teodor veräußert seinen Anteil: 300.000 € Gewinn. · § 16 Abs. 1 S. 1 Nr. 2, Abs. 2 EStG · 300.000 €?"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Jetzt du · Variante: Teodor nutzt das Grundstück ab sofort in seiner eigenen Schreinerei. · Buchwert oder Gewinn? · Erst lösen, dann weiterwischen · Und jetzt?"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Lösung · Das Grundstück bleibt Betriebsvermögen: unechte Realteilung. · BMF vom 19.12.2018, Rn. 2 · Buchwert ist Pflicht, die stillen Reserven bleiben steuerverhaftet. · § 16 Abs. 3 S. 2 EStG · Teodor erzielt keinen Gewinn. · Puh!"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Danach: Sperrfrist · Verkauf oder Entnahme in der Sperrfrist: rückwirkend gemeiner Wert. · § 16 Abs. 3 S. 3 EStG · Ende: drei Jahre nach der Erklärung der KG für das Jahr der Realteilung. · Geht der Sachwert an eine GmbH: sofort gemeiner Wert. · § 16 Abs. 3 S. 4 EStG · Frist im Blick"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Privat: 300.000 € Gewinn · Eigener Betrieb: Buchwert, kein Gewinn · Wohin geht der Sachwert? · Betrieb: Buchwert, · privat: Gewinn, · Sperrfrist beachten. · Speichern für Klausur 3 · Wärst du reingefallen? · Weiterwischen: § 16 + BMF markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "§ 16 Abs. 3 EStG (Auszug) · auch Einzel-WG · nur ins BV! · dann Buchwert · 3 Jahre · An eine GmbH: § 16 Abs. 3 S. 4 EStG · sofort gemeiner Wert"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "BMF vom 19.12.2018, Rn. 2 (Auszug) · eigener Betrieb · auch Einzel-WG · privat: Falle! · 300.000 € · Zweigliedrige KG: echte Realteilung · BMF vom 19.12.2018, Rn. 1"
+        }
+      ]
+    },
+    "b2": {
+      "format": "schema",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-aufb-ust-m-b04-15",
+      "caption": "Reihengeschäft: Welche Lieferung ist die bewegte? Das Prüfschema für Klausur 1.\n\n1. Reihengeschäft: mehrere Unternehmer, Liefergeschäfte über denselben Gegenstand, Warenbewegung unmittelbar vom ersten Unternehmer zum letzten Abnehmer. Die Beförderung wird nur einer Lieferung zugeordnet (§ 3 Abs. 6a S. 1 UStG).\n2. Transport durch den ersten Unternehmer: seine Lieferung; durch den letzten Abnehmer: die Lieferung an ihn (§ 3 Abs. 6a S. 2, 3 UStG).\n3. Transport durch den Zwischenhändler: Lieferung an ihn, es sei denn, er weist nach, als Lieferer zu handeln. Im Binnenmarkt genügt dafür die Verwendung der USt-IdNr. des Abgangsstaats gegenüber seinem Lieferer (§ 3 Abs. 6a S. 4, 5 UStG).\n4. Ruhende Lieferungen vor der bewegten: Ort am Beginn; danach: Ort am Ende der Beförderung (§ 3 Abs. 7 S. 2 Nr. 1, 2 UStG).\n\nFall: Arne (Dresden) → Lucía (Leipzig) → Mira (Wien). Lucía holt ab und nutzt ihre deutsche USt-IdNr. Bewegt ist Lucías Lieferung an Mira: Ort Dresden (§ 3 Abs. 6 S. 1 UStG), steuerfrei als innergemeinschaftliche Lieferung (§ 4 Nr. 1 Buchst. b, § 6a Abs. 1 UStG). Arnes Lieferung ist ruhend, Ort Dresden, steuerpflichtig. Mira bewirkt einen innergemeinschaftlichen Erwerb in Österreich.\nMehr Beispiele: Abschn. 3.14 UStAE.\n\nZum Schluss: § 3 Abs. 6a, 7 UStG zum Markieren. Speichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#umsatzsteuer"
+      ],
+      "quellen": [
+        "§ 3 Abs. 6 S. 1 UStG",
+        "§ 3 Abs. 6a S. 1–5 UStG",
+        "§ 3 Abs. 7 S. 2 UStG",
+        "§ 4 Nr. 1 Buchst. b UStG",
+        "§ 6a Abs. 1 UStG",
+        "Abschn. 3.14 UStAE"
+      ],
+      "slug": "2026-12-16-b2",
+      "kurztitel": "Welche Lieferung ist im Reihengeschäft die bewegte?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Prüfschema",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Prüfschema",
+          "text": "Prüfschema · Bewegte · Lieferung? · § 3 Abs. 6a UStG · in 4 Schritten · + Markier-Guide § 3 UStG",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "In 4 Schritten · Reihengeschäft? · § 3 Abs. 6a S. 1 UStG · mehrere Lieferungen, eine Bewegung · Wer transportiert? · § 3 Abs. 6a S. 2, 3 UStG · Erster, Letzter, Zwischenhändler · Zwischenhändler · § 3 Abs. 6a S. 4, 5 UStG · Vermutung, Gegenbeweis per IdNr. · Ruhende Lieferungen · § 3 Abs. 7 S. 2 UStG · davor Beginn, danach Ende · Am Ende: § 3 UStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Der Fall · Arne (Dresden) verkauft an Lucía (Leipzig), sie weiter an Unternehmerin Mira (Wien). · Lucía holt die Ware in Dresden ab, fährt nach Wien und nutzt gegenüber Arne ihre deutsche USt-IdNr. · Ich fahre selbst"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Jetzt du · Welche Lieferung ist die bewegte? · Wo sind beide Lieferungen ausgeführt, und was ist steuerfrei? · Erst lösen, dann weiterwischen · Welche bewegt sich?"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Lösung 1: Zuordnung · Lucía transportiert als Zwischenhändlerin: vermutet wird die Lieferung an sie. · § 3 Abs. 6a S. 4 UStG · Aber: Sie nutzt die IdNr. des Abgangsstaats. Bewegt ist ihre Lieferung an Mira. · § 3 Abs. 6a S. 5 UStG · Meine IdNr. zählt"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Lösung 2: Orte · Arne an Lucía: ruhend, vor der bewegten. Ort Dresden, steuerpflichtig. · § 3 Abs. 7 S. 2 Nr. 1 UStG · Lucía an Mira: bewegt, Ort Dresden, steuerfrei als innergemeinschaftliche Lieferung. · § 3 Abs. 6 S. 1, § 4 Nr. 1 Buchst. b UStG · Beide in Dresden"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Nur eine ist bewegt · Die Warenbewegung gehört nur zu einer Lieferung. · § 3 Abs. 6a S. 1 UStG · Arnes Lieferung ist ruhend: keine Steuerbefreiung, deutsche Umsatzsteuer. · § 6a Abs. 1 UStG · Nur eine!"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Bewegt: Lucía an Mira (steuerfrei) · Ruhend: Arne an Lucía (Dresden, steuerpflichtig) · Transport klären, · Händler dazwischen? · IdNr. entscheidet, · ruhend: Beginn/Ende. · Speichern für Klausur 1 · Richtig zugeordnet? · Weiterwischen: § 3 UStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "§ 3 UStG (Auszug) · Vermutung · IdNr. Abgangsstaat · dann bewegt · Ort: Beginn · Randnotiz: Abschn. 3.14 UStAE · Dort die Zuordnung mit vielen Beispielen"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": "est-aufb-est-ks2-17-03",
+      "caption": "1-%-Grenze des § 17 EStG: Erst die eigenen Anteile der GmbH abziehen! 🧾\n\n▸ § 17 EStG erfasst Gewinne aus der Veräußerung von Anteilen, wenn der Veräußerer innerhalb der letzten fünf Jahre unmittelbar oder mittelbar zu mindestens 1 % am Kapital beteiligt war (§ 17 Abs. 1 S. 1 EStG).\n▸ Hält die Gesellschaft eigene Anteile, ist von dem um diese eigenen Anteile verminderten Nennkapital auszugehen (H 17 (2) EStH „Eigene Anteile“).\n▸ Beispiel: Stammkapital 100.000 €, eigene Anteile 20.000 €, Anteil 900 €: 900 : 80.000 = 1,125 %. Damit greift § 17 EStG.\n▸ Es genügt, wenn die Quote irgendwann in den fünf Jahren vor der Veräußerung erreicht war; maßgeblich ist die höchste Quote.\n\nSpeichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#einkommensteuer"
+      ],
+      "quellen": [
+        "§ 17 Abs. 1 S. 1 EStG",
+        "H 17 (2) EStH (Eigene Anteile)"
+      ],
+      "slug": "2026-12-16-b3",
+      "kurztitel": "Wie misst man die 1-%-Grenze des § 17 EStG richtig?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "klausurfalle",
+      "hookStil": "split",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "0,9 % beteiligt: kein § 17?"
+        },
+        {
+          "art": "schritt",
+          "titel": "Auf dem Papier"
+        },
+        {
+          "art": "schritt",
+          "titel": "Eigene Anteile raus"
+        },
+        {
+          "art": "schritt",
+          "titel": "Fünf Jahre zurück"
+        }
+      ],
+      "sprecher": [
+        "Null Komma neun Prozent an der GmbH, also kein Paragraf siebzehn? Vorsicht, Falle!",
+        "Kemal hält neunhundert Euro vom Stammkapital über hunderttausend Euro. Auf den ersten Blick null Komma neun Prozent.",
+        "Aber die GmbH hält eigene Anteile über zwanzigtausend Euro. Die zählen nicht mit. Neunhundert von achtzigtausend sind mehr als ein Prozent.",
+        "Und es reicht, wenn die Grenze irgendwann in den letzten fünf Jahren erreicht war.",
+        "Merke: Eigene Anteile raus, die höchste Quote der letzten fünf Jahre zählt."
+      ],
+      "dauerS": 37.512,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-13",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "KSt-Vorauszahlung",
+        "als Aufwand gebucht?"
+      ],
+      "optionen": [
+        "Mindert das Einkommen",
+        "Wird außerbilanziell hinzugerechnet",
+        "Nur zur Hälfte abziehbar"
+      ],
+      "pairId": "kst-quiz-kst-13",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Prüfungsfrage",
+        "KSt-Vorauszahlung",
+        "als Aufwand gebucht?",
+        "Mindert das Einkommen",
+        "Wird außerbilanziell hinzugerechnet",
+        "Nur zur Hälfte abziehbar",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-13",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: wieder",
+        "hinzurechnen"
+      ],
+      "optionen": [
+        "Mindert das Einkommen",
+        "Wird außerbilanziell hinzugerechnet",
+        "Nur zur Hälfte abziehbar"
+      ],
+      "richtig": 1,
+      "text": "Steuern vom Einkommen sind nicht abziehbar, auch die Vorauszahlungen.",
+      "norm": "§ 10 Nr. 2 KStG",
+      "pairId": "kst-quiz-kst-13",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Auflösung",
+        "B: wieder",
+        "hinzurechnen",
+        "Mindert das Einkommen",
+        "Wird außerbilanziell hinzugerechnet",
+        "Nur zur Hälfte abziehbar",
+        "Steuern vom Einkommen sind nicht abziehbar, auch die Vorauszahlungen.",
+        "§ 10 Nr. 2 KStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Sachwert raus: Realteilung?"
+      ],
+      "unter": "Klausurfalle + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Neu im Feed",
+        "Sachwert raus: Realteilung?",
+        "Klausurfalle + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": "umwst-aufb-umw-2-25",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Geld neben",
+        "neuen Anteilen?"
+      ],
+      "norm": "§ 20 Abs. 2 S. 2 Nr. 4 UmwStG",
+      "punkte": [
+        [
+          "Unschädlich bis 25 % des Buchwerts oder 500.000 €, höchstens Buchwert.",
+          "ok",
+          null
+        ],
+        [
+          "Darüber: stille Reserven werden anteilig aufgedeckt.",
+          "warn",
+          "§ 20 Abs. 2 S. 4 UmwStG"
+        ]
+      ],
+      "sichtbareTexte": [
+        "Umwandlungssteuerrecht",
+        "Norm des Tages",
+        "Geld neben",
+        "neuen Anteilen?",
+        "§ 20 Abs. 2 S. 2 Nr. 4 UmwStG",
+        "Unschädlich bis 25 % des Buchwerts oder 500.000 €, höchstens Buchwert.",
+        "Darüber: stille Reserven werden anteilig aufgedeckt.",
+        "§ 20 Abs. 2 S. 4 UmwStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Reihengeschäft: wer bewegt?"
+      ],
+      "unter": "Prüfschema + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Neu im Feed",
+        "Reihengeschäft: wer bewegt?",
+        "Prüfschema + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Zeitplan",
+        "nach Punkten"
+      ],
+      "punkte": [
+        [
+          "Punkte je Teil notieren.",
+          "ok",
+          null
+        ],
+        [
+          "Minuten danach verteilen.",
+          "ok",
+          null
+        ],
+        [
+          "Zeit um? Sofort weiter.",
+          "warn",
+          null
+        ]
+      ],
+      "icon": "tabler:hourglass",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Klausurtipp",
+        "Zeitplan",
+        "nach Punkten",
+        "Punkte je Teil notieren.",
+        "Minuten danach verteilen.",
+        "Zeit um? Sofort weiter."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-karte-ust-12",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Rechnung:",
+        "Pflichtangaben"
+      ],
+      "punkte": [
+        [
+          "Namen, Anschrift, Steuernummer",
+          "ok",
+          null
+        ],
+        [
+          "Datum, Nummer, Leistung",
+          "ok",
+          null
+        ],
+        [
+          "Entgelt, Steuersatz, Steuer",
+          "ok",
+          "§ 14 Abs. 4 S. 1 Nr. 1–8 UStG"
+        ]
+      ],
+      "icon": "tabler:file-invoice",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Klausurtipp",
+        "Rechnung:",
+        "Pflichtangaben",
+        "Namen, Anschrift, Steuernummer",
+        "Datum, Nummer, Leistung",
+        "Entgelt, Steuersatz, Steuer",
+        "§ 14 Abs. 4 S. 1 Nr. 1–8 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "0,9 % und kein § 17?"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Einkommensteuer",
+        "Neu im Feed",
+        "0,9 % und kein § 17?",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "gewst",
+      "klausur": 2,
+      "fachLabel": "Gewerbesteuer",
+      "themaId": "gewst-aufb-gewst-ks-10",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "§ 35 EStG:",
+        "wie viel?"
+      ],
+      "zeilen": [
+        [
+          [
+            "4 × ",
+            null
+          ],
+          [
+            "Messbetrag",
+            "a"
+          ]
+        ],
+        [
+          [
+            "max. ",
+            null
+          ],
+          [
+            "gezahlte GewSt",
+            "b"
+          ]
+        ],
+        [
+          [
+            "und ",
+            null
+          ],
+          [
+            "Höchstbetrag",
+            "c"
+          ]
+        ]
+      ],
+      "norm": "§ 35 Abs. 1 S. 1, 5 EStG",
+      "sichtbareTexte": [
+        "Gewerbesteuer",
+        "Merksatz",
+        "§ 35 EStG:",
+        "wie viel?",
+        "4 × Messbetrag",
+        "max. gezahlte GewSt",
+        "und Höchstbetrag",
+        "§ 35 Abs. 1 S. 1, 5 EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-02T22:48:47Z",
+    "pfad": "vorproduktion/2026-12-16/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
