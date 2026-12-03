@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-52",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Einbringungs-",
+    "gewinn II"
+  ],
+  "punkte": [
+    [
+      "Die aufnehmende Gesellschaft verkauft die eingebrachten Anteile binnen sieben Jahren.",
+      "ok",
+      "§ 22 Abs. 2 S. 1 UmwStG"
+    ],
+    [
+      "Minus ein Siebtel je volles Zeitjahr.",
+      "warn",
+      "§ 22 Abs. 2 S. 3 UmwStG"
+    ]
+  ],
+  "icon": "tabler:hourglass",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umwandlungssteuerrecht",
+    "Klausurtipp",
+    "Einbringungs-",
+    "gewinn II",
+    "Die aufnehmende Gesellschaft verkauft die eingebrachten Anteile binnen sieben Jahren.",
+    "§ 22 Abs. 2 S. 1 UmwStG",
+    "Minus ein Siebtel je volles Zeitjahr.",
+    "§ 22 Abs. 2 S. 3 UmwStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

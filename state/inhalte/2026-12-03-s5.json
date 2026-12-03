@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: nicht",
+    "steuerbar"
+  ],
+  "optionen": [
+    "Ja, Unternehmerstatus genügt",
+    "Nein, nicht im Rahmen des Unternehmens",
+    "Erst ab 25.000 €"
+  ],
+  "richtig": 1,
+  "text": "Der Verkauf gehört nicht zum Unternehmen. Fehlt ein Merkmal, ist der Umsatz nicht steuerbar.",
+  "norm": "§ 1 Abs. 1 Nr. 1 UStG",
+  "pairId": "ust-quiz-ust-0",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Auflösung",
+    "B: nicht",
+    "steuerbar",
+    "Ja, Unternehmerstatus genügt",
+    "Nein, nicht im Rahmen des Unternehmens",
+    "Erst ab 25.000 €",
+    "Der Verkauf gehört nicht zum Unternehmen. Fehlt ein Merkmal, ist der Umsatz nicht steuerbar.",
+    "§ 1 Abs. 1 Nr. 1 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

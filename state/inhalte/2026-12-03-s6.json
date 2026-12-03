@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-karte-kst-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Vorgründung oder",
+    "Vorgesellschaft?"
+  ],
+  "norm": "§ 1 Abs. 1 Nr. 1 KStG",
+  "punkte": [
+    [
+      "Vor dem Notarvertrag: Gründer, meist als Personengesellschaft.",
+      "warn",
+      "H 1.1 KStH"
+    ],
+    [
+      "Ab Notarvertrag: steuerpflichtig, wenn die Eintragung folgt.",
+      "ok",
+      "H 1.1 KStH"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Norm des Tages",
+    "Vorgründung oder",
+    "Vorgesellschaft?",
+    "§ 1 Abs. 1 Nr. 1 KStG",
+    "Vor dem Notarvertrag: Gründer, meist als Personengesellschaft.",
+    "H 1.1 KStH",
+    "Ab Notarvertrag: steuerpflichtig, wenn die Eintragung folgt.",
+    "H 1.1 KStH"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

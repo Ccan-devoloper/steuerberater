@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Privates Klavier",
+    "verkauft: steuerbar?"
+  ],
+  "optionen": [
+    "Ja, Unternehmerstatus genügt",
+    "Nein, nicht im Rahmen des Unternehmens",
+    "Erst ab 25.000 €"
+  ],
+  "pairId": "ust-quiz-ust-0",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Prüfungsfrage",
+    "Privates Klavier",
+    "verkauft: steuerbar?",
+    "Ja, Unternehmerstatus genügt",
+    "Nein, nicht im Rahmen des Unternehmens",
+    "Erst ab 25.000 €",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
