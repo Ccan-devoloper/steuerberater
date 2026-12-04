@@ -1,0 +1,87 @@
+{
+  "format": "minifall",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-5-13",
+  "caption": "Mini-Fall Verschmelzung GmbH auf KG: Welche Anteile nehmen am Übernahmeergebnis teil? Mit der Änderung, die im zweiten Anlauf gern übersehen wird.\n\n▸ Übernahmeergebnis: Wert der übergegangenen Wirtschaftsgüter abzüglich Kosten und Wert der Anteile (§ 4 Abs. 4 S. 1 UmwStG), nur für Anteile, die nach § 5 UmwStG der Übernehmerin zugerechnet werden.\n▸ Anteile im Betriebsvermögen eines Anteilseigners: als zum Buchwert überführt, erhöht um frühere steuerwirksame Abschreibungen, höchstens gemeiner Wert (§ 5 Abs. 3 S. 1 UmwStG).\n▸ Private Anteile im Sinne des § 17 EStG: als mit den Anschaffungskosten eingelegt (§ 5 Abs. 2 UmwStG).\n▸ Neu: § 5 Abs. 2 UmwStG erfasst auch Anteile im Sinne des § 20 Abs. 2 S. 1 Nr. 1 EStG, erstmals für Umwandlungen mit steuerlichem Übertragungsstichtag nach dem 5.12.2024 (§ 27 Abs. 21 UmwStG).\n▸ Unabhängig davon werden die offenen Rücklagen jedem Anteilseigner als Bezüge zugerechnet (§ 7 UmwStG).\n\nFall: Stichtag 31.12.2025 – Selma (70 %, Betriebsvermögen), Timo (29,5 %, privat) und Uwe (0,5 %, privat, gekauft 2019) haben ein Übernahmeergebnis. Variante Stichtag 31.12.2023: Uwe nur Bezüge nach § 7 UmwStG.\n\nZum Schluss: § 5 Abs. 2, 3 und § 27 Abs. 21 UmwStG zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umwandlungssteuerrecht"
+  ],
+  "quellen": [
+    "§ 4 Abs. 4 S. 1 UmwStG",
+    "§ 5 Abs. 2, 3 UmwStG",
+    "§ 7 UmwStG",
+    "§ 27 Abs. 21 UmwStG",
+    "§ 17 Abs. 1 S. 1 EStG",
+    "§ 20 Abs. 2 S. 1 Nr. 1 EStG"
+  ],
+  "slug": "2026-12-04-b1",
+  "kurztitel": "Welche Anteile nehmen am Übernahmeergebnis teil?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Mini-Fall",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Mini-Fall",
+      "text": "Mini-Fall · Übernahme: · Wer ist dabei? · § 5 Abs. 2, 3 UmwStG · Der Fall · + Markier-Guide §§ 5, 27 UmwStG · Kleinanleger · 0,5 % · dabei?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Sachverhalt · Die Lind-GmbH wird zum 31.12.2025 auf eine KG verschmolzen. · Selma hält 70 % im Betriebsvermögen ihres Einzelunternehmens, Timo 29,5 % privat, Uwe 0,5 % privat, gekauft 2019. · Für wen gibt es ein Übernahmeergebnis? · Ich bin Selma."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Die Grundregel · Übernahmeergebnis: übernommene Wirtschaftsgüter minus Kosten minus Wert der Anteile. · § 4 Abs. 4 S. 1 UmwStG · Es entsteht nur für Anteile, die der KG zugerechnet werden. · § 5 UmwStG · Ermittelt wird es für jeden Anteilseigner einzeln. · Wer ist drin?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Selma und Timo sind dabei · Selma, Betriebsvermögen: gilt als zum Buchwert in die KG überführt. · § 5 Abs. 3 S. 1 UmwStG · Erhöht um frühere steuerwirksame Abschreibungen, höchstens gemeiner Wert. · Timo, privat ab 1 %: gilt als mit den Anschaffungskosten eingelegt. · § 5 Abs. 2 UmwStG, § 17 Abs. 1 S. 1 EStG · Und der Kleine?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Uwe: 0,5 % privat · Früher: unter 1 % nur Bezüge, kein Übernahmeergebnis. · § 5 Abs. 2 UmwStG a. F. · Heute erfasst § 5 Abs. 2 auch Anteile nach § 20 Abs. 2 S. 1 Nr. 1 EStG. · § 5 Abs. 2 UmwStG · Für Übertragungsstichtage nach dem 5.12.2024. · § 27 Abs. 21 UmwStG · Auch Uwe!"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Und für alle: § 7 · Die offenen Rücklagen gelten bei jedem Anteilseigner als Kapitalertrag. · § 7 S. 1 UmwStG · Das gilt unabhängig davon, ob ein Übernahmeergebnis ermittelt wird. · § 7 S. 2 UmwStG · Zwei Ebenen!"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Jetzt du · Variante: Steuerlicher Übertragungsstichtag ist der 31.12.2023. · Sonst alles gleich. · Was ändert sich für Uwe? · Nur das Datum?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Lösung · Alte Fassung: Nur Anteile im Sinne des § 17 EStG gelten als eingelegt. · § 27 Abs. 21 UmwStG · Uwe hat kein Übernahmeergebnis, nur Bezüge nach § 7. · § 7 UmwStG · Für Selma und Timo bleibt alles gleich. · Datum prüfen!"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Betriebsvermögen: § 5 Abs. 3 · privat: § 5 Abs. 2 · seit Stichtagen nach dem 5.12.2024 auch unter 1 % · Stichtag prüfen, · dann § 5 zuordnen, · § 7 gilt immer. · Speichern für Klausur 3 · Hattest du Uwe ausgeschlossen? · Weiterwischen: §§ 5, 27 UmwStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "§§ 5, 27 UmwStG (Auszug) · Neu: § 20! · Wert privat · Wert BV · Stichtag 2023: alt · Variante 31.12.2023: alte Fassung · Uwe: nur Bezüge, kein Übernahmeergebnis"
+    }
+  ]
+}

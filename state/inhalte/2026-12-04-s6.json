@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-karte-k3-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Bilanzfall:",
+    "erst der Ansatz"
+  ],
+  "norm": "§ 5 Abs. 1 S. 1 EStG",
+  "punkte": [
+    [
+      "Wem ist es zuzurechnen, gehört es zum Betrieb?",
+      "ok",
+      "§ 39 Abs. 2 Nr. 1 AO"
+    ],
+    [
+      "Erst danach bewerten.",
+      "warn",
+      "§ 6 Abs. 1 EStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Norm des Tages",
+    "Bilanzfall:",
+    "erst der Ansatz",
+    "§ 5 Abs. 1 S. 1 EStG",
+    "Wem ist es zuzurechnen, gehört es zum Betrieb?",
+    "§ 39 Abs. 2 Nr. 1 AO",
+    "Erst danach bewerten.",
+    "§ 6 Abs. 1 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

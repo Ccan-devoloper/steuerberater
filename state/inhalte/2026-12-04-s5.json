@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: ab dem",
+    "Notarvertrag"
+  ],
+  "optionen": [
+    "Mit dem Gründungsbeschluss",
+    "Mit dem Notarvertrag",
+    "Mit der Eintragung"
+  ],
+  "richtig": 1,
+  "text": "Vorgesellschaft und GmbH sind ein Steuersubjekt, wenn die Eintragung folgt.",
+  "norm": "H 1.1 KStH",
+  "pairId": "kst-quiz-kst-0",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Auflösung",
+    "B: ab dem",
+    "Notarvertrag",
+    "Mit dem Gründungsbeschluss",
+    "Mit dem Notarvertrag",
+    "Mit der Eintragung",
+    "Vorgesellschaft und GmbH sind ein Steuersubjekt, wenn die Eintragung folgt.",
+    "H 1.1 KStH"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

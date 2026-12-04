@@ -1,0 +1,74 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "gewst",
+  "klausur": 2,
+  "fachLabel": "Gewerbesteuer",
+  "themaId": "gewst-aufb-gewst-ks-03",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "KG-Anteil verkauft:",
+    "Gewerbesteuer?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Mensch",
+        "a"
+      ],
+      [
+        " direkt beteiligt:",
+        null
+      ]
+    ],
+    [
+      [
+        "frei",
+        "b"
+      ],
+      [
+        ".",
+        null
+      ]
+    ],
+    [
+      [
+        "GmbH",
+        "c"
+      ],
+      [
+        " beteiligt:",
+        null
+      ]
+    ],
+    [
+      [
+        "steuerpflichtig",
+        "c"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 7 S. 2 Nr. 2 GewStG",
+  "sichtbareTexte": [
+    "Gewerbesteuer",
+    "Merksatz",
+    "KG-Anteil verkauft:",
+    "Gewerbesteuer?",
+    "Mensch direkt beteiligt:",
+    "frei.",
+    "GmbH beteiligt:",
+    "steuerpflichtig.",
+    "§ 7 S. 2 Nr. 2 GewStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

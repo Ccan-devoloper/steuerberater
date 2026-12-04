@@ -1,0 +1,51 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "USt-Fall:",
+    "die Reihenfolge"
+  ],
+  "punkte": [
+    [
+      "Steuerbar? Dann steuerfrei?",
+      "ok",
+      "§§ 1, 4 UStG"
+    ],
+    [
+      "Bemessung, Satz, Schuldner, Entstehung.",
+      "ok",
+      "§§ 10, 12, 13, 13a UStG"
+    ],
+    [
+      "Zum Schluss die Vorsteuer.",
+      "ok",
+      "§ 15 UStG"
+    ]
+  ],
+  "icon": "tabler:list-numbers",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Klausurtipp",
+    "USt-Fall:",
+    "die Reihenfolge",
+    "Steuerbar? Dann steuerfrei?",
+    "§§ 1, 4 UStG",
+    "Bemessung, Satz, Schuldner, Entstehung.",
+    "§§ 10, 12, 13, 13a UStG",
+    "Zum Schluss die Vorsteuer.",
+    "§ 15 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

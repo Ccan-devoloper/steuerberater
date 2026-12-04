@@ -1,0 +1,86 @@
+{
+  "format": "kurzvortrag",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-modul-erbst-505",
+  "caption": "Kurzvortrag für die mündliche Prüfung: Wie werden Schulden ohne Zuordnung bei der Erbschaftsteuer verteilt?\n\nEinleitung (1 Min.): Besteuert wird die Bereicherung, soweit sie nicht steuerfrei ist (§ 10 Abs. 1 S. 1 ErbStG); abziehbar sind u. a. die Schulden des Erblassers (§ 10 Abs. 5 Nr. 1 ErbStG).\nHauptteil 1 (3 Min.): Zuordenbare Schulden folgen dem Gegenstand; sie sind nicht abzugsfähig, soweit dieser steuerbefreit ist (§ 10 Abs. 6a S. 1 ErbStG). Beispiel: Darlehen für eine zu Wohnzwecken vermietete Wohnung nur zu 90 % (§ 13d Abs. 1 ErbStG).\nHauptteil 2 (4 Min.): Nicht zuordenbare Schulden werden anteilig allen Gegenständen zugerechnet (§ 10 Abs. 6a S. 3 ErbStG), Schlüssel sind die Nettowerte (§ 10 Abs. 6a S. 5 ErbStG); der auf befreite Gegenstände entfallende Anteil ist nicht abzugsfähig (§ 10 Abs. 6a S. 7 ErbStG).\nSchluss (2 Min.): Die Kosten nach § 10 Abs. 5 Nr. 3 ErbStG – Pauschbetrag 15.000 € – werden nicht verteilt (§ 10 Abs. 6a S. 4 ErbStG). Fazit.\n\nNachfragen: Bei §§ 13a, 13c ErbStG zählt die Summe des begünstigten Vermögens (§ 10 Abs. 6a S. 6 ErbStG); bei beschränkter Steuerpflicht anteiliger Abzug (§ 10 Abs. 6 S. 3, 4 ErbStG).\n\nBeispiel: 50.000 € Steuerschuld des Erblassers, Nettowerte Familienheim (befreit) 400.000 € und Depot 600.000 €: abziehbar 30.000 €.\n\nZum Schluss: § 10 Abs. 6a ErbStG zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#erbschaftsteuer"
+  ],
+  "quellen": [
+    "§ 10 Abs. 1 S. 1 ErbStG",
+    "§ 10 Abs. 5 Nr. 1, Nr. 3 S. 2 ErbStG",
+    "§ 10 Abs. 6 S. 3, 4 ErbStG",
+    "§ 10 Abs. 6a S. 1, 3–7 ErbStG",
+    "§ 13d Abs. 1 ErbStG"
+  ],
+  "slug": "2026-12-04-b2",
+  "kurztitel": "Nicht direkt zuordenbare Schulden und Lasten anteilig verteilen",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Kurzvortrag",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Kurzvortrag",
+      "text": "Kurzvortrag · Schulden ohne · Zuordnung · § 10 Abs. 6a ErbStG · Mündliche · + Markier-Guide § 10 ErbStG",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Deine Gliederung · Einleitung · 1 Min. · § 10 Abs. 1 S. 1 ErbStG · Bereicherung als Ausgangspunkt · Zuordenbare Schulden · 3 Min. · § 10 Abs. 6a S. 1 ErbStG · folgen dem Gegenstand · Der Rest · 4 Min. · § 10 Abs. 6a S. 3, 5 ErbStG · anteilig verteilen · Schluss · 2 Min. · § 10 Abs. 6a S. 4 ErbStG · Ausnahme Pauschbetrag, Fazit · Am Ende: § 10 Abs. 6a markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Einleitung · Besteuert wird die Bereicherung, soweit sie nicht steuerfrei ist. · § 10 Abs. 1 S. 1 ErbStG · Abziehbar sind unter anderem die Schulden des Erblassers. · § 10 Abs. 5 Nr. 1 ErbStG · Leitfrage: Wohin gehört eine Schuld, die zu keinem Gegenstand passt? · Erst die Frage."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Hauptteil 1 · Zuordenbar · Schulden folgen dem Gegenstand, mit dem sie wirtschaftlich zusammenhängen. · Ist er steuerbefreit, sind sie insoweit nicht abzugsfähig. · § 10 Abs. 6a S. 1 ErbStG · Beispiel: Darlehen für eine zu Wohnzwecken vermietete Wohnung nur zu 90 %. · § 13d Abs. 1 ErbStG · Schuld folgt Sache."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Hauptteil 2 · Der Rest · Nicht zuordenbare Schulden werden anteilig allen Gegenständen zugerechnet. · § 10 Abs. 6a S. 3 ErbStG · Schlüssel: Nettowert des Gegenstands zum Nettowert aller Gegenstände. · § 10 Abs. 6a S. 5 ErbStG · Der Anteil eines befreiten Gegenstands ist nicht abzugsfähig. · § 10 Abs. 6a S. 7 ErbStG · Verteilen, dann streichen."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Beispiel für den Vortrag · § 10 Abs. 6a S. 3, 5, 7 ErbStG · Steuerschuld Erblasser · 50.000 € · 40 % Familienheim, befreit · 0 € · 60 % Depot, abziehbar · 30.000 € · Nettowerte 400.000 € zu 600.000 €"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Schluss · Ausnahme: Der Pauschbetrag für Erbfallkosten von 15.000 € wird nicht verteilt. · § 10 Abs. 6a S. 4, Abs. 5 Nr. 3 S. 2 ErbStG · Fazit: zuordnen, Rest verteilen, befreite Anteile streichen. · Punktlandung."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Typische Nachfragen · Was gilt bei begünstigtem Betriebsvermögen? Summe des begünstigten Vermögens statt einzelner Gegenstand. · § 10 Abs. 6a S. 6 ErbStG · Und bei beschränkter Steuerpflicht? Nicht zuordenbare Schulden nur anteilig. · § 10 Abs. 6 S. 3, 4 ErbStG · Noch Fragen?"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Zuordnen · Rest verteilen · befreiten Anteil streichen · Pauschbetrag wird nicht verteilt · Schuld folgt Sache, · Rest nach Nettowert, · befreit heißt: · kein Abzug. · Speichern für Klausur 1 · Schaffst du das in 10 Minuten? · Weiterwischen: § 10 Abs. 6a markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "§ 10 ErbStG (Auszug) · Befreit = weg · Verteilen · Pauschbetrag · Schlüssel · In der Mündlichen: frei erklären · Richtlinien und Erlasse sind dort nicht zur Hand"
+    }
+  ]
+}

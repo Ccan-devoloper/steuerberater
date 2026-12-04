@@ -1,0 +1,60 @@
+{
+  "format": "reel",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Int. Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-3-06",
+  "caption": "Grenzpendlerin: Wann wird man ohne Wohnsitz in Deutschland wie unbeschränkt steuerpflichtig behandelt? 🚌\n\n▸ Auf Antrag werden Personen ohne Wohnsitz und gewöhnlichen Aufenthalt im Inland als unbeschränkt steuerpflichtig behandelt, soweit sie inländische Einkünfte nach § 49 EStG haben (§ 1 Abs. 3 S. 1 EStG).\n▸ Voraussetzung: Die Einkünfte unterliegen mindestens zu 90 % der deutschen Einkommensteuer, oder die übrigen Einkünfte übersteigen den – ggf. nach Wohnsitzstaat gekürzten – Grundfreibetrag nicht (§ 1 Abs. 3 S. 2 EStG).\n▸ Die ausländischen Einkünfte sind durch eine Bescheinigung der ausländischen Steuerbehörde nachzuweisen (§ 1 Abs. 3 S. 5 EStG).\n\nRechnung: 45.000 € Lohn in Deutschland, 4.000 € Mieteinkünfte in Polen: 45.000 ÷ 49.000 = 91,8 % – Antrag möglich.\n\nSpeichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "§ 1 Abs. 3 S. 1, 2, 5 EStG",
+    "§ 49 EStG"
+  ],
+  "slug": "2026-12-04-b3",
+  "kurztitel": "Grenzpendler: Wann lohnt die fiktive unbeschränkte Steuerpflicht?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "rechnung",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Nur beschränkt steuerpflichtig?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die Einkünfte"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die 90-%-Grenze"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die Folge"
+    }
+  ],
+  "sprecher": [
+    "Kasia wohnt in Polen und arbeitet in Görlitz. Nur beschränkt steuerpflichtig? Falsch, auf Antrag geht mehr.",
+    "Lohn in Deutschland: fünfundvierzigtausend Euro. Mieteinkünfte in Polen: viertausend Euro.",
+    "Fünfundvierzig von neunundvierzig sind knapp zweiundneunzig Prozent. Mehr als neunzig, Grenze geschafft.",
+    "Auf Antrag gilt sie als unbeschränkt steuerpflichtig, aber nur mit den deutschen Einkünften. Nachweis aus Polen nötig.",
+    "Merke: Mindestens neunzig Prozent in Deutschland, dann Antrag stellen."
+  ],
+  "dauerS": 37.02,
+  "tempo": 1
+}

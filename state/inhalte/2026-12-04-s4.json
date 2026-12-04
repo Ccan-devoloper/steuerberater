@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Neue GmbH: ab wann",
+    "körperschaftsteuerpflichtig?"
+  ],
+  "optionen": [
+    "Mit dem Gründungsbeschluss",
+    "Mit dem Notarvertrag",
+    "Mit der Eintragung"
+  ],
+  "pairId": "kst-quiz-kst-0",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Prüfungsfrage",
+    "Neue GmbH: ab wann",
+    "körperschaftsteuerpflichtig?",
+    "Mit dem Gründungsbeschluss",
+    "Mit dem Notarvertrag",
+    "Mit der Eintragung",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
