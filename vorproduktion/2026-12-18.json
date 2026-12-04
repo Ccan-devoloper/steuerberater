@@ -1,0 +1,701 @@
+{
+  "datum": "2026-12-18",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "minifall",
+        "themaId": "est-aufb-est-ks2-17-04",
+        "themaTitel": "Wann erhöht ein ausgefallenes Gesellschafterdarlehen die AK?",
+        "fach": "est",
+        "klausur": 2
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "kurzvortrag",
+        "themaId": "umwst-aufb-umw-2-32",
+        "themaTitel": "Wie weit lässt sich eine Einbringung steuerlich zurückbeziehen?",
+        "fach": "umwst",
+        "klausur": 3
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "ust-karte-ust-2",
+        "themaTitel": "Lieferung (§ 3 Abs. 1 UStG)",
+        "fach": "ust",
+        "klausur": 1
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "ust-quiz-ust-14"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "ust-quiz-ust-14"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "est-aufb-est-ks2-17-05"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "persg-modul-persg-6"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "ao-aufb-ao-jacobs-7-9"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "minifall",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": "est-aufb-est-ks2-17-04",
+      "caption": "Mini-Fall § 17 EStG: Erhöht ein ausgefallenes Gesellschafterdarlehen die Anschaffungskosten?\n\nFall: Yara hält 40 % an einer GmbH (Anschaffungskosten 10.000 €). In der Krise 2023 gibt sie 80.000 € Darlehen, weil keine Bank mehr leiht. 2026 wird die GmbH aufgelöst, Yara erhält nichts.\n\nLösung:\n▸ Die Auflösung gilt als Veräußerung; Veräußerungspreis ist der gemeine Wert des zugeteilten Vermögens (§ 17 Abs. 4 S. 1, 2 EStG).\n▸ Darlehensverluste sind nachträgliche Anschaffungskosten, soweit Hingabe oder Stehenlassen in der Krise gesellschaftsrechtlich veranlasst war (§ 17 Abs. 2a S. 3 Nr. 2 EStG). Das ist regelmäßig der Fall, wenn ein fremder Dritter das Darlehen nicht gewährt oder zurückgefordert hätte (§ 17 Abs. 2a S. 4 EStG).\n▸ Verlust: 0 € − 90.000 € = − 90.000 € (§ 17 Abs. 2 S. 1 EStG). Anschaffungskosten nur zu 60 %, auch ohne Erlös, denn die Absicht genügt (§ 3c Abs. 2 S. 1, 7 EStG), der Veräußerungspreis ebenso (§ 3 Nr. 40 S. 1 Buchst. c EStG): − 54.000 €.\n\nKlausurfalle: Fremdüblich gegebene Darlehen erhöhen die Anschaffungskosten nicht; dann ist der Ausfall bei den Einkünften aus Kapitalvermögen zu prüfen (§ 20 Abs. 2 S. 1 Nr. 7 EStG).\n\nZum Schluss: § 3c Abs. 2 und § 17 EStG zum Markieren. Speichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#einkommensteuer"
+      ],
+      "quellen": [
+        "§ 17 Abs. 2 S. 1 EStG",
+        "§ 17 Abs. 2a S. 3 Nr. 2, S. 4 EStG",
+        "§ 17 Abs. 4 S. 1, 2 EStG",
+        "§ 3 Nr. 40 S. 1 Buchst. c EStG",
+        "§ 3c Abs. 2 S. 1, 7 EStG",
+        "§ 20 Abs. 2 S. 1 Nr. 7 EStG"
+      ],
+      "slug": "2026-12-18-b1",
+      "kurztitel": "Wann erhöht ein ausgefallenes Gesellschafterdarlehen die AK?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Mini-Fall",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Mini-Fall",
+          "text": "Mini-Fall · Darlehen weg: · mehr AK? · § 17 Abs. 2a S. 3 Nr. 2 EStG · der Fall · + Markier-Guide §§ 3c, 17 EStG · Darlehen · 80.000 € · ausgefallen",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Der Fall · Yara hält 40 % an einer GmbH, Anschaffungskosten 10.000 €. · 2023 steckt die GmbH in der Krise, keine Bank leiht mehr. Yara gibt 80.000 € Darlehen. · 2026 wird die GmbH aufgelöst. Yara bekommt nichts zurück. · Alles weg?"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Die Frage · Welchen Verlust kann Yara geltend machen, und in welcher Höhe wirkt er sich aus? · Erst lösen, dann weiterwischen · Wie viel zählt?"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Lösung 1: Tatbestand · Die Auflösung der GmbH gilt als Veräußerung. · § 17 Abs. 4 S. 1 EStG · Darlehen in der Krise, kein Fremder hätte geliehen: gesellschaftsrechtlich veranlasst. · § 17 Abs. 2a S. 3 Nr. 2, S. 4 EStG · Der Ausfall erhöht die Anschaffungskosten um 80.000 €. · Also mehr AK"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Lösung 2: Rechnung · § 17 Abs. 2 S. 1, Abs. 4 S. 2 EStG · § 3c Abs. 2 S. 1 EStG · Zugeteiltes Vermögen · 0 € · Anschaffungskosten · 10.000 € · Darlehensausfall · + 80.000 € · Verlust · − 90.000 € · Davon 60 % · − 54.000 € · Teileinkünfte gelten auch beim Verlust"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Fremdüblich gegeben? · Hätte eine Bank zu gleichen Bedingungen geliehen, fehlt die gesellschaftsrechtliche Veranlassung. · § 17 Abs. 2a S. 4 EStG · Dann kein Zuschlag bei § 17. Den Ausfall bei den Kapitaleinkünften prüfen. · § 20 Abs. 2 S. 1 Nr. 7 EStG · Darum die Krise!"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Verlust 90.000 €, davon 60 % = 54.000 € · § 17 Abs. 2a, 4 und § 3c Abs. 2 EStG · Krise prüfen, · Fremdvergleich anstellen, · AK erhöhen, · 60 % ansetzen. · Speichern für Klausur 2 · 60 % bedacht? · Weiterwischen: §§ 3c, 17 EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "§ 17 EStG (Auszug) · nachträgliche AK · Krise! · Fremdvergleich · Auflösung = Verkauf · Weiterwischen: § 3c Abs. 2 EStG · Anschaffungskosten nur zu 60 %"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "§ 3c EStG (Auszug) · VZ egal · 60 % · AK + Darlehen · Yara: − 90.000 € × 60 % · = − 54.000 € Verlust"
+        }
+      ]
+    },
+    "b2": {
+      "format": "kurzvortrag",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": "umwst-aufb-umw-2-32",
+      "caption": "Kurzvortrag für die mündliche Prüfung: Wie weit lässt sich eine Einbringung zurückbeziehen? So füllst du 10 Minuten.\n\nGliederung: Einstieg (1 Min.), Fristen (3 Min.), Folgen (3 Min.), Beispiel (2 Min.), Fazit (1 Min.).\n\nKernaussagen:\n▸ Verschmelzung, Auf- und Abspaltung, Ausgliederung: Stichtag der Schlussbilanz, höchstens acht Monate vor der Anmeldung zum Handelsregister (§ 20 Abs. 6 S. 1, 2 UmwStG).\n▸ Andere Sacheinlagen (Einzelrechtsnachfolge): höchstens acht Monate vor Abschluss des Einbringungsvertrags und vor Übergang des Betriebsvermögens (§ 20 Abs. 6 S. 3 UmwStG).\n▸ Auf Antrag werden Einkommen und Vermögen so ermittelt, als sei das Betriebsvermögen mit Ablauf des Stichtags übergegangen (§ 20 Abs. 5 S. 1 UmwStG).\n▸ Entnahmen und Einlagen nach dem Stichtag werden für Einkommen und Gewerbeertrag nicht zurückbezogen; sie mindern oder erhöhen die Anschaffungskosten der Anteile (§ 20 Abs. 5 S. 2, 3 UmwStG).\n▸ Verlustnutzung im Rückwirkungszeitraum ist begrenzt (§ 20 Abs. 6 S. 4 i. V. m. § 2 Abs. 4 UmwStG).\n\nBeispiel: Vertrag 20.08.2026, Übergang 15.09.2026: Grenzen 20.12.2025 und 15.01.2026; frühester Stichtag 15.01.2026, der 31.12.2025 ist zu früh.\n\nTypische Nachfragen:\n▸ Formwechsel KG in GmbH: §§ 20 bis 23 gelten entsprechend, Rückbezug bis acht Monate vor Anmeldung (§ 25 S. 1, 2 i. V. m. § 9 S. 3 UmwStG).\n▸ Entnahmen im Rückwirkungszeitraum: siehe § 20 Abs. 5 S. 2, 3 UmwStG.\n▸ Widerruf: Nach Auffassung der Verwaltung ist der Antrag unwiderruflich (BMF vom 02.01.2025, UmwStE, Rn. 20.14).\n\nZum Schluss: § 20 Abs. 5, 6 UmwStG zum Markieren. Speichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#umwandlungssteuerrecht"
+      ],
+      "quellen": [
+        "§ 20 Abs. 5 S. 1, 2, 3 UmwStG",
+        "§ 20 Abs. 6 S. 1–4 UmwStG",
+        "§ 2 Abs. 4 UmwStG",
+        "§ 25 S. 1, 2 UmwStG",
+        "§ 9 S. 3 UmwStG",
+        "BMF vom 02.01.2025 (UmwStE), Rn. 20.14"
+      ],
+      "slug": "2026-12-18-b2",
+      "kurztitel": "Wie weit lässt sich eine Einbringung steuerlich zurückbeziehen?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Kurzvortrag",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Kurzvortrag",
+          "text": "Kurzvortrag · Einbringung · zurückbeziehen · § 20 Abs. 5, 6 UmwStG · in 10 Minuten · + Markier-Guide § 20 UmwStG · HÖCHSTENS · 8 · Monate zurück",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Gliederung: 10 Minuten · Einstieg · 1 Min. · Warum zurückbeziehen? · Fristen · 3 Min. · § 20 Abs. 6 UmwStG · Folgen · 3 Min. · § 20 Abs. 5 UmwStG · Beispiel · 2 Min. · ein Datum, ein Ergebnis · Fazit · 1 Min. · Kernsatz wiederholen · Am Ende: § 20 UmwStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Einstieg · Ein Einzelunternehmen soll ab Jahresbeginn als GmbH laufen, der Vertrag kommt erst im August. · Die Rückbeziehung macht die GmbH steuerlich schon ab dem Stichtag zur Trägerin des Betriebs. · Das ist die Frage"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Zwei Wege, zwei Fristen · Umwandlungsgesetz · Verschmelzung, Ausgliederung · Bilanzstichtag höchstens 8 Monate vor Anmeldung · § 20 Abs. 6 S. 1, 2 UmwStG · Einzelrechtsnachfolge · Sacheinlage per Vertrag · Höchstens 8 Monate vor Vertrag und Übergang · § 20 Abs. 6 S. 3 UmwStG · Welcher Weg?"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Folgen · Einkommen und Vermögen beider Seiten: als wäre der Betrieb am Stichtag übergegangen. · § 20 Abs. 5 S. 1 UmwStG · Nur auf Antrag. · § 20 Abs. 5 S. 1 UmwStG · Entnahmen und Einlagen danach wirken nicht zurück, sie ändern die Anschaffungskosten der Anteile. · § 20 Abs. 5 S. 2, 3 UmwStG · Auf Antrag!"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Beispiel: Vertrag im August · § 20 Abs. 6 S. 3 UmwStG · Vertrag · 20.08.2026 · Übergang des Betriebs · 15.09.2026 · Grenze aus Vertrag · 20.12.2025 · Grenze aus Übergang · 15.01.2026 · Wunsch 31.12.2025 · zu früh · Frühester Stichtag: 15.01.2026"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Typische Nachfragen · Gilt das auch beim Formwechsel einer KG in eine GmbH? · Was passiert mit Entnahmen im Rückwirkungszeitraum? · Kann der Antrag später widerrufen werden? · Antworten in der Beschreibung · Noch Fragen?"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Kern: höchstens 8 Monate zurück, auf Antrag · Umwandlung: ab Anmeldung, sonst ab Vertrag und Übergang · Acht Monate max., · Antrag stellen, · Entnahmen gesondert, · beide Grenzen prüfen. · Speichern für Klausur 3 · Bekommst du 10 Minuten voll? · Weiterwischen: § 20 UmwStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "§ 20 UmwStG (Auszug) · Antrag! · Grenze 1 · Grenze 2 · Formwechsel: § 25 S. 2 i. V. m. § 9 S. 3 UmwStG · 8 Monate vor Anmeldung zum Register"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-karte-ust-2",
+      "caption": "Kommissionsgeschäft: eine Lieferung oder zwei? 🪑\n\n▸ Lieferung heißt: Verschaffung der Verfügungsmacht an einem Gegenstand (§ 3 Abs. 1 UStG).\n▸ Beim Kommissionsgeschäft liegt zwischen Kommittent und Kommissionär eine Lieferung vor; verkauft der Kommissionär für den Kommittenten, wird er umsatzsteuerlich wie ein Käufer behandelt (§ 3 Abs. 3 UStG).\n▸ Beispiel: Das Einrichtungshaus verkauft den Tisch der Schreinerin Jola im eigenen Namen für 1.000 € netto, USt 190 €. Jolas Lieferung an das Haus: Erlös abzüglich 10 % Provision = 900 €, USt 171 €.\n\nSpeichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#umsatzsteuer"
+      ],
+      "quellen": [
+        "§ 3 Abs. 1 UStG",
+        "§ 3 Abs. 3 UStG"
+      ],
+      "slug": "2026-12-18-b3",
+      "kurztitel": "Lieferung (§ 3 Abs. 1 UStG)",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "rechnung",
+      "hookStil": "split",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "Kommission: eine Lieferung?"
+        },
+        {
+          "art": "schritt",
+          "titel": "Die Kommission"
+        },
+        {
+          "art": "schritt",
+          "titel": "An den Kunden"
+        },
+        {
+          "art": "schritt",
+          "titel": "An das Haus"
+        }
+      ],
+      "sprecher": [
+        "Tisch über ein Einrichtungshaus verkauft: eine Lieferung? Nein, zwei!",
+        "Schreinerin Jola gibt einen Tisch in Kommission. Das Haus verkauft ihn im eigenen Namen für tausend Euro netto.",
+        "Das Haus liefert an den Kunden: tausend Euro, darauf hundertneunzig Euro Umsatzsteuer.",
+        "Und Jola liefert an das Haus. Entgelt ist der Erlös abzüglich zehn Prozent Provision: neunhundert Euro, Steuer hunderteinundsiebzig.",
+        "Merke: Kommission heißt zwei Lieferungen, der Kommissionär gilt als Abnehmer."
+      ],
+      "dauerS": 37.443,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-quiz-ust-14",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "Treppe aus eigenem",
+        "Holz eingebaut?"
+      ],
+      "optionen": [
+        "Werkleistung",
+        "Werklieferung",
+        "Nicht steuerbar"
+      ],
+      "pairId": "ust-quiz-ust-14",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Prüfungsfrage",
+        "Treppe aus eigenem",
+        "Holz eingebaut?",
+        "Werkleistung",
+        "Werklieferung",
+        "Nicht steuerbar",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-quiz-ust-14",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: Werk-",
+        "lieferung"
+      ],
+      "optionen": [
+        "Werkleistung",
+        "Werklieferung",
+        "Nicht steuerbar"
+      ],
+      "richtig": 1,
+      "text": "Selbst beschaffter Hauptstoff macht die Arbeit zur Lieferung, auch fest eingebaut.",
+      "norm": "§ 3 Abs. 4 UStG",
+      "pairId": "ust-quiz-ust-14",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Auflösung",
+        "B: Werk-",
+        "lieferung",
+        "Werkleistung",
+        "Werklieferung",
+        "Nicht steuerbar",
+        "Selbst beschaffter Hauptstoff macht die Arbeit zur Lieferung, auch fest eingebaut.",
+        "§ 3 Abs. 4 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Darlehen weg: mehr AK?"
+      ],
+      "unter": "Mini-Fall + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Einkommensteuer",
+        "Neu im Feed",
+        "Darlehen weg: mehr AK?",
+        "Mini-Fall + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": "est-aufb-est-ks2-17-05",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "§ 17-Verlust:",
+        "wann gesperrt?"
+      ],
+      "norm": "§ 17 Abs. 2 S. 6 EStG",
+      "punkte": [
+        [
+          "Geschenkt: nur, wenn der Schenker ihn hätte nutzen können.",
+          "warn",
+          null
+        ],
+        [
+          "Gekauft: grundsätzlich fünf Jahre relevant beteiligt.",
+          "warn",
+          null
+        ]
+      ],
+      "sichtbareTexte": [
+        "Einkommensteuer",
+        "Norm des Tages",
+        "§ 17-Verlust:",
+        "wann gesperrt?",
+        "§ 17 Abs. 2 S. 6 EStG",
+        "Geschenkt: nur, wenn der Schenker ihn hätte nutzen können.",
+        "Gekauft: grundsätzlich fünf Jahre relevant beteiligt."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Kurzvortrag Rückwirkung"
+      ],
+      "unter": "Kurzvortrag + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Umwandlungssteuerrecht",
+        "Neu im Feed",
+        "Kurzvortrag Rückwirkung",
+        "Kurzvortrag + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Normen",
+        "genau zitieren"
+      ],
+      "punkte": [
+        [
+          "Mit Absatz, Satz, Nummer.",
+          "ok",
+          null
+        ],
+        [
+          "Paragraf allein reicht selten.",
+          "warn",
+          null
+        ],
+        [
+          "Genau zitiert bringt Punkte.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:book",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Klausurtipp",
+        "Normen",
+        "genau zitieren",
+        "Mit Absatz, Satz, Nummer.",
+        "Paragraf allein reicht selten.",
+        "Genau zitiert bringt Punkte."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-modul-persg-6",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Gesamthand =",
+        "Betriebsvermögen?"
+      ],
+      "punkte": [
+        [
+          "Grundsätzlich ja.",
+          "ok",
+          null
+        ],
+        [
+          "Außer es dient nur dem Privatleben eines Gesellschafters.",
+          "warn",
+          "H 4.2 (11) EStH"
+        ]
+      ],
+      "icon": "tabler:home",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Klausurtipp",
+        "Gesamthand =",
+        "Betriebsvermögen?",
+        "Grundsätzlich ja.",
+        "Außer es dient nur dem Privatleben eines Gesellschafters.",
+        "H 4.2 (11) EStH"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Kommission: eine Lieferung?"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Neu im Feed",
+        "Kommission: eine Lieferung?",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": "ao-aufb-ao-jacobs-7-9",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Nach der",
+        "Außenprüfung"
+      ],
+      "zeilen": [
+        [
+          [
+            "§ 173 ist ",
+            null
+          ],
+          [
+            "gesperrt",
+            "a"
+          ]
+        ],
+        [
+          [
+            "außer bei",
+            null
+          ]
+        ],
+        [
+          [
+            "Hinterziehung",
+            "b"
+          ]
+        ],
+        [
+          [
+            "oder ",
+            null
+          ],
+          [
+            "Leichtfertigkeit",
+            "c"
+          ]
+        ]
+      ],
+      "norm": "§ 173 Abs. 2 S. 1 AO",
+      "sichtbareTexte": [
+        "Abgabenordnung",
+        "Merksatz",
+        "Nach der",
+        "Außenprüfung",
+        "§ 173 ist gesperrt",
+        "außer bei",
+        "Hinterziehung",
+        "oder Leichtfertigkeit",
+        "§ 173 Abs. 2 S. 1 AO"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-04T02:04:59Z",
+    "pfad": "vorproduktion/2026-12-18/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
