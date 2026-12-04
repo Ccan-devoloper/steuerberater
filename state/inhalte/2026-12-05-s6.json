@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-modul-erbst-506",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Bereicherung,",
+    "dann abrunden"
+  ],
+  "norm": "§ 10 Abs. 1 S. 6 ErbStG",
+  "punkte": [
+    [
+      "Erbfallkosten: 15.000 € ohne Nachweis.",
+      "ok",
+      "§ 10 Abs. 5 Nr. 3 S. 2 ErbStG"
+    ],
+    [
+      "Nach dem Freibetrag auf volle Hundert abrunden.",
+      "warn",
+      "§ 16 ErbStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Erbschaftsteuer",
+    "Norm des Tages",
+    "Bereicherung,",
+    "dann abrunden",
+    "§ 10 Abs. 1 S. 6 ErbStG",
+    "Erbfallkosten: 15.000 € ohne Nachweis.",
+    "§ 10 Abs. 5 Nr. 3 S. 2 ErbStG",
+    "Nach dem Freibetrag auf volle Hundert abrunden.",
+    "§ 16 ErbStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

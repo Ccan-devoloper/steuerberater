@@ -1,0 +1,83 @@
+{
+  "format": "rechenweg",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-aufb-kst-ks-6-02",
+  "caption": "Mehr als die Hälfte der GmbH-Anteile verkauft: Was bleibt vom Verlustvortrag? Der Rechenweg zu § 8c KStG.\n\n1. Schädlicher Beteiligungserwerb: innerhalb von fünf Jahren mehr als 50 % an einen Erwerber oder ihm nahestehende Personen; eine Gruppe mit gleichgerichteten Interessen gilt als ein Erwerber (§ 8c Abs. 1 S. 1, 2 KStG).\n2. Ausnahmen: Konzernklausel (§ 8c Abs. 1 S. 4 KStG) und Verlust bis zur Höhe der stillen Reserven (§ 8c Abs. 1 S. 5 KStG).\n3. Nicht mehr abziehbar sind nur die bis zum schädlichen Erwerb nicht genutzten Verluste – ein bis dahin erzielter Gewinn kann noch verrechnet werden (§ 8c Abs. 1 S. 1 KStG).\n4. Der Untergang gilt auch für Gewerbeverluste (§ 10a S. 10 GewStG).\n\nRechnung: 300.000 € Verlustvortrag − 80.000 € Gewinn bis zum Erwerb = 220.000 € gehen unter; 40.000 € Einkommen im zweiten Halbjahr. Variante mit 150.000 € stillen Reserven: 150.000 € bleiben, davon 40.000 € verrechnet, Verlustvortrag 110.000 €, Untergang 70.000 €.\n\nZum Schluss: § 8c KStG zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#körperschaftsteuer"
+  ],
+  "quellen": [
+    "§ 8c Abs. 1 S. 1, 2, 4, 5 KStG",
+    "§ 10a S. 10 GewStG"
+  ],
+  "slug": "2026-12-05-b2",
+  "kurztitel": "Mehr als die Hälfte übertragen: Wann gehen Verluste unter?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Rechenweg",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Rechenweg",
+      "text": "Rechenweg · 60 % verkauft: · Verlust weg? · § 8c Abs. 1 KStG · in 4 Schritten · + Markier-Guide § 8c KStG · Verlustvortrag · 300.000 € · was bleibt?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Der Rechenweg · Quote prüfen · § 8c Abs. 1 S. 1 KStG · mehr als 50 % in fünf Jahren · Ausnahmen prüfen · § 8c Abs. 1 S. 4, 5 KStG · Konzern, stille Reserven · Gewinn bis Erwerb · § 8c Abs. 1 S. 1 KStG · noch mit Altverlust verrechnen · Rest streichen · § 10a S. 10 GewStG · auch bei der Gewerbesteuer · Am Ende: § 8c KStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Der Fall · 300.000 € Verlustvortrag hat die Wellenbrecher-GmbH zum 31.12.2025. · Am 1.7.2026 kauft Bea 60 % der Anteile. Gewinn bis 30.6.: 80.000 €, danach 40.000 €. Keine stillen Reserven. · Was bleibt vom Verlust? · Ich bin Bea."
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "1 · Schädlicher Erwerb? · 60 % an eine Erwerberin, also mehr als die Hälfte. · § 8c Abs. 1 S. 1 KStG · Mehrere Erwerber zählen nur zusammen, wenn sie gleichgerichtete Interessen haben. · § 8c Abs. 1 S. 2 KStG · Folge: nicht genutzte Verluste fallen vollständig weg. · Alles oder nichts."
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "2 · Gewinn bis zum Erwerb · Weg sind nur Verluste, die bis zum Erwerb nicht genutzt sind. · § 8c Abs. 1 S. 1 KStG · Den Gewinn bis 30.6. darf die GmbH noch mit dem Altverlust verrechnen. · Stille Reserven retten Verlust · § 8c Abs. 1 S. 5 KStG · Erst verrechnen!"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Rechenweg 2026 · § 8c Abs. 1 S. 1 KStG · Verlustvortrag · 300.000 € · − Gewinn bis 30.6. · 80.000 € · Verlust geht unter · 220.000 € · Einkommen 2. Halbjahr · 40.000 €"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Jetzt du · Variante: Zum 1.7.2026 hat die GmbH stille Reserven von insgesamt 150.000 €. · Wie viel Verlust bleibt, und was versteuert sie 2026? · Rechnest du mit?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Lösung · § 8c Abs. 1 S. 5 KStG · Nicht genutzter Verlust · 220.000 € · Durch Reserven gedeckt · 150.000 € · Verrechnet, 2. Halbjahr · − 40.000 € · Vortrag 31.12.2026 · 110.000 € · Einkommen 2026: 0 €, Untergang 70.000 €"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Über 50 % an eine Erwerberin: Verlust weg · Gewinn bis Erwerb und Reserven retten · Quote über 50 %, · erst verrechnen, · Reserven retten, · Rest ist weg. · Speichern für Klausur 2 · 80.000 € verrechnet? · Weiterwischen: § 8c KStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "§ 8c KStG Verlustabzug (Auszug) · Quote · Zeitpunkt · Rettung · Daneben: § 10a S. 10 GewStG · Gilt auch für den Gewerbeverlust"
+    }
+  ]
+}

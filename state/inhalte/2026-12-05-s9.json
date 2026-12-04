@@ -1,0 +1,76 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-karte-k3-20",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "SBV I oder",
+    "SBV II?"
+  ],
+  "zeilen": [
+    [
+      [
+        "SBV I",
+        "a"
+      ],
+      [
+        ": dient dem Betrieb,",
+        null
+      ]
+    ],
+    [
+      [
+        "SBV II",
+        "b"
+      ],
+      [
+        ": der Beteiligung;",
+        null
+      ]
+    ],
+    [
+      [
+        "beides ",
+        null
+      ],
+      [
+        "notwendig",
+        "c"
+      ],
+      [
+        " oder",
+        null
+      ]
+    ],
+    [
+      [
+        "gewillkürt",
+        "c"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Merksatz",
+    "SBV I oder",
+    "SBV II?",
+    "SBV I: dient dem Betrieb,",
+    "SBV II: der Beteiligung;",
+    "beides notwendig oder",
+    "gewillkürt."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

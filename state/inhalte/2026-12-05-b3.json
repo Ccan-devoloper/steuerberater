@@ -1,0 +1,62 @@
+{
+  "format": "reel",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-formel-abzinsung",
+  "caption": "Abzinsung in der Steuerbilanz: Schulden oder Rückstellungen? ⏳\n\n▸ Verbindlichkeiten: Ansatz mit dem Rückzahlungsbetrag (§ 6 Abs. 1 Nr. 3 EStG). Die frühere Abzinsung unverzinslicher Verbindlichkeiten mit 5,5 % entfällt für Wirtschaftsjahre, die nach dem 31.12.2022 enden, auf Antrag auch früher (§ 52 Abs. 12 S. 2, 3 EStG).\n▸ Rückstellungen: weiterhin mit 5,5 % abzuzinsen; ausgenommen sind Laufzeiten unter zwölf Monaten sowie verzinsliche oder auf Anzahlungen beruhende Verpflichtungen (§ 6 Abs. 1 Nr. 3a Buchst. e EStG).\n▸ Handelsbilanz: Rückstellungen mit Restlaufzeit über einem Jahr mit dem durchschnittlichen Marktzinssatz der vergangenen sieben Geschäftsjahre, Altersversorgung zehn Jahre (§ 253 Abs. 2 S. 1 HGB).\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§ 6 Abs. 1 Nr. 3 EStG",
+    "§ 52 Abs. 12 S. 2, 3 EStG",
+    "§ 6 Abs. 1 Nr. 3a Buchst. e EStG",
+    "§ 253 Abs. 2 S. 1 HGB"
+  ],
+  "slug": "2026-12-05-b3",
+  "kurztitel": "Auf- und Abzinsung",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "gegensatz",
+  "hookStil": "knall",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "5,5 % Abzinsung für Schulden?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Verbindlichkeit"
+    },
+    {
+      "art": "schritt",
+      "titel": "Rückstellung"
+    },
+    {
+      "art": "schritt",
+      "titel": "Handelsbilanz"
+    }
+  ],
+  "sprecher": [
+    "Fünfeinhalb Prozent Abzinsung in der Steuerbilanz, auch für Schulden? Falsch. Nur noch für Rückstellungen.",
+    "Unverzinsliche Schuld: immer der Rückzahlungsbetrag. Die Abzinsung ist weg für Wirtschaftsjahre, die nach zweitausendzweiundzwanzig enden.",
+    "Rückstellung mit Laufzeit ab zwölf Monaten: weiter mit fünfeinhalb Prozent abzinsen, wenn sie unverzinslich ist.",
+    "Handelsbilanz: Rückstellungen über ein Jahr mit dem Durchschnittszins der letzten sieben Jahre.",
+    "Merke: Schulden nicht abzinsen, Rückstellungen schon."
+  ],
+  "dauerS": 35.8,
+  "tempo": 1
+}

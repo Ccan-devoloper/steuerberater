@@ -1,0 +1,38 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-quiz-k3-17",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: Lifo"
+  ],
+  "optionen": [
+    "Fifo",
+    "Lifo",
+    "Hifo"
+  ],
+  "richtig": 1,
+  "text": "Nur für Bilanzierer und nur, wenn es den GoB entspricht.",
+  "norm": "§ 6 Abs. 1 Nr. 2a S. 1 EStG",
+  "pairId": "bilanz-quiz-k3-17",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Auflösung",
+    "B: Lifo",
+    "Fifo",
+    "Lifo",
+    "Hifo",
+    "Nur für Bilanzierer und nur, wenn es den GoB entspricht.",
+    "§ 6 Abs. 1 Nr. 2a S. 1 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

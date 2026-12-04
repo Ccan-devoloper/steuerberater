@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-3-09",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Beschränkt",
+    "steuerpflichtig?"
+  ],
+  "punkte": [
+    [
+      "Kein Wohnsitz, kein gewöhnlicher Aufenthalt, aber inländische Einkünfte.",
+      "ok",
+      "§ 1 Abs. 4 EStG"
+    ],
+    [
+      "Besteuert wird nur, was § 49 EStG erfasst.",
+      "warn",
+      "§ 49 Abs. 1 EStG"
+    ]
+  ],
+  "icon": "tabler:world",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Internationales Steuerrecht",
+    "Klausurtipp",
+    "Beschränkt",
+    "steuerpflichtig?",
+    "Kein Wohnsitz, kein gewöhnlicher Aufenthalt, aber inländische Einkünfte.",
+    "§ 1 Abs. 4 EStG",
+    "Besteuert wird nur, was § 49 EStG erfasst.",
+    "§ 49 Abs. 1 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

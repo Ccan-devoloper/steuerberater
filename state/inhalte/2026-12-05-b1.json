@@ -1,0 +1,78 @@
+{
+  "format": "klausurtechnik",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-frei-klausurtechnik-einspruch",
+  "caption": "Klausurtechnik für den AO-Teil in Klausur 1: Fahrplan, Zeit und Fristen, die man sehen kann.\n\n1. Erst die Aufgabenstellung lesen: Was genau ist gefragt?\n2. Zulässigkeit knapp prüfen, je Punkt ein Satz mit Norm (§ 358 S. 1 AO).\n3. Begründetheit ausführlich, dort liegen die meisten Punkte.\n4. Ergebnis hinschreiben.\n\nZeit: Die Bearbeitungszeit beträgt höchstens sechs Stunden (§ 18 Abs. 1 S. 3 DVStB); am Ende wird abgegeben, auch wenn die Arbeit unvollendet ist (§ 20 Abs. 2 S. 1 DVStB).\n\nFristen als Kette: Aufgabe zur Post Montag, 2.11.2026; Bekanntgabe am vierten Tag, 6.11.2026 (§ 122 Abs. 2 Nr. 1 AO); Einspruchsfrist ein Monat (§ 355 Abs. 1 S. 1 AO), rechnerisches Ende Sonntag, 6.12.2026; Fristende Montag, 7.12.2026 (§ 108 Abs. 3 AO).\n\nPunktefresser: drei statt vier Tage, Wochenende am Fristende übersehen, keine Änderungsnorm genannt.\n\nZum Schluss: §§ 108, 122, 355 AO zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#abgabenordnung"
+  ],
+  "quellen": [
+    "§ 358 S. 1 AO",
+    "§ 122 Abs. 2 Nr. 1 AO",
+    "§ 355 Abs. 1 S. 1 AO",
+    "§ 108 Abs. 3 AO",
+    "§ 18 Abs. 1 S. 3 DVStB",
+    "§ 20 Abs. 2 S. 1 DVStB",
+    "§ 108 Abs. 1 AO"
+  ],
+  "slug": "2026-12-05-b1",
+  "kurztitel": "AO-Teil der Klausur 1: Einspruchsfall aufbauen, Fristen sichtbar rechnen",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Klausurtechnik",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Klausurtechnik",
+      "text": "Klausurtechnik · AO-Teil: · der Fahrplan · für Klausur 1 · + Markier-Guide § 108 AO",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Der Fahrplan · Frage zuerst · Was genau ist gefragt? · Zulässigkeit kurz · § 358 S. 1 AO · je Punkt ein Satz · Begründetheit ausführlich · hier liegen die Punkte · Ergebnis hinschreiben · Erfolg ja oder nein · Am Ende: § 108 AO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Zeit einteilen · Die Bearbeitungszeit beträgt höchstens sechs Stunden für die ganze Klausur. · § 18 Abs. 1 S. 3 DVStB · AO-Teil nach seinen Punkten gewichten, Endzeit an den Rand schreiben. · Am Ende wird abgegeben, auch unvollendet. · § 20 Abs. 2 S. 1 DVStB · Uhr im Blick!"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Fristen als Kette · 2.11. · Bescheid zur Post (Mo) · 6.11. · gilt als bekannt gegeben · § 122 Abs. 2 Nr. 1 AO · 6.12. · Monatsende: Sonntag · § 355 Abs. 1 S. 1 AO · 7.12. · Fristende am Montag · § 108 Abs. 3 AO · Jeder Schritt zählt."
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Sauber darstellen · Zulässigkeit: Statthaftigkeit, Form, Frist, Beschwer, je Punkt Ergebnis und Norm. · Ausführlich nur, wo der Sachverhalt ein Problem einbaut. · Jedes Datum mit Wochentag notieren. · Wo steckt das Problem?"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Drei Punktefresser · Mit drei statt vier Tagen gerechnet: Seit 2025 gilt der vierte Tag. · § 122 Abs. 2 Nr. 1 AO · Wochenende am Fristende übersehen. · § 108 Abs. 3 AO · Begründetheit geprüft, aber keine Änderungsnorm genannt. · Alle drei schon erlebt?"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Frage lesen · Zulässigkeit kurz · Begründetheit tief · Fristen als Kette mit Wochentag · Frage zuerst, · Zulässigkeit knapp, · Fristen als Kette, · Ergebnis hinschreiben. · Speichern für Klausur 1 · Wo verlierst du im AO-Teil Zeit? · Weiterwischen: § 108 AO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "§§ 108, 122, 355 AO (Auszug) · Monatsende nach BGB · Wochenende: Montag · Vier Tage · Ein Monat · Post Mo 2.11., bekannt Fr 6.11. · 6.12. ist Sonntag: Fristende Mo 7.12."
+    }
+  ]
+}

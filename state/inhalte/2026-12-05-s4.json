@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-quiz-k3-17",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Steuerlich erlaubte",
+    "Verbrauchsfolge?"
+  ],
+  "optionen": [
+    "Fifo",
+    "Lifo",
+    "Hifo"
+  ],
+  "pairId": "bilanz-quiz-k3-17",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Prüfungsfrage",
+    "Steuerlich erlaubte",
+    "Verbrauchsfolge?",
+    "Fifo",
+    "Lifo",
+    "Hifo",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
