@@ -1,0 +1,705 @@
+{
+  "datum": "2026-12-19",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "klausurtechnik",
+        "themaId": "klausurtechnik-k3-2026-51",
+        "themaTitel": "Bilanzklausur: Punkte sichern, Textziffer für Textziffer",
+        "fach": "bilanz",
+        "klausur": 3
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "rechenweg",
+        "themaId": "ao-aufb-ao-jacobs-8-14",
+        "themaTitel": "Einspruch gegen Änderungsbescheid: Wie weit darf angefochten werden?",
+        "fach": "ao",
+        "klausur": 1
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "kst-karte-kst-4",
+        "themaTitel": "§ 8b Dividende",
+        "fach": "kst",
+        "klausur": 2
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "kst-quiz-kst-2"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "kst-quiz-kst-2"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "umwst-aufb-umw-2-45"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "ust-karte-ust-3"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "kst-karte-kst-6"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "klausurtechnik",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "klausurtechnik-k3-2026-51",
+      "caption": "Klausurtechnik für die Bilanzklausur: so sicherst du Punkte, Textziffer für Textziffer.\n\n1. Erst Aufgaben und Punkteverteilung aller Teile lesen, dann den Sachverhalt.\n2. Zeit planen: Bearbeitungszeit durch Gesamtpunkte ergibt die Minuten pro Punkt. Die Bearbeitungszeit beträgt höchstens sechs Stunden (§ 18 Abs. 1 S. 3 DVStB).\n3. Jede Textziffer einzeln lösen; hakt eine, Annahme notieren und weiter.\n4. Festes Raster in jeder Textziffer: Ansatz, Bewertung, Folgen (Bilanzposten, Buchungssatz, Gewinnauswirkung). Bewertungsmaßstäbe stehen in § 6 Abs. 1 Nr. 1 und 2 EStG.\n5. Die letzten Minuten: offene Textziffern mit Ergebnis und Norm anreißen, keine neue Großbaustelle.\n\nTypische Punktverluste: Ergebnis ohne Norm, Handels- und Steuerbilanz vermischt, Gewinnauswirkung vergessen.\n\nIn der schriftlichen Prüfung sind Markierungen im Gesetzestext zulässig, Anmerkungen nicht.\n\nZum Schluss: § 6 Abs. 1 EStG zum Markieren. Speichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#bilanzsteuerrecht"
+      ],
+      "quellen": [
+        "§ 18 Abs. 1 S. 3 DVStB",
+        "§ 6 Abs. 1 Nr. 1, 2 EStG"
+      ],
+      "slug": "2026-12-19-b1",
+      "kurztitel": "Bilanzklausur: Punkte sichern, Textziffer für Textziffer",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Klausurtechnik",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Klausurtechnik",
+          "text": "Klausurtechnik · Bilanzklausur: · Punkte sichern · in 5 Schritten · + Markier-Guide § 6 EStG",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "Strategie in 5 Schritten · Punkte je Teil notieren · Zeit nach Punkten planen · Jede Textziffer einzeln · Festes Lösungsraster · Rest kurz anreißen · Am Ende: § 6 EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "1 + 2 · Punkte und Zeit · Erst Aufgaben und Punkte aller Teile lesen, dann den Sachverhalt. · Bearbeitungszeit durch Gesamtpunkte: Minuten pro Punkt. · Beispiel: 360 Minuten, 100 Punkte, gut 3,5 Minuten pro Punkt. · Uhr im Blick"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "3 · Textziffer für Textziffer · Jede Textziffer ist ein eigener kleiner Fall mit eigenen Punkten. · Eine hakt? Annahme notieren und weiter. · Ein sauberer Weg bringt auch bei falscher Zahl oft Teilpunkte. · Nicht festbeißen"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "4 · Festes Raster · Ansatz: Wirtschaftsgut, Zurechnung, Betriebsvermögen? · Bewertung: Maßstab, Anschaffungs- oder Herstellungskosten, AfA, Teilwert. · Folgen: Bilanzposten, Buchungssatz, Gewinnauswirkung. · Immer gleich"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "Hier gehen Punkte verloren · Ergebnis ohne Norm. · Handelsbilanz und Steuerbilanz vermischt. · Gewinnauswirkung vergessen. · Kenn ich!"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "5 · Die letzten 20 Minuten · Offene Textziffern kurz anreißen: Ergebnis und Norm. · Keine neue Großbaustelle beginnen. · Gewinnauswirkungen zusammenfassen, wenn verlangt. · Abgabe sicher"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "Faustregel: Zeit durch Punkte = Minuten pro Punkt · Jede Textziffer: Ansatz, Bewertung, Folgen · Punkte zuerst lesen, · Zeit je Punkt planen, · Raster durchziehen, · Rest anreißen. · Speichern für Klausur 3 · Wie planst du die Zeit? · Weiterwischen: § 6 EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "§ 6 Abs. 1 EStG (Auszug) · abnutzbares AV · AfA abziehen · nur bei Dauer · Boden, Vorräte · Markieren ist in der Klausur erlaubt · Anmerkungen im Gesetzestext nicht"
+        }
+      ]
+    },
+    "b2": {
+      "format": "rechenweg",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": "ao-aufb-ao-jacobs-8-14",
+      "caption": "Einspruch gegen einen Änderungsbescheid: Wie weit darf angefochten werden? Der Rechenweg.\n\nFall: ESt 2023 bestandskräftig 18.000 €. Wegen verschwiegener Mieteinnahmen ändert das Finanzamt auf 20.400 € (§ 173 Abs. 1 Nr. 1 AO). Im Einspruch macht Lasse grob nachlässig vergessene Fortbildungskosten geltend (Steuer − 3.100 €).\n\n▸ Änderungsbescheide können nur insoweit angegriffen werden, als die Änderung reicht (§ 351 Abs. 1 AO). Die Minderung wirkt also nur bis zu 18.000 €.\n▸ Eine eigene Korrekturnorm für die Minderung fehlt: § 173 Abs. 1 Nr. 2 S. 1 AO scheitert am groben Verschulden.\n▸ Ausnahme: Hängen die Kosten mit den neuen Mieteinnahmen zusammen, ist das Verschulden unbeachtlich (§ 173 Abs. 1 Nr. 2 S. 2 AO); dann trägt diese Norm die volle Minderung.\n▸ Ergebnis: Festsetzung 18.000 €, nicht 17.300 €.\n\nZum Schluss: §§ 173, 351 AO zum Markieren. Speichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#abgabenordnung"
+      ],
+      "quellen": [
+        "§ 351 Abs. 1 AO",
+        "§ 173 Abs. 1 Nr. 1, 2 AO",
+        "§ 355 Abs. 1 S. 1 AO",
+        "§ 367 Abs. 2 S. 2 AO"
+      ],
+      "slug": "2026-12-19-b2",
+      "kurztitel": "Einspruch gegen Änderungsbescheid: Wie weit darf angefochten werden?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Rechenweg",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Rechenweg",
+          "text": "Rechenweg · Einspruch: · wie weit? · § 351 Abs. 1 AO · mit Zahlen · + Markier-Guide § 351 AO · Änderung · + 2.400 € · Spielraum?",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "In 4 Schritten · Erstbescheid bestandskräftig? · § 355 Abs. 1 S. 1 AO · Änderung rechtmäßig? · § 173 Abs. 1 Nr. 1 AO · Eigene Norm für Einwände? · §§ 172 ff. AO · Sonst: nur bis zur Änderung · § 351 Abs. 1 AO · Am Ende: § 351 AO markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Der Fall · Lasses ESt-Bescheid 2023: 18.000 €, bestandskräftig. · Das Finanzamt erfährt von verschwiegenen Mieteinnahmen und ändert auf 20.400 €. · Lasse legt Einspruch ein und will grob nachlässig vergessene Fortbildungskosten: minus 3.100 € Steuer. · Jetzt alles?"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Jetzt du · Auf welchen Betrag setzt das Finanzamt die Steuer nach dem Einspruch fest? · Erst rechnen, dann weiterwischen · 17.300 €?"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Lösung · § 351 Abs. 1 AO · § 173 Abs. 1 Nr. 1 AO · Bestandskräftig · 18.000 € · Änderung · + 2.400 € · Angefochten · 20.400 € · Fortbildungskosten · − 3.100 € · Untergrenze · 18.000 € · Festsetzung: 18.000 €"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Nicht 17.300 € · Einwände gegen den Änderungsbescheid wirken nur, soweit die Änderung reicht. · § 351 Abs. 1 AO · 700 € der Minderung bleiben verloren. · Nur bis 18.000?"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Ausnahme: eigene Norm · Trägt eine Korrekturnorm die Minderung selbst, gilt die Grenze nicht. · § 351 Abs. 1 Hs. 2 AO · Etwa: Kosten hängen mit den Mieteinnahmen zusammen, dann ist das Verschulden unbeachtlich. · § 173 Abs. 1 Nr. 2 S. 2 AO · Zusammenhang prüfen"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Antwort: 18.000 €, nicht 17.300 € · Die Änderung (+ 2.400 €) ist der Rahmen · Änderung ist der Rahmen, · darunter nur mit · eigener Korrekturnorm. · Speichern für Klausur 1 · Hast du 17.300 € gerechnet? · Weiterwischen: § 351 AO markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "§§ 173, 351 AO (Auszug) · Zusammenhang · Rahmen · eigene Norm? · Verböserung: § 367 Abs. 2 S. 2 AO · Nur nach Hinweis, dann Rücknahme möglich"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-karte-kst-4",
+      "caption": "§ 8b KStG: Dividende an die GmbH – 95 % frei oder voll steuerpflichtig? 💶\n\n▸ Bezüge aus Beteiligungen bleiben bei der Einkommensermittlung außer Ansatz (§ 8b Abs. 1 S. 1 KStG); 5 % gelten als nicht abziehbare Betriebsausgaben (§ 8b Abs. 5 S. 1 KStG).\n▸ Streubesitz: Betrug die Beteiligung zu Beginn des Kalenderjahres unmittelbar weniger als 10 %, ist die Dividende voll zu berücksichtigen (§ 8b Abs. 4 S. 1 KStG).\n▸ Der Erwerb einer Beteiligung von mindestens 10 % gilt als zu Beginn des Kalenderjahres erfolgt (§ 8b Abs. 4 S. 6 KStG).\n\nSpeichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#körperschaftsteuer"
+      ],
+      "quellen": [
+        "§ 8b Abs. 1 S. 1 KStG",
+        "§ 8b Abs. 4 S. 1, 6 KStG",
+        "§ 8b Abs. 5 S. 1 KStG"
+      ],
+      "slug": "2026-12-19-b3",
+      "kurztitel": "§ 8b Dividende",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "gegensatz",
+      "hookStil": "kippen",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "Dividende an GmbH: immer 95 % frei?"
+        },
+        {
+          "art": "schritt",
+          "titel": "Ab 10 %"
+        },
+        {
+          "art": "schritt",
+          "titel": "Streubesitz"
+        },
+        {
+          "art": "schritt",
+          "titel": "Zukauf im Jahr"
+        }
+      ],
+      "sprecher": [
+        "Dividende an die GmbH ist immer zu fünfundneunzig Prozent steuerfrei? Nicht bei Streubesitz.",
+        "Ab zehn Prozent zu Jahresbeginn bleibt die Dividende außer Ansatz. Fünf Prozent gelten als nicht abziehbar.",
+        "Unter zehn Prozent ist Streubesitz: Die Dividende ist voll steuerpflichtig.",
+        "Achtung: Kauft die GmbH im Jahr auf einen Schlag mindestens zehn Prozent, gilt das als Erwerb zu Jahresbeginn.",
+        "Merke: Ab zehn Prozent zu Jahresbeginn fünfundneunzig Prozent frei, darunter voll."
+      ],
+      "dauerS": 36.221,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-2",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "vGA: Wer hat",
+        "den Vorteil?"
+      ],
+      "optionen": [
+        "Die GmbH selbst",
+        "Gesellschafter oder nahestehende Person",
+        "Das Finanzamt"
+      ],
+      "pairId": "kst-quiz-kst-2",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Prüfungsfrage",
+        "vGA: Wer hat",
+        "den Vorteil?",
+        "Die GmbH selbst",
+        "Gesellschafter oder nahestehende Person",
+        "Das Finanzamt",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-2",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: Gesellschafter",
+        "oder Nahestehende"
+      ],
+      "optionen": [
+        "Die GmbH selbst",
+        "Gesellschafter oder nahestehende Person",
+        "Das Finanzamt"
+      ],
+      "richtig": 1,
+      "text": "Die GmbH verliert Vermögen, veranlasst durch das Gesellschaftsverhältnis.",
+      "norm": "R 8.5 Abs. 1 KStR",
+      "pairId": "kst-quiz-kst-2",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Auflösung",
+        "B: Gesellschafter",
+        "oder Nahestehende",
+        "Die GmbH selbst",
+        "Gesellschafter oder nahestehende Person",
+        "Das Finanzamt",
+        "Die GmbH verliert Vermögen, veranlasst durch das Gesellschaftsverhältnis.",
+        "R 8.5 Abs. 1 KStR"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Bilanzklausur: Punkte sichern"
+      ],
+      "unter": "Klausurtechnik + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Neu im Feed",
+        "Bilanzklausur: Punkte sichern",
+        "Klausurtechnik + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": "umwst-aufb-umw-2-45",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Einbringungs-",
+        "gewinn I"
+      ],
+      "norm": "§ 22 Abs. 1 S. 3 UmwStG",
+      "punkte": [
+        [
+          "Gemeiner Wert am Stichtag minus Kosten minus Wertansatz der GmbH.",
+          "ok",
+          null
+        ],
+        [
+          "Je abgelaufenes Zeitjahr ein Siebtel weniger.",
+          "warn",
+          null
+        ]
+      ],
+      "sichtbareTexte": [
+        "Umwandlungssteuerrecht",
+        "Norm des Tages",
+        "Einbringungs-",
+        "gewinn I",
+        "§ 22 Abs. 1 S. 3 UmwStG",
+        "Gemeiner Wert am Stichtag minus Kosten minus Wertansatz der GmbH.",
+        "Je abgelaufenes Zeitjahr ein Siebtel weniger."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Änderungsbescheid anfechten"
+      ],
+      "unter": "Rechenweg + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Abgabenordnung",
+        "Neu im Feed",
+        "Änderungsbescheid anfechten",
+        "Rechenweg + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Unklarer",
+        "Sachverhalt?"
+      ],
+      "punkte": [
+        [
+          "Annahme kurz offenlegen.",
+          "ok",
+          null
+        ],
+        [
+          "Dann konsequent weiterlösen.",
+          "ok",
+          null
+        ],
+        [
+          "Nie den Fall umdeuten.",
+          "warn",
+          null
+        ]
+      ],
+      "icon": "tabler:help-circle",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Klausurtipp",
+        "Unklarer",
+        "Sachverhalt?",
+        "Annahme kurz offenlegen.",
+        "Dann konsequent weiterlösen.",
+        "Nie den Fall umdeuten."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-karte-ust-3",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Sonstige",
+        "Leistung"
+      ],
+      "punkte": [
+        [
+          "Alles, was keine Lieferung ist.",
+          "ok",
+          "§ 3 Abs. 9 S. 1 UStG"
+        ],
+        [
+          "Auch Dulden oder Unterlassen.",
+          "ok",
+          "§ 3 Abs. 9 S. 2 UStG"
+        ]
+      ],
+      "icon": "tabler:hand-stop",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Klausurtipp",
+        "Sonstige",
+        "Leistung",
+        "Alles, was keine Lieferung ist.",
+        "§ 3 Abs. 9 S. 1 UStG",
+        "Auch Dulden oder Unterlassen.",
+        "§ 3 Abs. 9 S. 2 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Dividende: immer 95 % frei?"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Neu im Feed",
+        "Dividende: immer 95 % frei?",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-karte-kst-6",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Einlagekonto:",
+        "wann verwendet?"
+      ],
+      "zeilen": [
+        [
+          [
+            "Erst ",
+            null
+          ],
+          [
+            "ausschüttbarer",
+            "a"
+          ]
+        ],
+        [
+          [
+            "Gewinn",
+            "a"
+          ],
+          [
+            ", dann",
+            null
+          ]
+        ],
+        [
+          [
+            "Einlagekonto",
+            "b"
+          ],
+          [
+            ",",
+            null
+          ]
+        ],
+        [
+          [
+            "nie ",
+            null
+          ],
+          [
+            "negativ",
+            "c"
+          ]
+        ]
+      ],
+      "norm": "§ 27 Abs. 1 S. 3, 4 KStG",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Merksatz",
+        "Einlagekonto:",
+        "wann verwendet?",
+        "Erst ausschüttbarer",
+        "Gewinn, dann",
+        "Einlagekonto,",
+        "nie negativ",
+        "§ 27 Abs. 1 S. 3, 4 KStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-05T09:11:59Z",
+    "pfad": "vorproduktion/2026-12-19/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
