@@ -1,0 +1,43 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-karte-k3-10",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Disagio:",
+    "linear oder fallend?"
+  ],
+  "punkte": [
+    [
+      "Fälligkeitsdarlehen: gleichmäßig über die Laufzeit.",
+      "ok",
+      "§ 5 Abs. 5 S. 1 Nr. 1 EStG"
+    ],
+    [
+      "Tilgungsdarlehen: fallend nach der Zinsstaffel.",
+      "warn",
+      null
+    ]
+  ],
+  "icon": "tabler:chart-line",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Klausurtipp",
+    "Disagio:",
+    "linear oder fallend?",
+    "Fälligkeitsdarlehen: gleichmäßig über die Laufzeit.",
+    "§ 5 Abs. 5 S. 1 Nr. 1 EStG",
+    "Tilgungsdarlehen: fallend nach der Zinsstaffel."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

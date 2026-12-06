@@ -1,0 +1,87 @@
+{
+  "format": "pruefungsfrage",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-aufb-bil-melzer-10-02",
+  "caption": "Darlehen mit Disagio: Was steht zum Bilanzstichtag in der Steuerbilanz? Eine Prüfungsfrage zur Bewertung von Verbindlichkeiten.\n\n▸ Verbindlichkeit: Rückzahlungsbetrag, Bewertung unter sinngemäßer Anwendung von Nr. 2 (§ 6 Abs. 1 Nr. 3 S. 1 EStG); keine Abzinsung für Wirtschaftsjahre, die nach dem 31.12.2022 enden (§ 52 Abs. 12 S. 2 EStG). Handelsbilanz: Erfüllungsbetrag (§ 253 Abs. 1 S. 2 HGB).\n▸ Disagio: steuerlich aktiver Rechnungsabgrenzungsposten (§ 5 Abs. 5 S. 1 Nr. 1 EStG), beim Fälligkeitsdarlehen gleichmäßig über die Laufzeit aufzulösen. Handelsrechtlich Wahlrecht (§ 250 Abs. 3 S. 1 HGB).\n▸ Verzicht auf die Abgrenzung nur, wenn der Betrag die Grenze des § 6 Abs. 2 S. 1 EStG nicht übersteigt (§ 5 Abs. 5 S. 2 EStG).\n\nFall: 200.000 € Darlehen ab 1.7.2026, vier Jahre, Auszahlung 192.000 €: Verbindlichkeit 200.000 €, aktiver Posten 8.000 € − 1.000 € = 7.000 €. Wird das Disagio in der Handelsbilanz sofort abgezogen, ist der steuerliche Gewinn 2026 um 7.000 € höher.\n\nZum Schluss: § 5 Abs. 5 EStG und § 250 Abs. 3 HGB zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§ 6 Abs. 1 Nr. 3 S. 1 EStG",
+    "§ 52 Abs. 12 S. 2 EStG",
+    "§ 253 Abs. 1 S. 2 HGB",
+    "§ 5 Abs. 5 S. 1 Nr. 1, S. 2 EStG",
+    "§ 6 Abs. 2 S. 1 EStG",
+    "§ 250 Abs. 3 S. 1 HGB"
+  ],
+  "slug": "2026-12-06-b2",
+  "kurztitel": "Verbindlichkeiten bewerten: Rückzahlungsbetrag statt Barwert?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfungsfrage",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfungsfrage",
+      "text": "Prüfungsfrage · Darlehen mit · Disagio · § 6 Abs. 1 Nr. 3 EStG · Die Frage · + Markier-Guide § 5 EStG, § 250 HGB · ausgezahlt 96 % · 192.000 € · Ansatz?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Die Klausurfrage · Malte bilanziert und nimmt am 1.7.2026 ein Fälligkeitsdarlehen auf: 200.000 €, Laufzeit vier Jahre. · Ausgezahlt werden 96 %, also 192.000 €. · Was steht zum 31.12.2026 in der Steuerbilanz? · Ich bin Malte."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Die Schuld · 200.000 € Rückzahlungsbetrag werden passiviert. · § 6 Abs. 1 Nr. 3 S. 1 EStG · Keine Abzinsung, auch nicht bei Unverzinslichkeit. · § 52 Abs. 12 S. 2 EStG · 200.000 € Erfüllungsbetrag auch in der Handelsbilanz. · § 253 Abs. 1 S. 2 HGB · Voller Betrag!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Das Disagio · 8.000 € Unterschied sind Zins für die Laufzeit. · Steuerlich Pflicht: aktiver Rechnungsabgrenzungsposten. · § 5 Abs. 5 S. 1 Nr. 1 EStG · Fälligkeitsdarlehen: gleichmäßig über die Laufzeit auflösen. · Zins im Voraus."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Lösung zum 31.12.2026 · § 5 Abs. 5 S. 1 Nr. 1 EStG · Disagio · 8.000 € · Auflösung 6 von 48 Monaten · − 1.000 € · Aktiver Posten · 7.000 € · Verbindlichkeit · 200.000 €"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Jetzt du · Variante: In der Handelsbilanz bucht Malte das Disagio sofort als Aufwand. · Darf er das, und was gilt dann in der Steuerbilanz? · Einfacher, oder?"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Lösung · Handelsbilanz: Wahlrecht, das Disagio darf aktiviert werden, muss aber nicht. · § 250 Abs. 3 S. 1 HGB · Steuerbilanz: trotzdem 7.000 € aktiver Posten. · § 5 Abs. 5 S. 1 Nr. 1 EStG · Steuerlicher Gewinn 2026 also 7.000 € höher. · Wahlrecht nur im HGB."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Kleinbetrag? · Auf den Posten darf nur verzichtet werden, wenn der Betrag die GWG-Grenze nicht übersteigt. · § 5 Abs. 5 S. 2 EStG · 8.000 € liegen weit darüber: Abgrenzung bleibt Pflicht. · § 6 Abs. 2 S. 1 EStG · Weit drüber!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Schuld 200.000 €, aktiver Posten 7.000 € · Steuerlich Pflicht, im HGB Wahlrecht · Rückzahlung passivieren, · Disagio abgrenzen, · linear auflösen. · Speichern für Klausur 3 · Hättest du das Disagio gebucht? · Weiterwischen: § 5 EStG, § 250 HGB markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "§ 5 EStG, § 250 HGB (Auszug) · Disagio · Laufzeit · nur Kleinbetrag · HB: Wahlrecht · Malte: Steuerbilanz 7.000 € aktiv · auch wenn die HB sofort Aufwand bucht"
+    }
+  ]
+}

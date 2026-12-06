@@ -1,0 +1,61 @@
+{
+  "format": "reel",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-aufb-ao-jacobs-13-5",
+  "caption": "Haftet die Geschäftsführerin, wenn die GmbH ihre Steuern nicht zahlt? ⚖️\n\n▸ Gesetzliche Vertreter haben die steuerlichen Pflichten der GmbH zu erfüllen (§ 34 Abs. 1 AO).\n▸ Sie haften, wenn Steuern wegen einer vorsätzlichen oder grob fahrlässigen Pflichtverletzung zu spät oder gar nicht festgesetzt oder bezahlt werden (§ 69 S. 1 AO); leichte Fahrlässigkeit genügt nicht.\n▸ Die Haftung umfasst auch die Säumniszuschläge (§ 69 S. 2 AO).\n▸ Maßgeblich ist die Zeit, in der sie wirksam zur Geschäftsführerin bestellt ist; die Eintragung im Handelsregister wirkt nur deklaratorisch. Wer ohne Bestellung wie eine Geschäftsführerin auftritt, kann als Verfügungsberechtigte haften (§ 35 AO).\n\nSpeichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#abgabenordnung"
+  ],
+  "quellen": [
+    "§ 34 Abs. 1 AO",
+    "§ 69 S. 1, 2 AO",
+    "§ 35 AO"
+  ],
+  "slug": "2026-12-06-b3",
+  "kurztitel": "Geschäftsführerhaftung nach § 69 AO: Verschulden und Zeitraum",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "merksatz",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Haftet die Geschäftsführerin?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Verschulden"
+    },
+    {
+      "art": "schritt",
+      "titel": "Typischer Fall"
+    },
+    {
+      "art": "schritt",
+      "titel": "Zeitraum"
+    }
+  ],
+  "sprecher": [
+    "Die GmbH zahlt ihre Umsatzsteuer nicht. Haftet Nadia als Geschäftsführerin? Leicht fahrlässig: nein. Grob fahrlässig: ja.",
+    "Paragraf neunundsechzig verlangt eine vorsätzliche oder grob fahrlässige Pflichtverletzung.",
+    "Etwa wenn sie fällige Steuern nicht zahlt, obwohl Geld da ist. Die Säumniszuschläge kommen dazu.",
+    "Und nur für die Zeit ihrer Bestellung zur Geschäftsführerin. Die Eintragung im Handelsregister entscheidet nicht.",
+    "Merke: Grob fahrlässig in der Amtszeit, dann haftet sie persönlich."
+  ],
+  "dauerS": 35.783,
+  "tempo": 1
+}

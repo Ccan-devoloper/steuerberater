@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-8",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Soll-Versteuerung:",
+    "wann entsteht die Steuer?"
+  ],
+  "optionen": [
+    "Mit der Rechnung",
+    "Ende des Voranmeldungszeitraums der Leistung",
+    "Mit der Zahlung"
+  ],
+  "pairId": "ust-quiz-ust-8",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Prüfungsfrage",
+    "Soll-Versteuerung:",
+    "wann entsteht die Steuer?",
+    "Mit der Rechnung",
+    "Ende des Voranmeldungszeitraums der Leistung",
+    "Mit der Zahlung",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

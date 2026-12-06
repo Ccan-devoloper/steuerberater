@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Einkommensteuer",
+  "themaId": "est-aufb-est-ks1-vv-02",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Miete, aber",
+    "kein § 21?"
+  ],
+  "norm": "§ 21 Abs. 3 EStG",
+  "punkte": [
+    [
+      "Halle an die eigene Betriebs-GmbH: Betriebsaufspaltung, gewerblich.",
+      "warn",
+      "§ 15 Abs. 1 S. 1 Nr. 1 EStG, H 15.7 (4) EStH"
+    ],
+    [
+      "Einzelner beweglicher Gegenstand: sonstige Einkünfte.",
+      "warn",
+      "§ 22 Nr. 3 S. 1 EStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Einkommensteuer",
+    "Norm des Tages",
+    "Miete, aber",
+    "kein § 21?",
+    "§ 21 Abs. 3 EStG",
+    "Halle an die eigene Betriebs-GmbH: Betriebsaufspaltung, gewerblich.",
+    "§ 15 Abs. 1 S. 1 Nr. 1 EStG, H 15.7 (4) EStH",
+    "Einzelner beweglicher Gegenstand: sonstige Einkünfte.",
+    "§ 22 Nr. 3 S. 1 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

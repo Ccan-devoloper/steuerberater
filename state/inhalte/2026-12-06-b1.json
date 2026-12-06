@@ -1,0 +1,77 @@
+{
+  "format": "wochenrueckblick",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Alle Klausuren",
+  "themaId": "wochenrueckblick-alle-2026-49",
+  "caption": "Wochenrückblick KW 49: je Klausur die Themen der Woche.\n\nKlausur 1 (AO, USt, ErbSt)\n1. Verwendet der Erwerber die USt-IdNr. eines anderen Mitgliedstaats als des Bestimmungslands, gilt der innergemeinschaftliche Erwerb auch dort als bewirkt, bis die Besteuerung im Bestimmungsland nachgewiesen ist (§ 3d S. 2 UStG); Vorsteuer gibt es dafür nicht (§ 15 Abs. 1 S. 1 Nr. 3 UStG).\n2. Wird eine zu Wohnzwecken vermietete Wohnung nur mit 90 % angesetzt (§ 13d Abs. 1 ErbStG), ist auch das zugehörige Darlehen nur zu 90 % abzugsfähig (§ 10 Abs. 6a S. 1 ErbStG).\n\nKlausur 2 (Ertragsteuern)\n3. Seit dem Erhebungszeitraum 2025 kürzt die einfache Grundstückskürzung die im Erhebungszeitraum als Betriebsausgabe erfasste Grundsteuer (§ 9 Nr. 1 S. 1, § 36 Abs. 4b S. 1 GewStG).\n4. Grenzpendler werden auf Antrag als unbeschränkt steuerpflichtig behandelt, wenn mindestens 90 % ihrer Einkünfte der deutschen Einkommensteuer unterliegen oder die übrigen Einkünfte den Grundfreibetrag nicht übersteigen (§ 1 Abs. 3 S. 1, 2 EStG).\n\nKlausur 3 (Buchführung und Bilanzwesen)\n5. Unentgeltliche Übertragung eines Wirtschaftsguts zwischen Schwester-Personengesellschaften mit identisch beteiligten Mitunternehmern: Buchwert (§ 6 Abs. 5 S. 3 Nr. 4 EStG, in allen offenen Fällen, § 52 Abs. 12 S. 15 EStG); Sperrfrist nach § 6 Abs. 5 S. 4 EStG.\n6. Ein nur zu einem vorübergehenden Zweck errichtetes Gebäude auf Pachtgrund ist Scheinbestandteil (§ 95 Abs. 1 S. 1 BGB) und wird vom Erbauer aktiviert; AfA nach der kürzeren tatsächlichen Nutzungsdauer (§ 7 Abs. 4 S. 2 EStG).\n\nZum Schluss: § 6 Abs. 5 S. 3, 4 EStG zum Markieren. Speichern für alle drei Klausuren 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#steuerrecht"
+  ],
+  "quellen": [
+    "§ 3d S. 2 UStG",
+    "§ 15 Abs. 1 S. 1 Nr. 3 UStG",
+    "§ 13d Abs. 1 ErbStG",
+    "§ 10 Abs. 6a S. 1 ErbStG",
+    "§ 9 Nr. 1 S. 1 GewStG",
+    "§ 36 Abs. 4b S. 1 GewStG",
+    "§ 1 Abs. 3 S. 1, 2 EStG",
+    "§ 6 Abs. 5 S. 3 Nr. 4, S. 4 EStG",
+    "§ 52 Abs. 12 S. 15 EStG",
+    "§ 95 Abs. 1 S. 1 BGB",
+    "§ 7 Abs. 4 S. 2 EStG"
+  ],
+  "slug": "2026-12-06-b1",
+  "kurztitel": "Alle Klausuren: sechs Themen der Woche 49",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Wochenrückblick",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Wochenrückblick",
+      "text": "Wochenrückblick · Woche · kompakt · 6 Themen · + Markier-Guide § 6 Abs. 5 EStG · DEZEMBER · 6 · So · Rückblick",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in 3 Klausuren · Klausur 1 · USt und ErbSt · § 3d UStG · § 10 Abs. 6a ErbStG · Erwerbsteuer, Schuldenabzug · Klausur 2 · GewSt und ESt · § 9 Nr. 1 GewStG · § 1 Abs. 3 EStG · Grundsteuer und Grenzpendler · Klausur 3 · PersG und Bilanz · § 6 Abs. 5 EStG · § 95 BGB · Schwester-KG, fremder Grund · Am Ende: § 6 Abs. 5 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 1 · USt und ErbSt · Erwerb mit USt-IdNr. eines anderen Staats: Erwerbsteuer auch dort, ohne Vorsteuer. · § 3d S. 2, § 15 Abs. 1 S. 1 Nr. 3 UStG · Vermietete Wohnung mit 90 % angesetzt: Darlehen auch nur zu 90 % abziehbar. · § 13d Abs. 1, § 10 Abs. 6a S. 1 ErbStG · Welche Nummer?"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 2 · GewSt und ESt · Grundstückskürzung seit 2025: die als Betriebsausgabe erfasste Grundsteuer. · § 9 Nr. 1 S. 1 GewStG · Grenzpendler: auf Antrag unbeschränkt, wenn mindestens 90 % der Einkünfte der deutschen Steuer unterliegen. · § 1 Abs. 3 S. 1, 2 EStG · Nicht mehr 1,2 %?"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 3 · PersG und Bilanz · Wirtschaftsgut zur Schwester-KG mit identischen Gesellschaftern: unentgeltlich zum Buchwert. · § 6 Abs. 5 S. 3 Nr. 4 EStG · Halle auf Pachtgrund mit Abrisspflicht: Scheinbestandteil, AfA über die kürzere Pachtzeit. · § 95 Abs. 1 S. 1 BGB, § 7 Abs. 4 S. 2 EStG · Neu seit 2024!"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in allen 3 Klausuren · Verfahren · Ertragsteuern · Bilanz · Fremde USt-IdNr. kostet, · 90 % auch bei Schulden, · Grundsteuer wird gekürzt, · Schwester-KG zum Buchwert. · Speichern für alle 3 Klausuren · Welche Klausur wackelt noch? · Weiterwischen: § 6 Abs. 5 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "§ 6 Abs. 5 EStG (Auszug) · nur unentgeltlich · Schwester-KG · identisch beteiligt · Sperrfrist verletzt · Fristende · Nr. 4 neu durch das JStG 2024 · Anwendbar in allen offenen Fällen"
+    }
+  ]
+}
