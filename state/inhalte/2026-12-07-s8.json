@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-7",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Option bei Miete:",
+    "Mieter prüfen"
+  ],
+  "punkte": [
+    [
+      "Mieter ist Unternehmer.",
+      "ok",
+      "§ 9 Abs. 1 UStG"
+    ],
+    [
+      "Nutzt nur für Umsätze mit Vorsteuerabzug.",
+      "warn",
+      "§ 9 Abs. 2 S. 1 UStG"
+    ]
+  ],
+  "icon": "tabler:building-store",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Klausurtipp",
+    "Option bei Miete:",
+    "Mieter prüfen",
+    "Mieter ist Unternehmer.",
+    "§ 9 Abs. 1 UStG",
+    "Nutzt nur für Umsätze mit Vorsteuerabzug.",
+    "§ 9 Abs. 2 S. 1 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

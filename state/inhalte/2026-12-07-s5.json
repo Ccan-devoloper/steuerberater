@@ -1,0 +1,38 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-1",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: den Gründern"
+  ],
+  "optionen": [
+    "Der späteren GmbH",
+    "Den Gründern",
+    "Der Vorgesellschaft"
+  ],
+  "richtig": 1,
+  "text": "Vor dem Notartermin besteht nur eine Personengesellschaft der Gründer.",
+  "norm": "H 1.1 KStH",
+  "pairId": "kst-quiz-kst-1",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Auflösung",
+    "B: den Gründern",
+    "Der späteren GmbH",
+    "Den Gründern",
+    "Der Vorgesellschaft",
+    "Vor dem Notartermin besteht nur eine Personengesellschaft der Gründer.",
+    "H 1.1 KStH"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

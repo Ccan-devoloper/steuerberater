@@ -1,0 +1,49 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Zweiter Anlauf",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "ueberzeile": "Lernstrategie",
+  "titel": [
+    "Zweiter Anlauf:",
+    "Wartezeit nutzen"
+  ],
+  "punkte": [
+    [
+      "Ergebnis offen? Grundlagen auffrischen.",
+      "ok",
+      null
+    ],
+    [
+      "Kein Großprojekt vor der Analyse.",
+      "warn",
+      null
+    ],
+    [
+      "Eine feste Stunde am Tag genügt.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:hourglass",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Zweiter Anlauf",
+    "Lernstrategie",
+    "Zweiter Anlauf:",
+    "Wartezeit nutzen",
+    "Ergebnis offen? Grundlagen auffrischen.",
+    "Kein Großprojekt vor der Analyse.",
+    "Eine feste Stunde am Tag genügt."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

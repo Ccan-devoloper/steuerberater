@@ -1,0 +1,86 @@
+{
+  "format": "pruefungsfrage",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-aufb-persg-melzer-1-2",
+  "caption": "Ist alles, was einer OHG gehört, Betriebsvermögen? Eine typische Prüfungsfrage für Klausur 3 und die Mündliche.\n\n▸ Zuerst die Zurechnung: Eigentum oder wirtschaftliches Eigentum (§ 39 Abs. 1, 2 Nr. 1 AO). Vermögen einer rechtsfähigen Personengesellschaft wird für die Ertragsteuern den Gesellschaftern anteilig zugerechnet, soweit die Besteuerung das erfordert (§ 39 Abs. 2 Nr. 2 AO).\n▸ Zum Betriebsvermögen der Personengesellschaft gehören das Gesellschaftsvermögen und das Sonderbetriebsvermögen der Mitunternehmer (R 4.2 Abs. 2 EStR).\n▸ Gesellschaftsvermögen ist grundsätzlich Betriebsvermögen, Grundstücke eingeschlossen (R 4.2 Abs. 11 S. 1 EStR), auch bei gelegentlicher Privatnutzung; ein Wahlrecht wie beim Einzelunternehmer gibt es nicht.\n▸ Ausnahme: Dient ein Wirtschaftsgut ausschließlich oder fast ausschließlich der privaten Lebensführung von Gesellschaftern, ist es kein Betriebsvermögen, sondern notwendiges Privatvermögen der Gesellschafter (H 4.2 Abs. 11 EStH). Ebenso bei Wirtschaftsgütern ohne betriebliche Veranlassung, etwa einem Darlehen der Gesellschaft an einen Gesellschafter (BFH vom 09.05.1996, IV R 64/93, BStBl II 1996, 642).\n▸ Private Fahrten mit dem Pkw der Gesellschaft sind Nutzungsentnahmen des Gesellschafters (§ 4 Abs. 1 S. 2 EStG).\n\nZum Schluss: § 39 AO, R 4.2 EStR und H 4.2 EStH zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#personengesellschaften"
+  ],
+  "quellen": [
+    "§ 39 Abs. 1, 2 Nr. 1, 2 AO",
+    "R 4.2 Abs. 2, 11 EStR",
+    "H 4.2 Abs. 11 EStH",
+    "§ 4 Abs. 1 S. 2 EStG",
+    "BFH vom 09.05.1996, IV R 64/93, BStBl II 1996, 642"
+  ],
+  "slug": "2026-12-07-b1",
+  "kurztitel": "Ist alles Gesellschaftsvermögen einer PersG Betriebsvermögen?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfungsfrage",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfungsfrage",
+      "text": "Prüfungsfrage · Alles · Betriebsvermögen? · R 4.2 Abs. 2 EStR · Die Frage · + Markier-Guide § 39 AO + R 4.2 · Die OHG besitzt · 3 Dinge · alle betrieblich?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Die Klausurfrage · Ronja und Malte betreiben eine Gärtnerei als Kranich OHG. · Der OHG gehören ein Lieferwagen, ein Pkw, den Ronja auch privat fährt, und ein Ferienhaus an der Ostsee. · Was davon ist Betriebsvermögen? · Ich bin Ronja."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Zuerst: Wem gehört es? · Der OHG wird zugerechnet, was ihr rechtlich oder wirtschaftlich gehört. · § 39 Abs. 1, 2 Nr. 1 AO · Für die Ertragsteuern wird ihr Vermögen den Gesellschaftern anteilig zugerechnet. · § 39 Abs. 2 Nr. 2 AO · Gehört es einem Gesellschafter: Sonderbetriebsvermögen prüfen. · R 4.2 Abs. 2 S. 2 EStR · Eigentum zuerst!"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Grundsatz: Betriebsvermögen · Was der Gesellschaft gehört, ist grundsätzlich Betriebsvermögen. · R 4.2 Abs. 2 S. 1 EStR · Ein Wahlrecht wie beim Einzelunternehmer gibt es dafür nicht. · Gelegentliche private Nutzung ändert daran nichts. · H 4.2 Abs. 11 EStH · Kein Wahlrecht?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Die Ausnahme · Dient es ausschließlich oder fast ausschließlich dem privaten Bedarf von Gesellschaftern, ist es kein Betriebsvermögen. · H 4.2 Abs. 11 EStH · Ebenso, wenn schon der Erwerb keinen betrieblichen Anlass hatte. · Auch bei der OHG?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Jetzt du · Lieferwagen: fährt nur für die Gärtnerei. · Pkw: 70 % betrieblich, 30 % Ronjas Privatfahrten. · Ferienhaus: nutzt allein Ronjas Familie, ohne Miete. · Wie ordnest du die drei ein? · Dein Urteil?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Lösung · Betriebsvermögen · Lieferwagen · Pkw; Privatfahrten sind Nutzungsentnahme · § 4 Abs. 1 S. 2 EStG · Kein Betriebsvermögen · Ferienhaus: Privatvermögen der Gesellschafter · H 4.2 Abs. 11 EStH · Zwei von drei!"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Gesellschaftsvermögen = Betriebsvermögen · Ausnahme: (fast) nur privat genutzt · Eigentum klären, · dann BV ohne Wahlrecht, · privat nur ausnahmsweise. · Speichern für Klausur 3 · Hättest du das Ferienhaus erkannt? · Weiterwischen: § 39 AO + R 4.2 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "§ 39 AO Zurechnung (Auszug) · Grundsatz · wirtschaftlich · OHG, KG, GbR · Bruchteile · Gehört es einem Gesellschafter? · Dann Sonderbetriebsvermögen prüfen"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "R 4.2 EStR, H 4.2 EStH (Auszug) · SBV · kein Wahlrecht · Ausnahme! · Ferienhaus · Pkw zu 30 % privat: bleibt BV · Privatfahrten: Nutzungsentnahme"
+    }
+  ]
+}

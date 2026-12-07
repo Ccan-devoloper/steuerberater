@@ -1,0 +1,38 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-1",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "GmbH-Gründung:",
+    "wessen Gewinn",
+    "vor dem Notar?"
+  ],
+  "optionen": [
+    "Der späteren GmbH",
+    "Den Gründern",
+    "Der Vorgesellschaft"
+  ],
+  "pairId": "kst-quiz-kst-1",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Prüfungsfrage",
+    "GmbH-Gründung:",
+    "wessen Gewinn",
+    "vor dem Notar?",
+    "Der späteren GmbH",
+    "Den Gründern",
+    "Der Vorgesellschaft",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

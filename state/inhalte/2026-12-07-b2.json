@@ -1,0 +1,88 @@
+{
+  "format": "schema",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-modul-ust-160",
+  "caption": "Verkauf oder Vermietung eines Grundstücks: steuerfrei oder mit Option? Das Prüfschema für die Umsatzsteuer-Klausur.\n\n1. Befreiung finden: Grundstücksverkauf (§ 4 Nr. 9 Buchst. a UStG), Vermietung und Verpachtung (§ 4 Nr. 12 S. 1 Buchst. a UStG). Folge ohne Option: kein Vorsteuerabzug (§ 15 Abs. 2 S. 1 Nr. 1 UStG).\n2. Ausnahmen: kurzfristige Beherbergung, Fahrzeugstellplätze, Betriebsvorrichtungen sind nicht befreit (§ 4 Nr. 12 S. 2 UStG).\n3. Option nur bei Umsätzen an einen anderen Unternehmer für dessen Unternehmen (§ 9 Abs. 1 UStG); bei mehreren Mietern für jeden Umsatz gesondert.\n4. Zusatzbedingungen: Bei Vermietung muss der Mieter das Grundstück ausschließlich für Umsätze nutzen, die den Vorsteuerabzug nicht ausschließen (§ 9 Abs. 2 UStG); die Verwaltung lässt eine schädliche Nutzung bis 5 % zu (Abschn. 9.2 Abs. 3 UStAE). Beim Verkauf außerhalb der Zwangsversteigerung nur im notariellen Vertrag (§ 9 Abs. 3 S. 2 UStG); Steuerschuldner ist dann der Käufer als Unternehmer (§ 13b Abs. 2 Nr. 3, Abs. 5 UStG).\n\nBeispiel: Bäckerei ja, Versicherungsmakler nein (§ 4 Nr. 11 UStG), Privatwohnung nein.\n\nZum Schluss: § 9 UStG und Abschn. 9.2 Abs. 3 UStAE zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umsatzsteuer"
+  ],
+  "quellen": [
+    "§ 4 Nr. 9 Buchst. a UStG",
+    "§ 4 Nr. 11 UStG",
+    "§ 4 Nr. 12 S. 1 Buchst. a, S. 2 UStG",
+    "§ 9 Abs. 1, 2, 3 UStG",
+    "§ 13b Abs. 2 Nr. 3, Abs. 5 UStG",
+    "§ 15 Abs. 2 S. 1 Nr. 1 UStG",
+    "Abschn. 9.2 Abs. 3 UStAE"
+  ],
+  "slug": "2026-12-07-b2",
+  "kurztitel": "Grundstücksumsätze: § 4 Nr. 9, § 4 Nr. 12 und Option nach § 9 UStG",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · Grundstück: · steuerfrei? · §§ 4 Nr. 9, 12, 9 UStG · in 4 Schritten · + Markier-Guide § 9 + UStAE",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Grundstücksumsatz prüfen · Verkauf oder Vermietung? · § 4 Nr. 9 Buchst. a, Nr. 12 UStG · Befreiung finden · Ausnahme? · § 4 Nr. 12 S. 2 UStG · Hotel, Parken, Betriebsvorrichtung · Option möglich? · § 9 Abs. 1 UStG · Empfänger ist Unternehmer · Zusatzbedingung · § 9 Abs. 2, 3 UStG · Miete: Nutzung · Verkauf: Notar · Am Ende: § 9 UStG + Abschn. 9.2 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "1 · Welche Befreiung? · Grundstücksverkauf: fällt unter das Grunderwerbsteuergesetz, also steuerfrei. · § 4 Nr. 9 Buchst. a UStG · Vermietung und Verpachtung von Grundstücken: ebenfalls steuerfrei. · § 4 Nr. 12 S. 1 Buchst. a UStG · Preis dafür: kein Vorsteuerabzug aus Bau oder Kauf. · § 15 Abs. 2 S. 1 Nr. 1 UStG · Erst die Befreiung!"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "2 · Nicht befreit · Kurzfristige Beherbergung von Fremden, etwa Hotelzimmer. · § 4 Nr. 12 S. 2 UStG · Plätze zum Abstellen von Fahrzeugen. · Betriebsvorrichtungen, selbst als wesentlicher Bestandteil. · Hier: steuerpflichtig ohne Option · Auch der Parkplatz?"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "3 · Option: an wen? · Verzicht nur, wenn der Umsatz an einen anderen Unternehmer für dessen Unternehmen geht. · § 9 Abs. 1 UStG · Wohnung an Privatleute: keine Option. · Die Entscheidung fällt je Umsatz, bei mehreren Mietern also getrennt. · Wer mietet?"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "4 · Zusatzbedingungen · Vermietung: Der Mieter nutzt die Fläche nur für Umsätze, die den Vorsteuerabzug nicht ausschließen. · § 9 Abs. 2 S. 1 UStG · Verwaltung: bis 5 % schädliche Nutzung unschädlich. · Abschn. 9.2 Abs. 3 UStAE · Verkauf: Option nur im Notarvertrag. · § 9 Abs. 3 S. 2 UStG · Erst zum Notar!"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Jetzt du · Ilkas Haus hat drei Etagen, alle vermietet. · Erdgeschoss an eine Bäckerei, erster Stock an einen Versicherungsmakler, Dachgeschoss als Wohnung an ein Paar. · Wo kann sie optieren? · Ich bin Ilka."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Lösung · Option möglich · Bäckerei: Umsätze mit Vorsteuerabzug · § 9 Abs. 2 UStG · Keine Option · Makler: steuerfreie Umsätze · § 4 Nr. 11 UStG · Wohnung: Mieter kein Unternehmer · § 9 Abs. 1 UStG · Nur unten!"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Befreiung, Ausnahme, Option, Zusatz · Miete: Nutzung des Mieters · Verkauf: im Notarvertrag · Befreiung finden, · Ausnahmen prüfen, · Option nur an Unternehmer, · dann Zusatz prüfen. · Speichern für Klausur 1 · Welche Etage hättest du falsch gelöst? · Weiterwischen: § 9 + Abschn. 9.2 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "§ 9 UStG Verzicht (Auszug) · Unternehmer! · 5 %: siehe unten · Notarvertrag · Abschn. 9.2 Abs. 3 UStAE (Auszug) · Härtefall · je Kalenderjahr · Bagatellgrenze · Randnotiz: § 13b Abs. 2 Nr. 3 UStG · Beim Verkauf mit Option schuldet der Käufer"
+    }
+  ]
+}

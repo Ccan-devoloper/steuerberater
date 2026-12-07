@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-karte-k3-24",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Verlust des",
+    "Kommanditisten"
+  ],
+  "norm": "§ 15a Abs. 1 EStG",
+  "punkte": [
+    [
+      "Soweit das Kapitalkonto negativ wird: nur verrechenbar.",
+      "warn",
+      "§ 15a Abs. 1 S. 1 EStG"
+    ],
+    [
+      "Mehr geht nur bis zur offenen Haftsumme laut Register.",
+      "ok",
+      "§ 15a Abs. 1 S. 2, 3 EStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Norm des Tages",
+    "Verlust des",
+    "Kommanditisten",
+    "§ 15a Abs. 1 EStG",
+    "Soweit das Kapitalkonto negativ wird: nur verrechenbar.",
+    "§ 15a Abs. 1 S. 1 EStG",
+    "Mehr geht nur bis zur offenen Haftsumme laut Register.",
+    "§ 15a Abs. 1 S. 2, 3 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

@@ -1,0 +1,75 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-karte-kst-5",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "GmbH verkauft",
+    "Beteiligung"
+  ],
+  "zeilen": [
+    [
+      [
+        "Gewinn ",
+        null
+      ],
+      [
+        "steuerfrei",
+        "a"
+      ],
+      [
+        ",",
+        null
+      ]
+    ],
+    [
+      [
+        "egal wie ",
+        null
+      ],
+      [
+        "hoch beteiligt",
+        "b"
+      ],
+      [
+        ",",
+        null
+      ]
+    ],
+    [
+      [
+        "aber ",
+        null
+      ],
+      [
+        "5 %",
+        "c"
+      ],
+      [
+        " nicht abziehbar.",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 8b Abs. 2, 3 S. 1 KStG",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Merksatz",
+    "GmbH verkauft",
+    "Beteiligung",
+    "Gewinn steuerfrei,",
+    "egal wie hoch beteiligt,",
+    "aber 5 % nicht abziehbar.",
+    "§ 8b Abs. 2, 3 S. 1 KStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
