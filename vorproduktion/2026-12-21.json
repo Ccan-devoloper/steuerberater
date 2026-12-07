@@ -1,0 +1,713 @@
+{
+  "datum": "2026-12-21",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "pruefungsfrage",
+        "themaId": "gewst-aufb-gewst-ks-06",
+        "themaTitel": "Gewerbeverlust: Wer darf ihn wann und wie weit nutzen?",
+        "fach": "gewst",
+        "klausur": 2
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "schema",
+        "themaId": "persg-aufb-persg-melzer-1-4",
+        "themaTitel": "Was macht ein Wirtschaftsgut zu Sonderbetriebsvermögen II?",
+        "fach": "persg",
+        "klausur": 3
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "erbst-aufb-erbst-v-28",
+        "themaTitel": "Steuersatz und Härteausgleich nach § 19 ErbStG anwenden",
+        "fach": "erbst",
+        "klausur": 1
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "ust-quiz-ust-15"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "ust-quiz-ust-15"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "istr-aufb-istr-gh-4-10"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "persg-aufb-persg-melzer-1-5"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "ao-aufb-ao-jacobs-8-5"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "pruefungsfrage",
+      "fach": "gewst",
+      "klausur": 2,
+      "fachLabel": "Gewerbesteuer",
+      "themaId": "gewst-aufb-gewst-ks-06",
+      "caption": "Gewerbeverlust nach Gesellschafterwechsel: Wie viel darf die OHG noch abziehen? Eine echte Prüfungsfrage für Klausur 2.\n\n▸ Träger des Verlustabzugs ist bei der Mitunternehmerschaft jeder einzelne Mitunternehmer (Unternehmeridentität, R 10a.3 Abs. 3 S. 1 GewStR); zusätzlich muss derselbe Betrieb fortgeführt werden (Unternehmensidentität, R 10a.2 GewStR).\n▸ Der Fehlbetrag wird nach dem allgemeinen Gewinnverteilungsschlüssel ohne Vorabgewinnanteile auf die Mitunternehmer verteilt (§ 10a S. 4 GewStG).\n▸ Scheidet ein Gesellschafter aus, entfällt sein Verlustanteil; der Erwerber seines Anteils übernimmt ihn nicht (R 10a.3 Abs. 3 GewStR).\n▸ Der verbleibende Anteil wird nur mit dem Gewerbeertrag verrechnet, der nach dem Gewinnverteilungsschlüssel des Abzugsjahres auf diesen Mitunternehmer entfällt (§ 10a S. 5 GewStG).\n▸ Sockel 1 Mio. €, darüber 60 % (§ 10a S. 1, 2 GewStG) – nicht 70 % wie bei der Einkommensteuer (§ 10d Abs. 2 S. 1 EStG). Der Rest wird gesondert festgestellt (§ 10a S. 6 GewStG).\n\nLösung: 300.000 € × 50 % = 150.000 €, Abzug 120.000 €, Gewerbeertrag 180.000 €. Variante: 100.000 € Abzug, 20.000 € Fehlbetrag festzustellen.\n\nZum Schluss: § 10a GewStG und R 10a.3 Abs. 3 GewStR zum Markieren. Speichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#gewerbesteuer"
+      ],
+      "quellen": [
+        "§ 10a S. 1, 2, 4, 5, 6 GewStG",
+        "R 10a.2 GewStR",
+        "R 10a.3 Abs. 3 GewStR",
+        "§ 10d Abs. 2 S. 1 EStG"
+      ],
+      "slug": "2026-12-21-b1",
+      "kurztitel": "Gewerbeverlust: Wer darf ihn wann und wie weit nutzen?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Prüfungsfrage",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Prüfungsfrage",
+          "text": "Prüfungsfrage · Verlust nach · Wechsel? · § 10a GewStG · Die Frage · + Markier-Guide § 10a + R 10a.3 · Fehlbetrag · 240.000 € · Wie viel bleibt?",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Gewerbesteuer",
+          "text": "Die Klausurfrage · Ida und Tarek sind je zur Hälfte an einer OHG beteiligt. Fehlbetrag zum 31.12.2025: 240.000 €. · Tarek verkauft seinen Anteil zum 31.12.2025 an Nuri. · Gewerbeertrag 2026: 300.000 €. Wie viel Verlust geht ab? · Ich bin Ida."
+        },
+        {
+          "art": "text",
+          "titel": "Gewerbesteuer",
+          "text": "Wem gehört der Verlust? · Nicht der OHG, sondern jedem Mitunternehmer selbst. · R 10a.3 Abs. 3 S. 1 GewStR · Verteilt wird nach dem allgemeinen Gewinnschlüssel, Vorabgewinne zählen nicht. · § 10a S. 4 GewStG · Und: Es muss derselbe Betrieb bleiben. · R 10a.2 GewStR · Ich bin Nuri, der Neue."
+        },
+        {
+          "art": "text",
+          "titel": "Gewerbesteuer",
+          "text": "Tarek geht, sein Verlust auch · Tareks Hälfte, 120.000 €, fällt mit seinem Ausscheiden weg. · R 10a.3 Abs. 3 GewStR · Nuri hat diesen Verlust nicht selbst erlitten. Der Kaufvertrag ändert daran nichts. · Nichts für mich?"
+        },
+        {
+          "art": "text",
+          "titel": "Gewerbesteuer",
+          "text": "Idas Hälfte bleibt · Ihre 120.000 € gehen nur gegen ihren Anteil am Gewerbeertrag 2026. · § 10a S. 5 GewStG · Anteil nach dem Gewinnschlüssel des Abzugsjahres: 50 %. · Über 1 Mio. €: 60 %, nicht 70 % wie § 10d · § 10a S. 2 GewStG · Nur mein Anteil."
+        },
+        {
+          "art": "text",
+          "titel": "Gewerbesteuer",
+          "text": "Lösung · § 10a S. 1, 5 GewStG · Gewerbeertrag 2026 · 300.000 € · davon Ida (50 %) · 150.000 € · Abzug Idas Fehlbetrag · – 120.000 € · Gewerbeertrag nach Abzug · 180.000 € · Tareks 120.000 € sind verloren"
+        },
+        {
+          "art": "text",
+          "titel": "Gewerbesteuer",
+          "text": "Jetzt du · Variante: Der Gewerbeertrag 2026 beträgt nur 200.000 €. · Wie viel wird abgezogen, und was stellt das Finanzamt zum 31.12.2026 fest? · Rechnest du mit?"
+        },
+        {
+          "art": "text",
+          "titel": "Gewerbesteuer",
+          "text": "Lösung Variante · § 10a S. 5, 6 GewStG · davon Ida (50 %) · 100.000 € · Abzug Idas Fehlbetrag · – 100.000 € · Fehlbetrag 31.12.2026 · 20.000 € · Rest bleibt Ida."
+        },
+        {
+          "art": "text",
+          "titel": "Gewerbesteuer",
+          "text": "Abziehbar: 120.000 €, nicht 240.000 € · Ausgeschiedener Anteil weg, Rest nur gegen eigenen Anteil · Verlust folgt Person, · Abgang: Anteil weg, · Rest nur gegen · eigenen Ertrag. · Speichern für Klausur 2 · 240.000 € abgezogen? · Weiterwischen: § 10a + R 10a.3 markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Gewerbesteuer",
+          "text": "§ 10a GewStG Gewerbeverlust (Auszug) · Sockel · Verlust je Kopf · ohne Vorab · Ertrag je Kopf · R 10a.3 Abs. 3 GewStR (Auszug) · je Person · Tarek: weg · Nuri: nichts · Unternehmensidentität: R 10a.2 GewStR · Derselbe Betrieb muss weiterlaufen"
+        }
+      ]
+    },
+    "b2": {
+      "format": "schema",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-aufb-persg-melzer-1-4",
+      "caption": "Sonderbetriebsvermögen II erkennen: das Prüfschema für die Bilanzklausur.\n\n1. Sonderbetriebsvermögen sind Wirtschaftsgüter im Eigentum eines oder mehrerer Mitunternehmer (R 4.2 Abs. 2 S. 1 EStR).\n2. Dient das Wirtschaftsgut unmittelbar dem Betrieb der Gesellschaft, ist es SBV I, etwa ein an die KG vermietetes Grundstück; die Miete ist Sondervergütung (R 4.2 Abs. 2 S. 2 EStR; § 15 Abs. 1 S. 1 Nr. 2 EStG).\n3. Wird es unmittelbar zur Begründung oder Stärkung der Beteiligung eingesetzt, ist es notwendiges SBV II (R 4.2 Abs. 2 S. 2 EStR). Beispiele: Darlehen zur Finanzierung der Einlage (Zinsen als Sonderbetriebsausgaben, § 4 Abs. 4 EStG) und die Beteiligung des Kommanditisten an der Komplementär-GmbH, außer diese hat ein eigenes Geschäft von mehr als untergeordnetem Gewicht (H 4.2 (2) EStH „Anteile an Kapitalgesellschaften“).\n4. Sonst gewillkürtes SBV, wenn objektiv geeignet und subjektiv bestimmt (R 4.2 Abs. 2 S. 3 EStR).\n\nFolge: Ausschüttungen auf Anteile im SBV II sind gewerbliche Einkünfte (§ 20 Abs. 8 S. 1 EStG), sonst Kapitalerträge (§ 20 Abs. 1 Nr. 1 EStG).\nKlausurfalle: Eine Minderheitsbeteiligung an der Komplementär-GmbH, die den Einfluss in der KG nicht stärkt, ist kein notwendiges SBV II (H 4.2 (2) EStH).\n\nZum Schluss: § 15 EStG und R 4.2 Abs. 2 EStR zum Markieren. Speichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#personengesellschaften"
+      ],
+      "quellen": [
+        "R 4.2 Abs. 2 S. 1–3 EStR",
+        "H 4.2 (2) EStH",
+        "§ 15 Abs. 1 S. 1 Nr. 2 EStG",
+        "§ 4 Abs. 4 EStG",
+        "§ 20 Abs. 1 Nr. 1, Abs. 8 S. 1 EStG"
+      ],
+      "slug": "2026-12-21-b2",
+      "kurztitel": "Was macht ein Wirtschaftsgut zu Sonderbetriebsvermögen II?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Prüfschema",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Prüfschema",
+          "text": "Prüfschema · SBV II · erkennen · R 4.2 Abs. 2 S. 2 EStR · in 4 Schritten · + Markier-Guide § 15 + R 4.2 · GmbH-Anteil · 100 % · SBV II?",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "SBV II in 4 Schritten · Wem gehört es? · R 4.2 Abs. 2 S. 1 EStR · einem Gesellschafter · Dient es dem Betrieb? · R 4.2 Abs. 2 S. 2 EStR · dann SBV I, geht vor · Dient es der Beteiligung? · R 4.2 Abs. 2 S. 2 EStR · dann SBV II · Sonst gewillkürt? · R 4.2 Abs. 2 S. 3 EStR · Am Ende: § 15 EStG + R 4.2 markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "1 · Wem gehört es? · Gehört es der Gesellschaft, ist es Gesellschaftsvermögen und kein Sonderbetriebsvermögen. · SBV heißt: Eigentum eines, mehrerer oder aller Gesellschafter. · R 4.2 Abs. 2 S. 1 EStR · Ich bin Frida, Kommanditistin."
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "2 · SBV I geht vor · Grundstück an die KG vermietet: Es dient dem Betrieb, also SBV I. · R 4.2 Abs. 2 S. 2 EStR · Die Miete ist Sondervergütung. · § 15 Abs. 1 S. 1 Nr. 2 EStG · SBV II erst prüfen, wenn SBV I ausscheidet. · Ich bin Kemal. Und wann II?"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "3 · Dient es der Beteiligung? · Kredit für die eigene Einlage: negatives SBV II, Zinsen sind Sonderbetriebsausgaben. · § 4 Abs. 4 EStG · Anteil an der Komplementär-GmbH ohne eigenes Geschäft von Gewicht: SBV II. · H 4.2 (2) EStH · Stärkt meinen Einfluss!"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Beispiel · Frida hält 100 % an der Komplementär-GmbH. Die GmbH führt nur die Geschäfte der KG. · Ergebnis: notwendiges SBV II. Ausschüttungen sind gewerbliche Sonderbetriebseinnahmen. · § 20 Abs. 8 S. 1 EStG · Klarer Fall."
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Jetzt du · Variante: Die GmbH betreibt zusätzlich einen eigenen Onlinehandel mit erheblichem Umsatz. · Bleiben Fridas GmbH-Anteile SBV II? · Was meinst du?"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Lösung · Eigenes Geschäft mit mehr als untergeordnetem Gewicht: kein notwendiges SBV II. · H 4.2 (2) EStH · Ausschüttungen sind dann Einkünfte aus Kapitalvermögen. · § 20 Abs. 1 Nr. 1 EStG · Falle: 5 % an der GmbH sind kein SBV II · H 4.2 (2) EStH · Andere Einkunftsart!"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Rangfolge: SBV I vor SBV II · Frage immer: Betrieb oder Beteiligung? · Betrieb: SBV I, · Beteiligung: SBV II, · Einfluss muss steigen. · Speichern für Klausur 3 · Wo hast du SBV II schon übersehen? · Weiterwischen: § 15 + R 4.2 markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "§ 15 EStG (Auszug) · Anteil · Wer? · Vergütung · SBV I · R 4.2 Abs. 2 EStR (Auszug) · Eigentum · SBV I · SBV II · gewillkürt · Komplementär-GmbH: H 4.2 (2) EStH · Eigenes Geschäft von Gewicht: kein SBV II"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": "erbst-aufb-erbst-v-28",
+      "caption": "Erbschaftsteuer knapp über der Wertgrenze: So rechnest du den Härteausgleich. 🧮\n\n▸ Stufentarif: Ein Steuersatz gilt für den gesamten Erwerb; in Steuerklasse I bis 75.000 € 7 %, bis 300.000 € 11 %, bis 600.000 € 15 % (§ 19 Abs. 1 ErbStG).\n▸ Härteausgleich: Der Unterschied zur Steuer an der letzten Wertgrenze wird nur erhoben, soweit er bei Sätzen bis 30 % aus der Hälfte, bei Sätzen über 30 % aus drei Vierteln des übersteigenden Betrags gedeckt werden kann (§ 19 Abs. 3 Buchst. a, b ErbStG).\n▸ Beispiel Steuerklasse I, steuerpflichtiger Erwerb nach Freibetrag 310.000 €: regulär 15 % = 46.500 €. Vergleich: 300.000 € × 11 % = 33.000 € + 50 % von 10.000 € = 5.000 €, also 38.000 €.\n\nSpeichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#erbschaftsteuer"
+      ],
+      "quellen": [
+        "§ 19 Abs. 1 ErbStG",
+        "§ 19 Abs. 3 Buchst. a, b ErbStG"
+      ],
+      "slug": "2026-12-21-b3",
+      "kurztitel": "Steuersatz und Härteausgleich nach § 19 ErbStG anwenden",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "rechnung",
+      "hookStil": "split",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "310.000 € zu versteuern"
+        },
+        {
+          "art": "schritt",
+          "titel": "Stufentarif"
+        },
+        {
+          "art": "schritt",
+          "titel": "Vergleichsrechnung"
+        },
+        {
+          "art": "schritt",
+          "titel": "Ergebnis"
+        }
+      ],
+      "sprecher": [
+        "Amira versteuert dreihundertzehntausend Euro. Fünfzehn Prozent wären sechsundvierzigtausendfünfhundert. Mit Härteausgleich: achtunddreißigtausend.",
+        "Stufentarif: Ein Satz gilt für den ganzen Erwerb. Über dreihunderttausend springt er von elf auf fünfzehn Prozent.",
+        "Vergleich: elf Prozent auf die Grenze, also dreiunddreißigtausend. Plus die Hälfte des Überhangs: fünftausend.",
+        "Zusammen achtunddreißigtausend. Liegt der Satz über dreißig Prozent, gilt drei Viertel statt der Hälfte.",
+        "Knapp über der Grenze? Härteausgleich rechnen."
+      ],
+      "dauerS": 38.61,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-quiz-ust-15",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "Beratung an",
+        "Unternehmer: Ort?"
+      ],
+      "optionen": [
+        "Am Sitz des Beraters",
+        "Wo der Empfänger sein Unternehmen betreibt",
+        "Immer im Inland"
+      ],
+      "pairId": "ust-quiz-ust-15",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Prüfungsfrage",
+        "Beratung an",
+        "Unternehmer: Ort?",
+        "Am Sitz des Beraters",
+        "Wo der Empfänger sein Unternehmen betreibt",
+        "Immer im Inland",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-quiz-ust-15",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: beim",
+        "Empfänger"
+      ],
+      "optionen": [
+        "Am Sitz des Beraters",
+        "Wo der Empfänger sein Unternehmen betreibt",
+        "Immer im Inland"
+      ],
+      "richtig": 1,
+      "text": "B2B-Grundregel. Sonderorte wie beim Grundstück gehen vor.",
+      "norm": "§ 3a Abs. 2 S. 1 UStG",
+      "pairId": "ust-quiz-ust-15",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Auflösung",
+        "B: beim",
+        "Empfänger",
+        "Am Sitz des Beraters",
+        "Wo der Empfänger sein Unternehmen betreibt",
+        "Immer im Inland",
+        "B2B-Grundregel. Sonderorte wie beim Grundstück gehen vor.",
+        "§ 3a Abs. 2 S. 1 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "gewst",
+      "klausur": 2,
+      "fachLabel": "Gewerbesteuer",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Verlust nach Wechsel?"
+      ],
+      "unter": "Prüfungsfrage + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Gewerbesteuer",
+        "Neu im Feed",
+        "Verlust nach Wechsel?",
+        "Prüfungsfrage + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Internationales Steuerrecht",
+      "themaId": "istr-aufb-istr-gh-4-10",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Doppelwohnsitz:",
+        "wer ist ansässig?"
+      ],
+      "norm": "Art. 4 Abs. 2 OECD-MA",
+      "punkte": [
+        [
+          "Erst ständige Wohnstätte, dann Lebensmittelpunkt.",
+          "ok",
+          "Art. 4 Abs. 2 Buchst. a OECD-MA"
+        ],
+        [
+          "Unbeschränkt steuerpflichtig bleibt man trotzdem.",
+          "warn",
+          "§ 1 Abs. 1 EStG"
+        ]
+      ],
+      "sichtbareTexte": [
+        "Internationales Steuerrecht",
+        "Norm des Tages",
+        "Doppelwohnsitz:",
+        "wer ist ansässig?",
+        "Art. 4 Abs. 2 OECD-MA",
+        "Erst ständige Wohnstätte, dann Lebensmittelpunkt.",
+        "Art. 4 Abs. 2 Buchst. a OECD-MA",
+        "Unbeschränkt steuerpflichtig bleibt man trotzdem.",
+        "§ 1 Abs. 1 EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "SBV II erkennen"
+      ],
+      "unter": "Prüfschema + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Neu im Feed",
+        "SBV II erkennen",
+        "Prüfschema + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Zweiter Anlauf",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "ueberzeile": "Lernstrategie",
+      "titel": [
+        "Zweiter Anlauf:",
+        "Feiertage planen"
+      ],
+      "punkte": [
+        [
+          "Zwei ganz freie Tage fest eintragen.",
+          "ok",
+          null
+        ],
+        [
+          "An den übrigen Tagen kurze Einheiten: ein Thema, eine Übungsaufgabe.",
+          "ok",
+          null
+        ],
+        [
+          "Erholung gehört zum Plan.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:calendar-heart",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Zweiter Anlauf",
+        "Lernstrategie",
+        "Zweiter Anlauf:",
+        "Feiertage planen",
+        "Zwei ganz freie Tage fest eintragen.",
+        "An den übrigen Tagen kurze Einheiten: ein Thema, eine Übungsaufgabe.",
+        "Erholung gehört zum Plan."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-aufb-persg-melzer-1-5",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Schwester vermietet",
+        "an Schwester"
+      ],
+      "punkte": [
+        [
+          "Gewerbliche Personengesellschaft vermietet an Schwester: Wirtschaftsgut bleibt bei der Vermieterin.",
+          "ok",
+          "H 15.8 (1) EStH"
+        ],
+        [
+          "Kein SBV bei der nutzenden Gesellschaft.",
+          "nein",
+          null
+        ]
+      ],
+      "icon": "tabler:building-community",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Klausurtipp",
+        "Schwester vermietet",
+        "an Schwester",
+        "Gewerbliche Personengesellschaft vermietet an Schwester: Wirtschaftsgut bleibt bei der Vermieterin.",
+        "H 15.8 (1) EStH",
+        "Kein SBV bei der nutzenden Gesellschaft."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Härteausgleich gerechnet"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Erbschaftsteuer",
+        "Neu im Feed",
+        "Härteausgleich gerechnet",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": "ao-aufb-ao-jacobs-8-5",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Einspruchsfrist",
+        "sicher zählen"
+      ],
+      "zeilen": [
+        [
+          [
+            "Tag 4",
+            "a"
+          ],
+          [
+            " nach Aufgabe,",
+            null
+          ]
+        ],
+        [
+          [
+            "dann ",
+            null
+          ],
+          [
+            "ein Monat",
+            "b"
+          ],
+          [
+            ",",
+            null
+          ]
+        ],
+        [
+          [
+            "Wochenende",
+            "c"
+          ],
+          [
+            " schiebt.",
+            null
+          ]
+        ]
+      ],
+      "norm": "§§ 108, 122, 355 AO",
+      "groesse": 78,
+      "sichtbareTexte": [
+        "Abgabenordnung",
+        "Merksatz",
+        "Einspruchsfrist",
+        "sicher zählen",
+        "Tag 4 nach Aufgabe,",
+        "dann ein Monat,",
+        "Wochenende schiebt.",
+        "§§ 108, 122, 355 AO"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-07T09:55:34Z",
+    "pfad": "vorproduktion/2026-12-21/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
