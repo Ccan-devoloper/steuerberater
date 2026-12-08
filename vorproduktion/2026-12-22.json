@@ -1,0 +1,711 @@
+{
+  "datum": "2026-12-22",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "rechenweg",
+        "themaId": "umwst-aufb-umw-2-49",
+        "themaTitel": "Was muss der Einbringende jedes Jahr bis zum 31. Mai nachweisen?",
+        "fach": "umwst",
+        "klausur": 3
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "kurzvortrag",
+        "themaId": "erbst-aufb-erbst-v-3",
+        "themaTitel": "Betriebsvermögen verschonen: Regelverschonung oder 100 %?",
+        "fach": "erbst",
+        "klausur": 1
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "istr-aufb-istr-gh-4-11",
+        "themaTitel": "Betriebsstätte: Der DBA-Begriff ist enger als § 12 AO",
+        "fach": "istr",
+        "klausur": 2
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "kst-quiz-kst-3"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "kst-quiz-kst-3"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "umwst-aufb-umw-2-70"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "ust-karte-ust-5"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "est-aufb-est-ks2-17-06"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "rechenweg",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": "umwst-aufb-umw-2-49",
+      "caption": "Nachweis nach § 22 Abs. 3 UmwStG vergessen: So rechnest du den Einbringungsgewinn I.\n\n▸ Sieben Jahre lang jährlich bis 31.05. nachweisen, wem die erhaltenen Anteile am Stichtag zuzurechnen sind (§ 22 Abs. 3 S. 1 UmwStG); z. B. per Gesellschafterliste (BMF vom 02.01.2025, UmwStE Rn. 22.30).\n▸ Ohne Nachweis gelten die Anteile als veräußert (§ 22 Abs. 3 S. 2 UmwStG), und zwar zu Beginn des jeweiligen jährlichen Überwachungszeitraums (BMF vom 02.01.2025, Rn. 22.28).\n▸ Einbringungsgewinn I = gemeiner Wert im Einbringungszeitpunkt abzüglich Kosten und Ansatz bei der GmbH, vermindert um 1/7 je abgelaufenem Zeitjahr (§ 22 Abs. 1 S. 3 UmwStG).\n▸ Versteuerung rückwirkend im Wirtschaftsjahr der Einbringung als Gewinn nach § 16 EStG, ohne § 16 Abs. 4 und § 34 EStG (§ 22 Abs. 1 S. 1, 2 UmwStG); der Betrag gilt als nachträgliche Anschaffungskosten der Anteile (§ 22 Abs. 1 S. 4 UmwStG).\n▸ Daneben ist der Gewinn aus der fiktiven Veräußerung der Anteile selbst zu prüfen (BMF vom 02.01.2025, Rn. 22.32).\n▸ Die Frist ist nicht verlängerbar; ein verspäteter Nachweis zählt nur, solange die Bescheide verfahrensrechtlich änderbar sind (BMF vom 02.01.2025, Rn. 22.33).\n\nBeispiel: 1.050.000 € – 350.000 € – 1/7 = 600.000 €. Variante: 700.000 € – 3/7 = 400.000 €.\n\nZum Schluss: § 22 UmwStG und UmwStE Rn. 22.28, 22.33 zum Markieren. Speichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#umwandlungssteuerrecht"
+      ],
+      "quellen": [
+        "§ 22 Abs. 1 S. 1–4, Abs. 3 UmwStG",
+        "§ 16 Abs. 4 EStG",
+        "§ 34 EStG",
+        "BMF vom 02.01.2025 (UmwStE), Rn. 22.28, 22.30, 22.32, 22.33"
+      ],
+      "slug": "2026-12-22-b1",
+      "kurztitel": "Was muss der Einbringende jedes Jahr bis zum 31. Mai nachweisen?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Rechenweg",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Rechenweg",
+          "text": "Rechenweg · Nachweis · vergessen · § 22 Abs. 3 UmwStG · mit Zahlen · + Markier-Guide § 22 + UmwStE · MAI · 31 · jedes Jahr",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Der Fall · Wiebke bringt ihr Einzelunternehmen zum 01.01.2024 zu Buchwerten in eine GmbH ein. · Buchwert 350.000 €, gemeiner Wert 1.050.000 €. · Nachweis zum 01.01.2025 liegt vor, der zum 01.01.2026 fehlt am 31.05.2026. · Ich bin Wiebke."
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Was jedes Jahr fällig ist · Bis 31.05. belegen, wem die Anteile am Stichtag gehören, sieben Jahre lang. · § 22 Abs. 3 S. 1 UmwStG · Es reicht z. B. die Gesellschafterliste. · BMF vom 02.01.2025, Rn. 22.30 · Verlängern lässt sich die Frist nicht. · BMF vom 02.01.2025, Rn. 22.33 · Ich bin Okan, ihr Berater."
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Kein Verkauf, trotzdem Steuer · Ohne Nachweis gelten die Anteile als veräußert. · § 22 Abs. 3 S. 2 UmwStG · Zeitpunkt: Beginn des Überwachungsjahres, hier der 02.01.2025. · BMF vom 02.01.2025, Rn. 22.28 · Ich habe nichts verkauft!"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Einbringungsgewinn I · § 22 Abs. 1 S. 3 UmwStG · Gemeiner Wert · 1.050.000 € · Ansatz bei der GmbH · – 350.000 € · 1/7 für 1 volles Zeitjahr · – 100.000 € · Einbringungsgewinn I · 600.000 € · Ein Siebtel fällt weg."
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Wohin mit den 600.000 €? · Rückwirkend für 2024 als Gewinn nach § 16 EStG versteuern. · § 22 Abs. 1 S. 1, 2 UmwStG · Ohne Freibetrag und ohne Tarifermäßigung. · § 22 Abs. 1 S. 1 UmwStG · Die Anschaffungskosten der Anteile steigen um 600.000 €. · § 22 Abs. 1 S. 4 UmwStG · Das tut weh."
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Jetzt du · Variante: Alle Nachweise bis 2027 liegen vor. Erst der zum 01.01.2028 fehlt am 31.05.2028. · Wie hoch ist der Einbringungsgewinn I nun? · Rechnest du mit?"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Lösung · § 22 Abs. 1 S. 3, Abs. 3 S. 2 UmwStG · Gilt als veräußert am · 02.01.2027 · Gemeiner Wert – Ansatz · 700.000 € · 3/7 für 3 volle Zeitjahre · – 300.000 € · Einbringungsgewinn I · 400.000 € · Drei Siebtel weniger."
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Kein Nachweis heißt fiktive Veräußerung · Hier: 600.000 € Einbringungsgewinn I, rückwirkend 2024 · 31.05. jedes Jahr, · Lücke gilt als Verkauf, · je Zeitjahr ein Siebtel weg. · Speichern für Klausur 3 · Steht der 31.05. in deinem Kalender? · Weiterwischen: § 22 + UmwStE markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "§ 22 UmwStG (Auszug) · Frist · Stichtag · Fiktion! · Siebtel · UmwStE 2025 (Auszug) · hier: 02.01.2025 · Frist fix! · Rettung · Nachweis z. B. per Gesellschafterliste · BMF vom 02.01.2025, Rn. 22.30"
+        }
+      ]
+    },
+    "b2": {
+      "format": "kurzvortrag",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": "erbst-aufb-erbst-v-3",
+      "caption": "Kurzvortrag für die mündliche Prüfung: Betriebsvermögen verschonen, 85 % oder 100 %? So baust du 10 Minuten auf.\n\n1. Einstieg (1 Min.): Problem und die zwei Wege (§ 13a Abs. 1, 10 ErbStG).\n2. Begünstigtes Vermögen (3 Min.): Land- und Forstwirtschaft, Betriebsvermögen, Anteile an Kapitalgesellschaften mit mehr als 25 % (§ 13b Abs. 1 Nr. 1–3 ErbStG). Verwaltungsvermögen herausrechnen, bis 10 % unschädlich (§ 13b Abs. 2, 7 ErbStG). Ab 90 % Verwaltungsvermögen ist nichts begünstigt (§ 13b Abs. 2 S. 2 ErbStG).\n3. Regel oder Option (3 Min.): 85 % Verschonungsabschlag, Mindestlohnsumme 400 % in 5 Jahren, Behaltensfrist 5 Jahre (§ 13a Abs. 1 S. 1, Abs. 3 S. 1, Abs. 6 ErbStG); Abzugsbetrag bis 150.000 €, der um 50 % des übersteigenden Betrags sinkt (§ 13a Abs. 2 ErbStG). Option: 100 %, 700 % in 7 Jahren, Behaltensfrist 7 Jahre, unwiderruflich, nur bei höchstens 20 % Verwaltungsvermögen (§ 13a Abs. 10 ErbStG).\n4. Großerwerb und Fazit (3 Min.): über 26 Mio. € auf Antrag Abschmelzung um einen Prozentpunkt je volle 750.000 € (§ 13c Abs. 1 ErbStG) oder Verschonungsbedarfsprüfung (§ 28a Abs. 1 ErbStG). Mit einer Empfehlung enden.\n\nIn der Prüfung: drei Themen zur Wahl, eine halbe Stunde vor Beginn (§ 26 Abs. 6 DVStB).\n\nZum Schluss: § 13a Abs. 1, 10 ErbStG zum Markieren. Speichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#erbschaftsteuer"
+      ],
+      "quellen": [
+        "§ 13a Abs. 1, 2, 3, 6, 10 ErbStG",
+        "§ 13b Abs. 1, 2, 7 ErbStG",
+        "§ 13c Abs. 1 ErbStG",
+        "§ 28a Abs. 1 ErbStG",
+        "§ 26 Abs. 6 DVStB"
+      ],
+      "slug": "2026-12-22-b2",
+      "kurztitel": "Betriebsvermögen verschonen: Regelverschonung oder 100 %?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Kurzvortrag",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Kurzvortrag",
+          "text": "Kurzvortrag · Verschonung · in 10 Minuten · §§ 13a, 13b ErbStG · Mündliche · + Markier-Guide § 13a ErbStG",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Der Fahrplan · Einstieg · 1 Min. · § 13a ErbStG · Problem und zwei Wege · Was ist begünstigt? · 3 Min. · § 13b ErbStG · 85 oder 100 %? · 3 Min. · § 13a Abs. 1, 10 ErbStG · Großerwerb, Fazit · 3 Min. · §§ 13c, 28a ErbStG · Am Ende: § 13a ErbStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Einstieg: 1 Minute · Problem: Ein Betrieb soll nicht an der Steuer zerbrechen. · Zwei Wege nennen: 85 % oder auf Antrag 100 % steuerfrei. · § 13a Abs. 1, 10 ErbStG · Dann den Fahrplan in einem Satz. · Ich bin Merle, ich trage vor."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Was ist begünstigt? · Betriebe, Land- und Forstwirtschaft, Anteile an Kapitalgesellschaften über 25 %. · § 13b Abs. 1 Nr. 1–3 ErbStG · Verwaltungsvermögen abziehen; 10 % davon bleiben unschädlich. · § 13b Abs. 2, 7 ErbStG · Ab 90 % Verwaltungsvermögen: gar nichts begünstigt. · § 13b Abs. 2 S. 2 ErbStG · Erst das Vermögen."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "85 oder 100 %? · Regelverschonung · 85 % frei · § 13a Abs. 1 S. 1 ErbStG · Lohnsumme 400 % in 5 Jahren · § 13a Abs. 3 S. 1 ErbStG · Behalten 5 Jahre · § 13a Abs. 6 ErbStG · Option · 100 % frei, unwiderruflich · § 13a Abs. 10 S. 1 ErbStG · Lohnsumme 700 % in 7 Jahren · Verwaltungsvermögen höchstens 20 % · § 13a Abs. 10 S. 2 ErbStG · Ich bin Jannik."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Abzugsbetrag nicht vergessen · Auf die restlichen 15 % wirkt ein Abzugsbetrag bis 150.000 €. · § 13a Abs. 2 S. 1 ErbStG · Er sinkt um die Hälfte des Betrags über 150.000 €. Ab 450.000 € Rest ist er weg. · § 13a Abs. 2 S. 2 ErbStG · Ich prüfe: ab wann null?"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Über 26 Mio. € · Abschmelzen: je volle 750.000 € darüber ein Prozentpunkt weniger. · § 13c Abs. 1 S. 1 ErbStG · Oder Erlass, soweit das verfügbare Vermögen die Steuer nicht deckt. · § 28a Abs. 1 S. 1 ErbStG · Beides nur auf Antrag. · Zwei Sonderwege."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Fazit: 3 Minuten mit Ziel · Mit einer Empfehlung schließen: Wann lohnt die Option? · Zahlen und Paragrafen sauber nennen, nicht vorlesen. · Richtlinien gibt es in der Mündlichen nicht: alles aus dem Gesetz. · Klare Linie."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "10 Minuten: 1 + 3 + 3 + 3 · Einstieg, Vermögen, Wahl, Großerwerb mit Fazit · Vermögen zuerst, · 85 oder 100 abwägen, · 26 Mio. im Blick. · Speichern für Klausur 1 · Wie lange brauchst du für den Einstieg? · Weiterwischen: § 13a ErbStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "§ 13a ErbStG (Auszug) · Regel · Grenze · kein Zurück · Option · max. 20 % · Im Vortrag: erst 85, dann 100 % · und die 20-%-Grenze nennen"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Internationales Steuerrecht",
+      "themaId": "istr-aufb-istr-gh-4-11",
+      "caption": "Acht Monate Baustelle im Ausland: Betriebsstätte oder nicht? Kommt drauf an, nach welchem Recht. 🏗️\n\n▸ National: Betriebsstätte ist jede feste Geschäftseinrichtung oder Anlage, die der Tätigkeit des Unternehmens dient; Bauausführungen und Montagen ab mehr als sechs Monaten, Warenlager stets (§ 12 S. 1, S. 2 Nr. 5, 8 AO). Maßgeblich etwa für die beschränkte Steuerpflicht (§ 49 Abs. 1 Nr. 2 Buchst. a EStG) und die Gewerbesteuer (§ 2 Abs. 1 S. 3 GewStG).\n▸ Abkommen: Bauausführungen und Montagen sind nur Betriebsstätte, wenn sie länger als zwölf Monate dauern (Art. 5 Abs. 3 OECD-MA). Lager, Auslieferung und andere Tätigkeiten vorbereitender Art oder Hilfstätigkeiten sind ausgenommen (Art. 5 Abs. 4 OECD-MA).\n▸ Nur mit einer Betriebsstätte im Abkommenssinn darf der andere Staat Unternehmensgewinne besteuern (Art. 7 Abs. 1 OECD-MA). Immer das konkrete DBA prüfen.\n\nSpeichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#internationalessteuerrecht"
+      ],
+      "quellen": [
+        "§ 12 AO",
+        "§ 49 Abs. 1 Nr. 2 Buchst. a EStG",
+        "§ 2 Abs. 1 S. 3 GewStG",
+        "Art. 5 Abs. 3, 4 OECD-MA",
+        "Art. 7 Abs. 1 OECD-MA"
+      ],
+      "slug": "2026-12-22-b3",
+      "kurztitel": "Betriebsstätte: Der DBA-Begriff ist enger als § 12 AO",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "gegensatz",
+      "hookStil": "kippen",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "8 Monate Baustelle: DBA-Betriebsstätte"
+        },
+        {
+          "art": "schritt",
+          "titel": "§ 12 AO"
+        },
+        {
+          "art": "schritt",
+          "titel": "Abkommen"
+        },
+        {
+          "art": "schritt",
+          "titel": "Auch beim Lager"
+        }
+      ],
+      "sprecher": [
+        "Acht Monate Baustelle im Ausland. Betriebsstätte? Nach deutschem Recht ja. Im Abkommen erst über zwölf Monate.",
+        "Die Abgabenordnung zählt Bauausführungen ab mehr als sechs Monaten. Wichtig für beschränkte Steuerpflicht und Gewerbesteuer.",
+        "Das Musterabkommen verlangt bei Baustellen mehr als zwölf Monate. Erst dann darf der andere Staat den Gewinn besteuern.",
+        "Gleiches beim Warenlager: national eine Betriebsstätte, im Abkommen oft nur Hilfstätigkeit.",
+        "Merke: Paragraf zwölf fürs nationale Recht, Artikel fünf für die Verteilung."
+      ],
+      "dauerS": 38.461,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-3",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "vGA erkannt:",
+        "Was nun?"
+      ],
+      "optionen": [
+        "Buchung stornieren",
+        "Außerhalb der Bilanz hinzurechnen",
+        "Einlagekonto erhöhen"
+      ],
+      "pairId": "kst-quiz-kst-3",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Prüfungsfrage",
+        "vGA erkannt:",
+        "Was nun?",
+        "Buchung stornieren",
+        "Außerhalb der Bilanz hinzurechnen",
+        "Einlagekonto erhöhen",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-3",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: außerhalb",
+        "der Bilanz"
+      ],
+      "optionen": [
+        "Buchung stornieren",
+        "Außerhalb der Bilanz hinzurechnen",
+        "Einlagekonto erhöhen"
+      ],
+      "richtig": 1,
+      "text": "Die Buchung bleibt stehen. Das Einkommen darf durch die vGA nicht sinken.",
+      "norm": "§ 8 Abs. 3 S. 2 KStG",
+      "pairId": "kst-quiz-kst-3",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Auflösung",
+        "B: außerhalb",
+        "der Bilanz",
+        "Buchung stornieren",
+        "Außerhalb der Bilanz hinzurechnen",
+        "Einlagekonto erhöhen",
+        "Die Buchung bleibt stehen. Das Einkommen darf durch die vGA nicht sinken.",
+        "§ 8 Abs. 3 S. 2 KStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Nachweis vergessen"
+      ],
+      "unter": "Rechenweg + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Umwandlungssteuerrecht",
+        "Neu im Feed",
+        "Nachweis vergessen",
+        "Rechenweg + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": "umwst-aufb-umw-2-70",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Einbringungsgewinn I:",
+        "GmbH stockt auf"
+      ],
+      "norm": "§ 23 Abs. 2 UmwStG",
+      "punkte": [
+        [
+          "Auf Antrag, wenn die Steuer bezahlt und bescheinigt ist.",
+          "ok",
+          "§ 23 Abs. 2 S. 1 UmwStG"
+        ],
+        [
+          "Erst im Jahr der Veräußerung, gewinnneutral.",
+          "warn",
+          null
+        ]
+      ],
+      "sichtbareTexte": [
+        "Umwandlungssteuerrecht",
+        "Norm des Tages",
+        "Einbringungsgewinn I:",
+        "GmbH stockt auf",
+        "§ 23 Abs. 2 UmwStG",
+        "Auf Antrag, wenn die Steuer bezahlt und bescheinigt ist.",
+        "§ 23 Abs. 2 S. 1 UmwStG",
+        "Erst im Jahr der Veräußerung, gewinnneutral."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Verschonung in 10 Minuten"
+      ],
+      "unter": "Kurzvortrag + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Erbschaftsteuer",
+        "Neu im Feed",
+        "Verschonung in 10 Minuten",
+        "Kurzvortrag + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Erst die Fragen,",
+        "dann der Fall"
+      ],
+      "punkte": [
+        [
+          "Aufgabenstellung zuerst lesen.",
+          "ok",
+          null
+        ],
+        [
+          "Dann den Sachverhalt mit genau diesen Fragen im Kopf.",
+          "ok",
+          null
+        ],
+        [
+          "Zahlen und Daten gleich markieren.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:list-search",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Klausurtipp",
+        "Erst die Fragen,",
+        "dann der Fall",
+        "Aufgabenstellung zuerst lesen.",
+        "Dann den Sachverhalt mit genau diesen Fragen im Kopf.",
+        "Zahlen und Daten gleich markieren."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-karte-ust-5",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Ruhende Lieferung:",
+        "wo ist der Ort?"
+      ],
+      "punkte": [
+        [
+          "Ohne Transport: wo die Ware bei Übergabe liegt.",
+          "ok",
+          "§ 3 Abs. 7 S. 1 UStG"
+        ],
+        [
+          "Reihengeschäft: davor Abgangsort, danach Ankunftsort.",
+          "ok",
+          "§ 3 Abs. 7 S. 2 UStG"
+        ]
+      ],
+      "icon": "tabler:package",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Klausurtipp",
+        "Ruhende Lieferung:",
+        "wo ist der Ort?",
+        "Ohne Transport: wo die Ware bei Übergabe liegt.",
+        "§ 3 Abs. 7 S. 1 UStG",
+        "Reihengeschäft: davor Abgangsort, danach Ankunftsort.",
+        "§ 3 Abs. 7 S. 2 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Internationales Steuerrecht",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Baustelle: 6 oder 12 Monate?"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Internationales Steuerrecht",
+        "Neu im Feed",
+        "Baustelle: 6 oder 12 Monate?",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": "est-aufb-est-ks2-17-06",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Anteil verdeckt",
+        "eingelegt?"
+      ],
+      "zeilen": [
+        [
+          [
+            "Gilt als ",
+            null
+          ],
+          [
+            "Verkauf",
+            "a"
+          ],
+          [
+            ",",
+            null
+          ]
+        ],
+        [
+          [
+            "Preis ist der",
+            null
+          ]
+        ],
+        [
+          [
+            "gemeine Wert",
+            "b"
+          ],
+          [
+            ".",
+            null
+          ]
+        ]
+      ],
+      "norm": "§ 17 Abs. 1 S. 2, Abs. 2 S. 2 EStG",
+      "groesse": 78,
+      "sichtbareTexte": [
+        "Einkommensteuer",
+        "Merksatz",
+        "Anteil verdeckt",
+        "eingelegt?",
+        "Gilt als Verkauf,",
+        "Preis ist der",
+        "gemeine Wert.",
+        "§ 17 Abs. 1 S. 2, Abs. 2 S. 2 EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-08T11:55:47Z",
+    "pfad": "vorproduktion/2026-12-22/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
