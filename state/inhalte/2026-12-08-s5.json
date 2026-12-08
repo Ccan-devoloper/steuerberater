@@ -1,0 +1,38 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-quiz-k3-3",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: Sonderbilanz"
+  ],
+  "optionen": [
+    "In der Bilanz der KG",
+    "In einer Sonderbilanz",
+    "Gar nicht, privat"
+  ],
+  "richtig": 1,
+  "text": "Es dient der KG unmittelbar: Sonderbetriebsvermögen I.",
+  "norm": "R 4.2 Abs. 2 S. 2 EStR",
+  "pairId": "persg-quiz-k3-3",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Auflösung",
+    "B: Sonderbilanz",
+    "In der Bilanz der KG",
+    "In einer Sonderbilanz",
+    "Gar nicht, privat",
+    "Es dient der KG unmittelbar: Sonderbetriebsvermögen I.",
+    "R 4.2 Abs. 2 S. 2 EStR"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

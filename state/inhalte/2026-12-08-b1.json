@@ -1,0 +1,86 @@
+{
+  "format": "rechenweg",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-aufb-erbst-bew1-8",
+  "caption": "Nießbrauch bewerten: der Rechenweg für die Erbschaftsteuer-Klausur.\n\n1. Nutzung oder Leistung? Nießbrauch und Wohnrecht sind Nutzungen eines Wirtschaftsguts, Renten sind Leistungen. Nur für Nutzungen gilt der Deckel (§ 16 BewG).\n2. Jahreswert: Geldbezüge mit dem Betrag, Sachbezüge mit üblichen Mittelpreisen, schwankende Erträge mit dem voraussichtlichen Durchschnitt (§ 15 Abs. 2, 3 BewG).\n3. Deckel: höchstens Steuerwert des genutzten Wirtschaftsguts geteilt durch 18,6 (§ 16 BewG).\n4. Vervielfältiger: bei fester Laufzeit aus Anlage 9a, bei zusätzlicher Bindung an ein Leben höchstens der Wert nach § 14 BewG (§ 13 Abs. 1 S. 1, 2 BewG). Unbestimmte Dauer: 9,3fach (§ 13 Abs. 2 BewG).\n\nBeispiel: Reinertrag 36.000 €, Grundbesitzwert 558.000 €. Deckel 558.000 € : 18,6 = 30.000 €. Zehn Jahre: 30.000 € × 7,745 = 232.350 €.\nVariante: Reinertrag 24.000 € liegt unter dem Deckel, 24.000 € × 7,745 = 185.880 €.\n\nZum Schluss: §§ 13, 16 BewG zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#erbschaftsteuer"
+  ],
+  "quellen": [
+    "§ 13 Abs. 1, 2 BewG",
+    "§ 14 BewG",
+    "§ 15 Abs. 2, 3 BewG",
+    "§ 16 BewG",
+    "Anlage 9a zum BewG"
+  ],
+  "slug": "2026-12-08-b1",
+  "kurztitel": "Nießbrauch bewerten: Jahreswert, Deckel des § 16 BewG, Zeitrente",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Rechenweg",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Rechenweg",
+      "text": "Rechenweg · Nießbrauch · bewerten · §§ 13 bis 16 BewG · mit Zahlen · + Markier-Guide § 16 BewG · Jahreswert × Faktor · 232.350 € · Kapitalwert",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Der Rechenweg · Nutzung oder Leistung? · § 16 BewG · nur Nutzungen haben einen Deckel · Jahreswert · § 15 BewG · Reinertrag, Mittelpreis, Durchschnitt · Deckel · § 16 BewG · Steuerwert geteilt durch 18,6 · Vervielfältiger · § 13 Abs. 1 BewG · Anlage 9a · Am Ende: § 16 BewG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Der Fall · Tante Gerda wendet ihrem Neffen Emil, 30 Jahre alt, für zehn Jahre den Nießbrauch an ihrem Mietshaus zu. · Grundbesitzwert 558.000 €, Reinertrag 36.000 € im Jahr. · Wie hoch ist der Kapitalwert? · Ich bin Emil."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "1 · Nutzung oder Leistung? · Nießbrauch und Wohnrecht sind Nutzungen eines fremden Wirtschaftsguts. · § 16 BewG · Renten sind Leistungen aus einem Schuldverhältnis: kein Deckel. · Zehn Jahre fest: Faktor aus Anlage 9a, höchstens der Wert auf Lebenszeit. · § 13 Abs. 1 S. 1, 2 BewG · Also eine Nutzung!"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "2 · Jahreswert und Deckel · §§ 15, 16 BewG · Reinertrag im Jahr · 36.000 € · Deckel: 558.000 € : 18,6 · 30.000 € · Jahreswert · 30.000 € · Der kleinere zählt!"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "3 · Kapitalwert · § 13 Abs. 1 S. 1 BewG, Anlage 9a · Jahreswert · 30.000 € · Faktor für 10 Jahre · 7,745 · Kapitalwert · 232.350 € · Das ist mein Erwerb."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Jetzt du · Variante: Der Reinertrag beträgt nur 24.000 € im Jahr. · Alles andere bleibt gleich. · Greift der Deckel, und wie hoch ist der Kapitalwert? · Deckel oder nicht?"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Lösung · §§ 13, 16 BewG · Deckel · 30.000 € · Jahreswert = Reinertrag · 24.000 € · × 7,745 = Kapitalwert · 185.880 € · Unter dem Deckel!"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Kapitalwert = Jahreswert × Vervielfältiger · Nutzungen: Jahreswert höchstens Steuerwert : 18,6 · Nutzung oder Leistung? · Jahreswert ermitteln, · Deckel prüfen, · mal Faktor. · Speichern für Klausur 1 · Hättest du den Deckel geprüft? · Weiterwischen: § 16 BewG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "§§ 13, 16 BewG (Auszug) · Faktor · Lebenszeit · nur Nutzungen · Deckel · Randnotiz: § 13 Abs. 2 BewG · Unbestimmte Dauer: 9,3fach"
+    }
+  ]
+}

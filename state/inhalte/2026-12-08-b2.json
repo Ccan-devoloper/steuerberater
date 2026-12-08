@@ -1,0 +1,87 @@
+{
+  "format": "kurzvortrag",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-3-12",
+  "caption": "Kurzvortrag für die mündliche Prüfung: Wann blendet § 49 Abs. 2 EStG Auslandsmerkmale aus? Gliederung für 10 Minuten.\n\nEinleitung: Beschränkt Steuerpflichtige werden nur mit inländischen Einkünften im Sinne des § 49 EStG erfasst (§ 1 Abs. 4 EStG). Vorrangregeln wie § 20 Abs. 8 EStG machen Kapitalerträge im Betriebsvermögen zu gewerblichen Einkünften; ohne inländische Betriebsstätte (§ 49 Abs. 1 Nr. 2 Buchst. a EStG) liefe die Besteuerung leer.\nHauptteil I: Im Ausland gegebene Besteuerungsmerkmale bleiben außer Betracht, soweit bei ihrer Berücksichtigung keine inländischen Einkünfte angenommen werden könnten (§ 49 Abs. 2 EStG). Zweck: Subsidiaritätsregeln (§ 20 Abs. 8, § 21 Abs. 3 EStG) sollen den Zugriff nicht verhindern.\nHauptteil II: Dividende einer deutschen GmbH an eine ausländische Unternehmerin, Anteile im ausländischen Betriebsvermögen: Kapitaleinkünfte nach § 49 Abs. 1 Nr. 5 Buchst. a EStG. Grenze: Inländische Merkmale werden nie ausgeblendet; ist schon ein Tatbestand der tatsächlichen Einkunftsart erfüllt, bleibt es dabei.\nSchluss: Steuerabzug wirkt grundsätzlich abgeltend (§ 50 Abs. 2 S. 1 EStG); ein DBA kann das Besteuerungsrecht begrenzen.\n\nTypische Nachfragen: Körperschaften (§ 8 Abs. 1 KStG), Anteilsveräußerung (§ 49 Abs. 1 Nr. 2 Buchst. e EStG), Abgeltung.\n\nZum Schluss: § 49 EStG zum Markieren. Speichern für die Mündliche 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "§ 1 Abs. 4 EStG",
+    "§ 20 Abs. 8 EStG",
+    "§ 21 Abs. 3 EStG",
+    "§ 49 Abs. 1 Nr. 2 Buchst. a, e, Nr. 5 Buchst. a, Abs. 2 EStG",
+    "§ 50 Abs. 2 S. 1 EStG",
+    "§ 8 Abs. 1 KStG"
+  ],
+  "slug": "2026-12-08-b2",
+  "kurztitel": "Wann blendet § 49 Abs. 2 EStG Auslandsmerkmale aus?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Kurzvortrag",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Kurzvortrag",
+      "text": "Kurzvortrag · Ausland · ausblenden? · § 49 Abs. 2 EStG · in 10 Minuten · + Markier-Guide § 49 EStG",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Gliederung für 10 Minuten · Einleitung · 1 Min. · § 1 Abs. 4 EStG · Problem zeigen · Hauptteil I · 3 Min. · § 49 Abs. 2 EStG · Wortlaut und Zweck · Hauptteil II · 4 Min. · § 49 Abs. 1 Nr. 5 EStG · Beispiel und Grenzen · Schluss · 2 Min. · Ergebnis, Ausblick DBA · Am Ende: § 49 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Einleitung: das Problem · Beschränkt steuerpflichtig ist nur, wer inländische Einkünfte im Sinne des § 49 hat. · § 1 Abs. 4 EStG · Kapitalerträge im Betriebsvermögen sind nach deutschem Recht gewerblich. · § 20 Abs. 8 EStG · Ohne Betriebsstätte im Inland ginge Deutschland dann leer aus. · § 49 Abs. 1 Nr. 2 Buchst. a EStG · Erst das Problem!"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Hauptteil I: die Norm · Merkmale im Ausland bleiben außer Betracht, soweit sie eine inländische Einkunft verhindern würden. · § 49 Abs. 2 EStG · Die Einkunftsart folgt dann allein dem Geschehen im Inland. · Zweck: Vorrangregeln sollen den Zugriff nicht vereiteln. · § 20 Abs. 8, § 21 Abs. 3 EStG · Wortlaut zitieren"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Hauptteil II: Beispiel · Eine Unternehmerin aus Wien hält Anteile an einer deutschen GmbH im Betriebsvermögen, ohne Betriebsstätte im Inland. · Ausgeblendet wird ihr ausländischer Betrieb. · § 49 Abs. 2 EStG · Die Dividende ist Kapitalertrag, die GmbH hat ihren Sitz im Inland. · § 49 Abs. 1 Nr. 5 Buchst. a EStG · Ein Fall genügt."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Hauptteil II: Grenzen · Ausgeblendet wird nur, was im Ausland liegt. · Erfüllt schon die echte Einkunftsart einen Tatbestand, etwa mit Betriebsstätte im Inland, bleibt es dabei. · § 49 Abs. 1 Nr. 2 Buchst. a EStG · Danach: Steuerabzug wirkt grundsätzlich abgeltend. · § 50 Abs. 2 S. 1 EStG · Nicht überdehnen!"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Schluss · Ergebnis in einem Satz: Was im Ausland liegt, zählt nicht, wenn es die Inlandsbesteuerung verhindern würde. · Ausblick: Ein DBA kann das deutsche Besteuerungsrecht danach noch begrenzen. · Rund abschließen."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Typische Nachfragen · Gilt das auch für Körperschaften? Ja, das Einkommen wird nach dem EStG ermittelt. · § 8 Abs. 1 KStG · Verkauf der GmbH-Anteile aus dem ausländischen Betrieb? Erfasst, bei mindestens 1 %. · § 49 Abs. 1 Nr. 2 Buchst. e EStG · Abgeltung? Grundsätzlich ja. · § 50 Abs. 2 S. 1 EStG · Kurz antworten!"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Auslandsmerkmal stört? Ausblenden. · Einkunftsart nur nach dem Geschehen im Inland · Problem zeigen, · Norm mit Zweck, · Beispiel mit Grenze, · Schluss mit DBA. · Speichern für die Mündliche · Welche Nachfrage käme bei dir? · Weiterwischen: § 49 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "§ 49 EStG (Auszug) · Inlandsbezug · nur Ausland · ausblenden · Zweck · Für den Vortrag: · Absatz 2 wörtlich vorlesen, dann das Beispiel"
+    }
+  ]
+}

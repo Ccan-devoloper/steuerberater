@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-modul-erbst-514",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Welche Schulden",
+    "zieht der Erbe ab?"
+  ],
+  "norm": "§ 10 Abs. 5 ErbStG",
+  "punkte": [
+    [
+      "Schulden des Erblassers, etwa offene Rechnungen.",
+      "ok",
+      "§ 10 Abs. 5 Nr. 1 ErbStG"
+    ],
+    [
+      "Vermächtnisse, Auflagen, geltend gemachte Pflichtteile.",
+      "ok",
+      "§ 10 Abs. 5 Nr. 2 ErbStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Erbschaftsteuer",
+    "Norm des Tages",
+    "Welche Schulden",
+    "zieht der Erbe ab?",
+    "§ 10 Abs. 5 ErbStG",
+    "Schulden des Erblassers, etwa offene Rechnungen.",
+    "§ 10 Abs. 5 Nr. 1 ErbStG",
+    "Vermächtnisse, Auflagen, geltend gemachte Pflichtteile.",
+    "§ 10 Abs. 5 Nr. 2 ErbStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

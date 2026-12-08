@@ -1,0 +1,62 @@
+{
+  "format": "reel",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-modul-persg-3",
+  "caption": "Mitunternehmer oder nicht? Risiko und Initiative im Gegensatz 👥\n\n▸ Mitunternehmer im Sinne des § 15 Abs. 1 S. 1 Nr. 2 EStG ist, wer Mitunternehmerrisiko trägt und Mitunternehmerinitiative entfalten kann. Beide Merkmale müssen vorliegen, sie dürfen unterschiedlich stark ausgeprägt sein (H 15.8 Abs. 1 EStH).\n▸ Risiko: Beteiligung an Gewinn und Verlust und an den stillen Reserven einschließlich Geschäftswert.\n▸ Initiative: Teilhabe an unternehmerischen Entscheidungen, mindestens Stimm- und Kontrollrechte, die denen eines Kommanditisten angenähert sind (§ 166 HGB).\n▸ Nur Gewinnbeteiligung ohne Mitsprache: typisch stiller Gesellschafter mit Einkünften aus Kapitalvermögen (§ 20 Abs. 1 Nr. 4 EStG).\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#personengesellschaften"
+  ],
+  "quellen": [
+    "§ 15 Abs. 1 S. 1 Nr. 2 EStG",
+    "H 15.8 Abs. 1 EStH",
+    "§ 166 HGB",
+    "§ 20 Abs. 1 Nr. 4 EStG"
+  ],
+  "slug": "2026-12-08-b3",
+  "kurztitel": "Mitunternehmerstellung: Risiko und Initiative",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "gegensatz",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Mitunternehmer oder nicht?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Mitunternehmerrisiko"
+    },
+    {
+      "art": "schritt",
+      "titel": "Mitunternehmerinitiative"
+    },
+    {
+      "art": "schritt",
+      "titel": "Gesamtbild"
+    }
+  ],
+  "sprecher": [
+    "Risiko und Initiative: Nur wer beides hat, ist Mitunternehmer. Fehlt eines ganz, bist du keiner.",
+    "Risiko heißt: Du trägst Gewinn und Verlust und bist an den stillen Reserven beteiligt.",
+    "Initiative heißt: Du redest mit. Mindestens Stimm- und Kontrollrechte wie ein Kommanditist.",
+    "Schwaches Risiko kann starke Initiative ausgleichen. Nur Gewinnanteil ohne jede Mitsprache? Dann stiller Gesellschafter mit Kapitaleinkünften.",
+    "Merke: Risiko und Initiative, beide müssen da sein."
+  ],
+  "dauerS": 36.497,
+  "tempo": 1
+}

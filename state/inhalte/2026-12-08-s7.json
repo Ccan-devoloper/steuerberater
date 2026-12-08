@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Sachverhalt",
+    "richtig lesen"
+  ],
+  "punkte": [
+    [
+      "Zuerst die Aufgabe lesen.",
+      "ok",
+      null
+    ],
+    [
+      "Daten und Beträge markieren.",
+      "ok",
+      null
+    ],
+    [
+      "Jeden Satz verwerten.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:pencil",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Sachverhalt",
+    "richtig lesen",
+    "Zuerst die Aufgabe lesen.",
+    "Daten und Beträge markieren.",
+    "Jeden Satz verwerten."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

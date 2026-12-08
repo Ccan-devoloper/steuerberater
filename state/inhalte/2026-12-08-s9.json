@@ -1,0 +1,67 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-10",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Betrieb",
+    "einbringen"
+  ],
+  "zeilen": [
+    [
+      [
+        "Jede ",
+        null
+      ],
+      [
+        "funktional",
+        "a"
+      ]
+    ],
+    [
+      [
+        "wesentliche",
+        "a"
+      ],
+      [
+        " Grundlage",
+        null
+      ]
+    ],
+    [
+      [
+        "muss ",
+        null
+      ],
+      [
+        "mit",
+        "b"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 20 Abs. 1 UmwStG",
+  "sichtbareTexte": [
+    "Umwandlungssteuerrecht",
+    "Merksatz",
+    "Betrieb",
+    "einbringen",
+    "Jede funktional",
+    "wesentliche Grundlage",
+    "muss mit.",
+    "§ 20 Abs. 1 UmwStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

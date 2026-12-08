@@ -1,0 +1,38 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-quiz-k3-3",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Grundstück an",
+    "die eigene KG:",
+    "wo bilanziert?"
+  ],
+  "optionen": [
+    "In der Bilanz der KG",
+    "In einer Sonderbilanz",
+    "Gar nicht, privat"
+  ],
+  "pairId": "persg-quiz-k3-3",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Prüfungsfrage",
+    "Grundstück an",
+    "die eigene KG:",
+    "wo bilanziert?",
+    "In der Bilanz der KG",
+    "In einer Sonderbilanz",
+    "Gar nicht, privat",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
