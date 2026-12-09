@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-karte-k3-1",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Wirtschaftliches",
+    "Eigentum"
+  ],
+  "punkte": [
+    [
+      "Wer den Eigentümer auf Dauer ausschließt.",
+      "ok",
+      "§ 39 Abs. 2 Nr. 1 S. 1 AO"
+    ],
+    [
+      "Treuhand: der Treugeber.",
+      "ok",
+      "§ 39 Abs. 2 Nr. 1 S. 2 AO"
+    ]
+  ],
+  "icon": "tabler:key",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Klausurtipp",
+    "Wirtschaftliches",
+    "Eigentum",
+    "Wer den Eigentümer auf Dauer ausschließt.",
+    "§ 39 Abs. 2 Nr. 1 S. 1 AO",
+    "Treuhand: der Treugeber.",
+    "§ 39 Abs. 2 Nr. 1 S. 2 AO"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

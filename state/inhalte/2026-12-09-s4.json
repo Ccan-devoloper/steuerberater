@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-1",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Bewegte Lieferung:",
+    "Wo ist der Ort?"
+  ],
+  "optionen": [
+    "Am Ende der Beförderung",
+    "Wo die Beförderung beginnt",
+    "Am Sitz des Abnehmers"
+  ],
+  "pairId": "ust-quiz-ust-1",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Prüfungsfrage",
+    "Bewegte Lieferung:",
+    "Wo ist der Ort?",
+    "Am Ende der Beförderung",
+    "Wo die Beförderung beginnt",
+    "Am Sitz des Abnehmers",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

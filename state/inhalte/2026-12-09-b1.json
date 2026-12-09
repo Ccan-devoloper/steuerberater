@@ -1,0 +1,84 @@
+{
+  "format": "fehlerfalle",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-karte-kst-11",
+  "caption": "Klausurfalle Körperschaftsteuer: Steuern als Aufwand gebucht. Ist der Jahresüberschuss schon das Einkommen?\n\n▸ Der Jahresüberschuss ist nur der Ausgangswert; für das Einkommen gelten die Regeln des Einkommensteuergesetzes entsprechend (§ 8 Abs. 1 KStG).\n▸ Steuern vom Einkommen und ihre Nebenleistungen sind nicht abziehbar: Körperschaftsteuer und Solidaritätszuschlag außerhalb der Bilanz hinzurechnen (§ 10 Nr. 2 KStG).\n▸ Die Gewerbesteuer und die darauf entfallenden Nebenleistungen sind keine Betriebsausgaben (§ 4 Abs. 5b EStG).\n▸ Kommt Körperschaftsteuer zurück und steht sie im Ertrag, ziehst du sie spiegelbildlich ab.\n▸ Ebenfalls nicht abziehbar: die Hälfte der Aufsichtsratsvergütungen (§ 10 Nr. 4 KStG).\n\nBeispiel: 80.000 € + 15.825 € + 12.000 € = 107.825 €. Variante mit 3.000 € KSt-Erstattung: 83.000 € + 27.825 € − 3.000 € = 107.825 €.\n\nZum Schluss: § 10 Nr. 2 KStG, § 4 Abs. 4, 5b EStG und § 8 Abs. 1 KStG zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#körperschaftsteuer"
+  ],
+  "quellen": [
+    "§ 8 Abs. 1 KStG",
+    "§ 10 Nr. 2, 4 KStG",
+    "§ 4 Abs. 5b EStG"
+  ],
+  "slug": "2026-12-09-b1",
+  "kurztitel": "CS-GmbH Ergebnis",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Klausurfalle",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Klausurfalle",
+      "text": "Klausurfalle · Steuern als · Aufwand gebucht? · § 10 Nr. 2 KStG · Die Falle · + Markier-Guide KStG + EStG · Jahresüberschuss · 80.000 € · = Einkommen?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Der Fall · Wellenreiter GmbH, Jahresabschluss · Jahresüberschuss · 80.000 € · Aufwand KSt · 15.000 € · Aufwand SolZ · 825 € · Aufwand GewSt · 12.000 € · Ist das Einkommen 80.000 €?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Die Falle · Der Jahresüberschuss ist nur der Startwert. · § 8 Abs. 1 KStG · Steuern vom Einkommen dürfen das Einkommen nicht mindern. · § 10 Nr. 2 KStG · Die Gewerbesteuer ist keine Betriebsausgabe. · § 4 Abs. 5b EStG · Auch die Gewerbesteuer?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Was zurück muss · Körperschaftsteuer und Solidaritätszuschlag außerhalb der Bilanz hinzurechnen. · § 10 Nr. 2 KStG · Gewerbesteuer ebenso, samt Nebenleistungen. · § 4 Abs. 5b EStG · Erstattungen dieser Steuern, als Ertrag gebucht: wieder abziehen. · Beide Richtungen!"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Die Korrektur · § 10 Nr. 2 KStG, § 4 Abs. 5b EStG · Jahresüberschuss · 80.000 € · + KSt, SolZ, GewSt · 27.825 € · Einkommen · 107.825 € · Das sind 27.825 € mehr."
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Jetzt du · Variante: Die GmbH hat zusätzlich 3.000 € erstattete Körperschaftsteuer eines Vorjahres als Ertrag gebucht. · Der Jahresüberschuss steigt dadurch auf 83.000 €. · Wie hoch ist das Einkommen jetzt? · Mehr Gewinn?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Lösung · § 10 Nr. 2 KStG · 83.000 € + 27.825 € Steuern · 110.825 € · − KSt-Erstattung · 3.000 € · Einkommen · 107.825 € · Gleiches Ergebnis!"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Jahresüberschuss + KSt, SolZ, GewSt − Erstattungen · danach die übrigen Korrekturen · Startwert Jahresüberschuss, · Steuern wieder dazu, · Erstattungen wieder raus. · Speichern für Klausur 2 · Hättest du die Erstattung abgezogen? · Weiterwischen: § 10 KStG + § 4 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "§ 10 KStG Nichtabziehbare Aufwendungen · KSt, SolZ · USt auf vGA · Zuschläge · Aufsichtsrat · Weiterwischen: § 4 Abs. 5b EStG · Gewerbesteuer ist keine Betriebsausgabe"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "§ 4 EStG, § 8 KStG (Auszug) · Grundsatz · Ausnahme · außerhalb der Bilanz dazu · gilt auch für die GmbH · Wellenreiter: + 12.000 € GewSt · außerhalb der Bilanz wieder dazu"
+    }
+  ]
+}

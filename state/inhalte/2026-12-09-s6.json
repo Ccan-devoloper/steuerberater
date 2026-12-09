@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-3-05",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Ohne Wohnung",
+    "steuerpflichtig?"
+  ],
+  "norm": "§ 9 AO",
+  "punkte": [
+    [
+      "Über sechs Monate im Inland: gewöhnlicher Aufenthalt ab Tag eins.",
+      "warn",
+      "§ 9 S. 2 AO"
+    ],
+    [
+      "Nur Besuch, Erholung, Kur: bis ein Jahr unschädlich.",
+      "ok",
+      "§ 9 S. 3 AO"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Internationales Steuerrecht",
+    "Norm des Tages",
+    "Ohne Wohnung",
+    "steuerpflichtig?",
+    "§ 9 AO",
+    "Über sechs Monate im Inland: gewöhnlicher Aufenthalt ab Tag eins.",
+    "§ 9 S. 2 AO",
+    "Nur Besuch, Erholung, Kur: bis ein Jahr unschädlich.",
+    "§ 9 S. 3 AO"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

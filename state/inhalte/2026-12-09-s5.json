@@ -1,0 +1,38 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-1",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: am Beginn"
+  ],
+  "optionen": [
+    "Am Ende der Beförderung",
+    "Wo die Beförderung beginnt",
+    "Am Sitz des Abnehmers"
+  ],
+  "richtig": 1,
+  "text": "Maßgeblich ist, wo Beförderung oder Versendung zum Abnehmer beginnt.",
+  "norm": "§ 3 Abs. 6 S. 1 UStG",
+  "pairId": "ust-quiz-ust-1",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Auflösung",
+    "B: am Beginn",
+    "Am Ende der Beförderung",
+    "Wo die Beförderung beginnt",
+    "Am Sitz des Abnehmers",
+    "Maßgeblich ist, wo Beförderung oder Versendung zum Abnehmer beginnt.",
+    "§ 3 Abs. 6 S. 1 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

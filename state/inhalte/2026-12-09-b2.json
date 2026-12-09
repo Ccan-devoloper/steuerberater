@@ -1,0 +1,85 @@
+{
+  "format": "schema",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-12",
+  "caption": "Mitunternehmeranteil in eine GmbH einbringen: das Prüfschema für Klausur 3.\n\n1. Mitunternehmeranteil: Beteiligung an einer Personengesellschaft mit Gewinneinkünften (§ 15 Abs. 1 S. 1 Nr. 2 EStG), auch einer gewerblich geprägten (§ 15 Abs. 3 Nr. 2 EStG); eine rein vermögensverwaltende Gesellschaft genügt nicht.\n2. Zum Anteil gehört funktional wesentliches Sonderbetriebsvermögen; es muss mit eingebracht werden (BMF vom 02.01.2025, UmwStE Rn. 20.06, 20.10).\n3. Teilanteil: begünstigt, wenn wesentliches Sonderbetriebsvermögen mindestens in derselben Quote mit übergeht (UmwStE Rn. 20.11). Kein Freibetrag nach § 16 Abs. 4 EStG und keine Tarifermäßigung (§ 20 Abs. 4 UmwStG). Ohne § 20 UmwStG ist der Gewinn aus dem Teilanteil laufender Gewinn (§ 16 Abs. 1 S. 2 EStG).\n4. Wertansatz: grundsätzlich gemeiner Wert; auf Antrag Buch- oder Zwischenwert (§ 20 Abs. 2 S. 1, 2 UmwStG). Antrag der übernehmenden Gesellschaft spätestens bis zur erstmaligen Abgabe der steuerlichen Schlussbilanz bei ihrem Finanzamt (§ 20 Abs. 2 S. 3 UmwStG).\n\nZum Schluss: § 20 UmwStG und der UmwStE zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umwandlungssteuerrecht"
+  ],
+  "quellen": [
+    "§ 20 Abs. 1, 2, 4 UmwStG",
+    "§ 15 Abs. 1 S. 1 Nr. 2, Abs. 3 Nr. 2 EStG",
+    "§ 16 Abs. 1 S. 2 EStG",
+    "BMF vom 02.01.2025 (UmwStE), BStBl I 2025, 92, Rn. 20.06, 20.10, 20.11"
+  ],
+  "slug": "2026-12-09-b2",
+  "kurztitel": "Wie bringt man einen Mitunternehmeranteil in eine GmbH ein?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · KG-Anteil in · die GmbH · § 20 UmwStG · in 4 Schritten · + Markier-Guide § 20 + UmwStE",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Mitunternehmeranteil einbringen · Mitunternehmeranteil? · § 15 Abs. 1 S. 1 Nr. 2 EStG · Gewinneinkünfte, auch geprägt · Was gehört dazu? · UmwStE Rn. 20.06, 20.10 · Anteil plus wesentliches SBV · Nur ein Teil? · UmwStE Rn. 20.11 · SBV mindestens in gleicher Quote · Wertansatz · § 20 Abs. 2 UmwStG · Antrag der GmbH · Am Ende: § 20 UmwStG + UmwStE markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "1 · Mitunternehmeranteil? · Beteiligung an einer Personengesellschaft mit Gewinneinkünften. · § 15 Abs. 1 S. 1 Nr. 2 EStG · Auch die gewerblich geprägte GmbH & Co. KG zählt. · § 15 Abs. 3 Nr. 2 EStG · Rein vermögensverwaltende KG ohne Prägung: kein Mitunternehmeranteil. · Erst der Gegenstand!"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "2 · Was gehört dazu? · Der Anteil am Gesellschaftsvermögen. · § 20 Abs. 1 UmwStG · Funktional wesentliches Sonderbetriebsvermögen muss mit in die GmbH. · UmwStE Rn. 20.06, 20.10 · Bleibt es zurück, scheidet § 20 UmwStG aus. · Auch mein Grundstück?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "3 · Nur ein Teil? · Auch ein Bruchteil des Anteils ist begünstigt. · UmwStE Rn. 20.11 · Wesentliches Sonderbetriebsvermögen muss mindestens in derselben Quote mit; mehr schadet nicht. · UmwStE Rn. 20.11 · Kein Freibetrag und keine Tarifermäßigung beim Teilanteil. · § 20 Abs. 4 UmwStG · Quote vergleichen!"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "4 · Wertansatz · Grundsatz: gemeiner Wert. · § 20 Abs. 2 S. 1 UmwStG · Auf Antrag Buch- oder Zwischenwert, wenn die Bedingungen erfüllt sind. · § 20 Abs. 2 S. 2 UmwStG · Den Antrag stellt die GmbH bei ihrem Finanzamt. · § 20 Abs. 2 S. 3 UmwStG · Nicht ich?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Jetzt du · Carla hält 50 % an der Seeblick KG. Ihr eigenes Grundstück nutzt die KG als Betriebsgelände. · In eine GmbH bringt sie die Hälfte ihres KG-Anteils und 30 % des Grundstücks ein. · Greift § 20 UmwStG? · Ich bin Carla."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Lösung · Anteil zu 50 %, Grundstück nur zu 30 %: unter der Quote. · UmwStE Rn. 20.11 · § 20 UmwStG greift nicht; der Gewinn aus dem Teilanteil ist laufender Gewinn. · § 16 Abs. 1 S. 2 EStG · Mit mindestens 50 % des Grundstücks wäre es gegangen. · Knapp daneben."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Mitunternehmeranteil = Gesellschaftsanteil + wesentliches SBV · Teilanteil: SBV mindestens in gleicher Quote · Anteil prüfen, · SBV mitnehmen, · Quote vergleichen, · Antrag der GmbH. · Speichern für Klausur 3 · Wie viel Grundstück hätte gereicht? · Weiterwischen: § 20 + UmwStE markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "§ 20 UmwStG (Auszug) · Gegenstand · Gegenleistung · Grundsatz · Wahlrecht GmbH · UmwStE 2025 (Auszug) · Nutzung reicht nicht · SBV mit! · gilt auch hier · Quote! · Antrag: § 20 Abs. 2 S. 3 UmwStG · spätestens mit der steuerlichen Schlussbilanz"
+    }
+  ]
+}

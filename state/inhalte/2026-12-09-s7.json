@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Zeit je Teil",
+    "festlegen"
+  ],
+  "punkte": [
+    [
+      "Punkte eines Teils ins Verhältnis setzen.",
+      "ok",
+      null
+    ],
+    [
+      "Daraus Minuten ableiten.",
+      "ok",
+      null
+    ],
+    [
+      "Zeit um? Weiter zum nächsten Teil.",
+      "warn",
+      null
+    ]
+  ],
+  "icon": "tabler:clock",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Zeit je Teil",
+    "festlegen",
+    "Punkte eines Teils ins Verhältnis setzen.",
+    "Daraus Minuten ableiten.",
+    "Zeit um? Weiter zum nächsten Teil."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
