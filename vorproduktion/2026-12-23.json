@@ -1,0 +1,715 @@
+{
+  "datum": "2026-12-23",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "fehlerfalle",
+        "themaId": "ao-modul-ao-301",
+        "themaTitel": "Ablauf des Besteuerungsverfahrens: von der Steuerentstehung bis zur Festsetzungsverjährung",
+        "fach": "ao",
+        "klausur": 1
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "schema",
+        "themaId": "istr-aufb-istr-gh-4-14",
+        "themaTitel": "Wirtschaftsgut in die Auslandsbetriebsstätte: Entstrickung prüfen",
+        "fach": "istr",
+        "klausur": 2
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "bilanz-formel-anschaffungsnah",
+        "themaTitel": "Anschaffungsnaher Herstellungsaufwand",
+        "fach": "bilanz",
+        "klausur": 3
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "bilanz-quiz-k3-10"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "bilanz-quiz-k3-10"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "erbst-aufb-erbst-v-5"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "kst-karte-kst-7"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "bilanz-karte-k3-14"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "fehlerfalle",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": "ao-modul-ao-301",
+      "caption": "Schon verjährt? Die Klausurfalle bei der Festsetzungsfrist.\n\n▸ Ablauf: Die Steuer entsteht mit Verwirklichung des Tatbestands, die Einkommensteuer mit Ablauf des Veranlagungszeitraums (§ 38 AO, § 36 Abs. 1 EStG). Die Festsetzungsfrist beträgt vier Jahre (§ 169 Abs. 2 S. 1 Nr. 2 AO).\n▸ Grundfall: Beginn mit Ablauf des Entstehungsjahres (§ 170 Abs. 1 AO).\n▸ Klausurfalle: Besteht eine Erklärungspflicht, beginnt die Frist erst mit Ablauf des Jahres, in dem die Erklärung eingereicht wird, spätestens mit Ablauf des dritten Jahres nach Entstehung (§ 170 Abs. 2 S. 1 Nr. 1 AO). Pflichtveranlagung etwa bei Nebeneinkünften über der Grenze des § 46 Abs. 2 Nr. 1 EStG.\n▸ Beispiel: ESt 2021, Abgabe 2023, Fristende 31.12.2027. Ohne Abgabe: Fristende 31.12.2028.\n▸ Bei der reinen Antragsveranlagung gibt es keine Anlaufhemmung (BFH vom 14.04.2011, VI R 53/10, BStBl 2011 II S. 746).\n▸ Die Frist ist gewahrt, wenn der Bescheid vor ihrem Ablauf den Bereich der Finanzbehörde verlassen hat (§ 169 Abs. 1 S. 3 Nr. 1 Buchst. a AO).\n\nZum Schluss: § 170 AO zum Markieren. Speichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#abgabenordnung"
+      ],
+      "quellen": [
+        "§ 38 AO",
+        "§ 36 Abs. 1 EStG",
+        "§ 169 Abs. 1 S. 3 Nr. 1 Buchst. a, Abs. 2 S. 1 Nr. 2 AO",
+        "§ 170 Abs. 1, 2 S. 1 Nr. 1 AO",
+        "§ 46 Abs. 2 Nr. 1 EStG",
+        "BFH vom 14.04.2011, VI R 53/10, BStBl 2011 II S. 746"
+      ],
+      "slug": "2026-12-23-b1",
+      "kurztitel": "Ablauf des Besteuerungsverfahrens: von der Steuerentstehung bis zur Festsetzungsverjährung",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Klausurfalle",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Klausurfalle",
+          "text": "Klausurfalle · Schon · verjährt? · § 170 Abs. 2 AO · Die Falle · + Markier-Guide § 170 AO · DEZEMBER · 31 · Fristende?",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Von der Entstehung zur Verjährung · 31.12. · Steuer entsteht · § 36 Abs. 1 EStG, § 38 AO · Abgabe · Start nach Jahresende · § 170 Abs. 2 S. 1 Nr. 1 AO · + 4 Jahre · Frist läuft ab · § 169 Abs. 2 S. 1 Nr. 2 AO · Ich bin Paulina."
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Der Fall · Paulina hat neben ihrem Gehalt Mieteinkünfte, daher muss sie eine Erklärung abgeben. · § 46 Abs. 2 Nr. 1 EStG · Die Erklärung 2021 reicht sie am 20.06.2023 ein. · Im Oktober 2026 will das Finanzamt ändern. Zu spät? · Ich bin Ansgar vom Finanzamt."
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Die Falle: 2021 plus 4 · Falsch: Frist ab Ablauf 2021, Ende am 31.12.2025. · § 170 Abs. 1 AO · Richtig: Bei Erklärungspflicht beginnt sie erst mit Ablauf des Jahres der Abgabe. · § 170 Abs. 2 S. 1 Nr. 1 AO · Erst ab 2023?"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Lösung · § 169 Abs. 2 S. 1 Nr. 2, § 170 Abs. 2 S. 1 Nr. 1 AO · Erklärung eingereicht · 2023 · Fristbeginn · 01.01.2024 · Dauer · 4 Jahre · Fristende · 31.12.2027 · Änderung 2026 ist zulässig"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Jetzt du · Variante: Paulina reicht die Erklärung 2021 nie ein. · Wann endet die Festsetzungsfrist? · Dann nie?"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Lösung Variante · § 170 Abs. 2 S. 1 Nr. 1 AO · Steuer entstanden · 31.12.2021 · Anlauf höchstens 3 Jahre · 31.12.2024 · Fristende · 31.12.2028 · Spätestens dann startet sie."
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Ohne Pflicht kein Aufschub · Nur Arbeitslohn, Erklärung freiwillig: Die Anlaufhemmung greift nicht. · BFH vom 14.04.2011, VI R 53/10 · Die Frist beginnt dann mit Ablauf des Entstehungsjahres. · § 170 Abs. 1 AO · Gut zu wissen."
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "Erklärungspflicht verschiebt den Start · Paulina: Ende 31.12.2027, nicht 31.12.2025 · Pflicht zur Erklärung: · Start nach Abgabejahr, · höchstens 3 Jahre später. · Speichern für Klausur 1 · Hättest du 2025 als Ende genommen? · Weiterwischen: § 170 AO markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Abgabenordnung",
+          "text": "§ 170 AO Beginn der Festsetzungsfrist (Auszug) · Grundfall · Pflicht? · Abgabejahr · Deckel · Randnotiz: § 169 Abs. 1 S. 3 Nr. 1 AO · Gewahrt, wenn der Bescheid vor Fristende das Amt verlässt"
+        }
+      ]
+    },
+    "b2": {
+      "format": "schema",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Internationales Steuerrecht",
+      "themaId": "istr-aufb-istr-gh-4-14",
+      "caption": "Wirtschaftsgut in die ausländische Betriebsstätte: das Prüfschema zur Entstrickung für Klausur 2.\n\n1. Zuordnung: Wird ein bisher der inländischen Betriebsstätte zuzuordnendes Wirtschaftsgut einer ausländischen Betriebsstätte zugeordnet, ist das der Regelfall (§ 4 Abs. 1 S. 4 EStG).\n2. Besteuerungsrecht: Ausschluss (DBA-Freistellung) oder Beschränkung (Anrechnung) steht einer Entnahme gleich (§ 4 Abs. 1 S. 3 EStG).\n3. Bewertung mit dem gemeinen Wert (§ 6 Abs. 1 Nr. 4 S. 1 Hs. 2 EStG). Beispiel: 90.000 € – 40.000 € Buchwert = 50.000 €.\n4. Auf Antrag Ausgleichsposten je Wirtschaftsgut, nur bei Beschränkung zugunsten eines EU- oder EWR-Staats; Auflösung zu je einem Fünftel im Jahr der Bildung und in den vier folgenden Wirtschaftsjahren (§ 4g Abs. 1, 2 EStG; § 36 Abs. 5 S. 1 EStG).\n\nVariante Schweiz: kein EU- oder EWR-Staat, daher kein Ausgleichsposten, 50.000 € sofort.\n\nZum Schluss: § 4 Abs. 1 und § 4g EStG zum Markieren. Speichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#internationalessteuerrecht"
+      ],
+      "quellen": [
+        "§ 4 Abs. 1 S. 3, 4 EStG",
+        "§ 6 Abs. 1 Nr. 4 S. 1 EStG",
+        "§ 4g Abs. 1, 2 EStG",
+        "§ 36 Abs. 5 S. 1 EStG"
+      ],
+      "slug": "2026-12-23-b2",
+      "kurztitel": "Wirtschaftsgut in die Auslandsbetriebsstätte: Entstrickung prüfen",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Prüfschema",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Prüfschema",
+          "text": "Prüfschema · Ab ins · Ausland · § 4 Abs. 1 S. 3 EStG · in 4 Schritten · + Markier-Guide §§ 4, 4g EStG · Fräsmaschine · 50.000 € · stille Reserven",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "Entstrickung prüfen · Zuordnung wechselt? · § 4 Abs. 1 S. 4 EStG · zur ausländischen Betriebsstätte · Recht beschränkt? · § 4 Abs. 1 S. 3 EStG · Freistellung oder Anrechnung · Gemeiner Wert · § 6 Abs. 1 Nr. 4 S. 1 EStG · Auf 5 Jahre verteilen? · § 4g EStG · nur EU und EWR · Am Ende: §§ 4, 4g EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "1 · Zuordnung wechselt · Carlotta schickt eine Fräsmaschine dauerhaft in ihre Betriebsstätte im EU-Ausland. · Die Maschine gehört jetzt dorthin: Das ist der Regelfall der Entstrickung. · § 4 Abs. 1 S. 4 EStG · Ich bin Carlotta."
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "2 · Recht beschränkt? · DBA mit Freistellung: Deutschland verliert das Besteuerungsrecht ganz. · DBA mit Anrechnung: Es wird beschränkt. Auch das genügt. · § 4 Abs. 1 S. 3 EStG · Folge: Es wird wie eine Entnahme behandelt. · Ich bin Yusuf. Auch bei Anrechnung?"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "3 · Gemeiner Wert · § 6 Abs. 1 Nr. 4 S. 1 Hs. 2 EStG · Gemeiner Wert · 90.000 € · Buchwert · – 40.000 € · Entstrickungsgewinn · 50.000 € · Ohne Verkauf?"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "4 · Auf 5 Jahre verteilen · Auf Antrag ein Ausgleichsposten, je Wirtschaftsgut getrennt. · § 4g Abs. 1 S. 1, 2 EStG · Auflösung zu je einem Fünftel: 10.000 € im Jahr der Bildung und in den vier Folgejahren. · § 4g Abs. 2 S. 1 EStG · Nur bei EU- oder EWR-Staaten. · § 4g Abs. 1 S. 1 EStG · Fünf gleiche Raten."
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "Jetzt du · Variante: Die Betriebsstätte liegt in der Schweiz, das DBA stellt frei. · Wie viel Gewinn entsteht im Jahr der Überführung? · Was meinst du?"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "Lösung · Die Schweiz ist weder EU- noch EWR-Staat: kein Ausgleichsposten. · § 4g Abs. 1 S. 1 EStG · Die vollen 50.000 € sind sofort Gewinn. · § 4 Abs. 1 S. 3 EStG · Alles auf einmal!"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "Überführung ins Ausland = Entnahme · Gemeiner Wert; in der EU auf 5 Jahre verteilbar · Zuordnung weg, · Recht beschränkt, · gemeiner Wert, · EU: fünf Jahre. · Speichern für Klausur 2 · Hättest du an die Anrechnung gedacht? · Weiterwischen: §§ 4, 4g EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "§§ 4, 4g EStG (Auszug) · Auslöser · Regelfall · Antrag · nur EU und EWR · 10.000 € je Jahr · Schweiz: weder EU noch EWR · 50.000 € sofort Gewinn"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-formel-anschaffungsnah",
+      "caption": "Sanierung nach dem Kauf: anschaffungsnaher Herstellungsaufwand oder sofort abziehbar? Die Falle steckt in der Umsatzsteuer. 🏠\n\n▸ Instandsetzungs- und Modernisierungsaufwand innerhalb von drei Jahren nach Anschaffung gehört zu den Herstellungskosten des Gebäudes, wenn er ohne die Umsatzsteuer 15 % der Anschaffungskosten des Gebäudes übersteigt (§ 6 Abs. 1 Nr. 1a S. 1 EStG; für Vermietungseinkünfte über § 9 Abs. 5 S. 2 EStG).\n▸ Nicht mit: Erweiterungen im Sinne des § 255 Abs. 2 S. 1 HGB und jährlich üblicherweise anfallende Erhaltungsarbeiten (§ 6 Abs. 1 Nr. 1a S. 2 EStG).\n▸ Beispiel: Gebäude 300.000 €, Grenze 45.000 €. Sanierung 47.600 € brutto = 40.000 € netto: Grenze nicht überschritten, Erhaltungsaufwand.\n\nSpeichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#bilanzsteuerrecht"
+      ],
+      "quellen": [
+        "§ 6 Abs. 1 Nr. 1a EStG",
+        "§ 9 Abs. 5 S. 2 EStG",
+        "§ 255 Abs. 2 S. 1 HGB"
+      ],
+      "slug": "2026-12-23-b3",
+      "kurztitel": "Anschaffungsnaher Herstellungsaufwand",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "klausurfalle",
+      "hookStil": "split",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "Sanierung: anschaffungsnah?"
+        },
+        {
+          "art": "schritt",
+          "titel": "Die Grenze"
+        },
+        {
+          "art": "schritt",
+          "titel": "Netto rechnen"
+        },
+        {
+          "art": "schritt",
+          "titel": "Darüber"
+        }
+      ],
+      "sprecher": [
+        "Levin kauft ein Gebäude für dreihunderttausend, saniert für siebenundvierzigtausendsechshundert brutto. Über der Grenze? Netto sind es vierzigtausend.",
+        "Die Grenze: fünfzehn Prozent der Gebäudekosten, hier fünfundvierzigtausend. Es zählt, was in drei Jahren nach dem Kauf anfällt.",
+        "Gerechnet ohne Umsatzsteuer. Vierzigtausend liegt darunter, also sofort abziehbarer Erhaltungsaufwand.",
+        "Liegt es darüber, wird alles zu Herstellungskosten. Jährlich übliche Wartung zählt nie mit.",
+        "Merke: fünfzehn Prozent, drei Jahre, immer netto."
+      ],
+      "dauerS": 39.337,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-quiz-k3-10",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "Pauschalwert-",
+        "berichtigung: Basis?"
+      ],
+      "optionen": [
+        "Alle Forderungen brutto",
+        "Netto, ohne einzeln berichtigte",
+        "Nur überfällige Forderungen"
+      ],
+      "pairId": "bilanz-quiz-k3-10",
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Prüfungsfrage",
+        "Pauschalwert-",
+        "berichtigung: Basis?",
+        "Alle Forderungen brutto",
+        "Netto, ohne einzeln berichtigte",
+        "Nur überfällige Forderungen",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-quiz-k3-10",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: netto,",
+        "ohne Einzelfälle"
+      ],
+      "optionen": [
+        "Alle Forderungen brutto",
+        "Netto, ohne einzeln berichtigte",
+        "Nur überfällige Forderungen"
+      ],
+      "richtig": 1,
+      "text": "Die Umsatzsteuer fällt nicht aus, sie wird berichtigt.",
+      "norm": "§ 17 Abs. 2 Nr. 1 UStG",
+      "pairId": "bilanz-quiz-k3-10",
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Auflösung",
+        "B: netto,",
+        "ohne Einzelfälle",
+        "Alle Forderungen brutto",
+        "Netto, ohne einzeln berichtigte",
+        "Nur überfällige Forderungen",
+        "Die Umsatzsteuer fällt nicht aus, sie wird berichtigt.",
+        "§ 17 Abs. 2 Nr. 1 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Schon verjährt?"
+      ],
+      "unter": "Klausurfalle + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Abgabenordnung",
+        "Neu im Feed",
+        "Schon verjährt?",
+        "Klausurfalle + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": "erbst-aufb-erbst-v-5",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "90-%-Test:",
+        "alles oder nichts"
+      ],
+      "norm": "§ 13b Abs. 2 S. 2 ErbStG",
+      "punkte": [
+        [
+          "Verwaltungsvermögen ab 90 %: gar keine Verschonung.",
+          "nein",
+          "§ 13b Abs. 2 S. 2 ErbStG"
+        ],
+        [
+          "Gerechnet vor Schuldenabzug.",
+          "warn",
+          null
+        ]
+      ],
+      "sichtbareTexte": [
+        "Erbschaftsteuer",
+        "Norm des Tages",
+        "90-%-Test:",
+        "alles oder nichts",
+        "§ 13b Abs. 2 S. 2 ErbStG",
+        "Verwaltungsvermögen ab 90 %: gar keine Verschonung.",
+        "§ 13b Abs. 2 S. 2 ErbStG",
+        "Gerechnet vor Schuldenabzug."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Internationales Steuerrecht",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Ab ins Ausland"
+      ],
+      "unter": "Prüfschema + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Internationales Steuerrecht",
+        "Neu im Feed",
+        "Ab ins Ausland",
+        "Prüfschema + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Zeitnot?",
+        "So rettest du Punkte"
+      ],
+      "punkte": [
+        [
+          "Ergebnis plus Norm statt langer Herleitung.",
+          "ok",
+          null
+        ],
+        [
+          "Keinen Teil leer lassen.",
+          "ok",
+          null
+        ],
+        [
+          "Folgefehler: mit dem eigenen Wert weiterrechnen.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:clock-exclamation",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Klausurtipp",
+        "Zeitnot?",
+        "So rettest du Punkte",
+        "Ergebnis plus Norm statt langer Herleitung.",
+        "Keinen Teil leer lassen.",
+        "Folgefehler: mit dem eigenen Wert weiterrechnen."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-karte-kst-7",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "§ 8c KStG:",
+        "über 50 % weg"
+      ],
+      "normImTitel": true,
+      "punkte": [
+        [
+          "Mehr als 50 % an einen Erwerber in fünf Jahren: Verluste fallen weg.",
+          "ok",
+          "§ 8c Abs. 1 S. 1 KStG"
+        ],
+        [
+          "Ausnahmen: Konzern, stille Reserven.",
+          "warn",
+          "§ 8c Abs. 1 S. 4, 5 KStG"
+        ]
+      ],
+      "icon": "tabler:chart-arrows",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Klausurtipp",
+        "§ 8c KStG:",
+        "über 50 % weg",
+        "Mehr als 50 % an einen Erwerber in fünf Jahren: Verluste fallen weg.",
+        "§ 8c Abs. 1 S. 1 KStG",
+        "Ausnahmen: Konzern, stille Reserven.",
+        "§ 8c Abs. 1 S. 4, 5 KStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Brutto oder netto?"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Neu im Feed",
+        "Brutto oder netto?",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-karte-k3-14",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Dividenden im",
+        "Betriebsvermögen?"
+      ],
+      "zeilen": [
+        [
+          [
+            "Im ",
+            null
+          ],
+          [
+            "Betrieb",
+            "a"
+          ],
+          [
+            " keine",
+            null
+          ]
+        ],
+        [
+          [
+            "Abgeltung",
+            "b"
+          ],
+          [
+            ", sondern",
+            null
+          ]
+        ],
+        [
+          [
+            "Teileinkünfte",
+            "c"
+          ],
+          [
+            ".",
+            null
+          ]
+        ]
+      ],
+      "norm": "§ 43 Abs. 5 S. 2, § 3 Nr. 40 EStG",
+      "groesse": 76,
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Merksatz",
+        "Dividenden im",
+        "Betriebsvermögen?",
+        "Im Betrieb keine",
+        "Abgeltung, sondern",
+        "Teileinkünfte.",
+        "§ 43 Abs. 5 S. 2, § 3 Nr. 40 EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-09T12:55:26Z",
+    "pfad": "vorproduktion/2026-12-23/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
