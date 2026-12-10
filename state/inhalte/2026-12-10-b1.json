@@ -1,0 +1,69 @@
+{
+  "format": "spickzettel",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-aufb-bil-melzer-10-03",
+  "caption": "Fremdwährungsschulden am Bilanzstichtag: der Spickzettel für Klausur 3.\n\nZugang: Umrechnung mit dem Kurs bei Entstehung der Verbindlichkeit (§ 6 Abs. 1 Nr. 3 EStG; BMF vom 02.09.2016, Rn. 31).\nHandelsbilanz: Umrechnung zum Devisenkassamittelkurs am Abschlussstichtag; bei Restlaufzeit bis zu einem Jahr ohne Anschaffungskosten- und Realisationsprinzip, also auch unter dem Zugangswert (§ 256a HGB).\nSteuerbilanz: höherer Teilwert nur bei voraussichtlich dauernder Erhöhung, als Wahlrecht (§ 6 Abs. 1 Nr. 3 i. V. m. Nr. 2 S. 2 EStG). Übliche Wechselkursschwankungen genügen nicht; bei Restlaufzeit von zehn Jahren in der Regel keine dauernde Erhöhung (BMF vom 02.09.2016, Rn. 32, 33).\nVerbindlichkeiten des laufenden Geschäftsverkehrs: Hält der Kursanstieg bis zur Bilanzaufstellung oder früheren Tilgung an, gilt er als dauernd (BMF vom 02.09.2016, Rn. 34–36).\nEin Ansatz unter dem Zugangswert ist steuerlich ausgeschlossen.\n\nBeispiel: 100.000 $, Zugang 80.000 €, Stichtag 90.000 €. HB 90.000 €, StB 80.000 € oder bei dauernder Erhöhung 90.000 €.\n\nZum Schluss: § 256a HGB, § 6 Abs. 1 Nr. 2, 3 EStG und BMF vom 02.09.2016 zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§ 256a HGB",
+    "§ 6 Abs. 1 Nr. 3 i. V. m. Nr. 2 S. 2 EStG",
+    "BMF vom 02.09.2016, BStBl I 2016, 995, Rn. 31–36"
+  ],
+  "slug": "2026-12-10-b1",
+  "kurztitel": "Fremdwährungsschulden am Bilanzstichtag richtig umrechnen",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Spickzettel",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Spickzettel",
+      "text": "Spickzettel · Fremdwährungs- · schulden · § 256a HGB · auf einer Karte · + Markier-Guide § 256a, § 6 + BMF · Darlehen · 100.000 $ · Wert in Euro?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Die Karte · Zugang · § 6 Abs. 1 Nr. 3 EStG · Kurs bei Entstehung · Handelsbilanz · § 256a HGB · Stichtagskurs, Restlaufzeit beachten · Steuer: höher? · § 6 Abs. 1 Nr. 3 i. V. m. Nr. 2 S. 2 EStG · nur bei dauernder Erhöhung · Steuer: tiefer? · § 6 Abs. 1 Nr. 3 i. V. m. Nr. 2 EStG · nie unter Zugangswert · Am Ende: § 256a HGB, § 6 EStG + BMF markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Kurs steigt: HB oder StB? · Handelsbilanz · Höherer Stichtagswert ist Pflicht · § 256a S. 1 HGB · Drohender Verlust sofort · Steuerbilanz · Höher nur bei dauernder Erhöhung, als Wahlrecht · § 6 Abs. 1 Nr. 3 EStG · Übliche Schwankungen reichen nicht · BMF vom 02.09.2016, Rn. 33 · Muss ich erhöhen?"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Kurs fällt · Handelsbilanz: Bei Restlaufzeit bis ein Jahr zählt der Stichtagskurs auch darunter. · § 256a S. 2 HGB · Steuerbilanz: nie unter dem Zugangswert, also kein Kursgewinn. · § 6 Abs. 1 Nr. 3 i. V. m. Nr. 2 EStG · Laufender Geschäftsverkehr: Hält der Anstieg bis zur Bilanzaufstellung, gilt er als dauernd. · BMF vom 02.09.2016, Rn. 36 · Kein Gewinn?"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Zugang 80.000 €, Stichtag 90.000 € · HB 90.000 € · StB 80.000 € oder bei Dauer 90.000 € · Zugangswert als Boden, · HB zum Stichtagskurs, · StB höher nur bei Dauer. · Speichern für Klausur 3 · Kursgewinn gebucht? · Weiterwischen: § 256a, § 6 + BMF"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "§ 256a HGB, § 6 EStG (Auszug) · auch Schulden · Stichtagskurs · StB: nur bei Dauer · gilt für Schulden · Weiterwischen: BMF vom 02.09.2016 · Wann ein Kursanstieg dauerhaft ist"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "BMF vom 02.09.2016 (Auszug) · Zugangskurs · nur bei Dauer · 10 Jahre: nein · laufender Verkehr · Rn. 33: übliche Kursschwankungen · berechtigen nicht zum höheren Ansatz"
+    }
+  ]
+}

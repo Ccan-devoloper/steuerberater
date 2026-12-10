@@ -1,0 +1,71 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Einkommensteuer",
+  "themaId": "est-aufb-est-ks2-15a-01",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Kommanditist",
+    "mit Verlust"
+  ],
+  "zeilen": [
+    [
+      [
+        "Verlust unter ",
+        null
+      ],
+      [
+        "null",
+        "a"
+      ],
+      [
+        ":",
+        null
+      ]
+    ],
+    [
+      [
+        "nur mit ",
+        null
+      ],
+      [
+        "späteren",
+        "b"
+      ]
+    ],
+    [
+      [
+        "Gewinnen ",
+        null
+      ],
+      [
+        "derselben KG",
+        "c"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 15a Abs. 1 S. 1, Abs. 2 S. 1 EStG",
+  "sichtbareTexte": [
+    "Einkommensteuer",
+    "Merksatz",
+    "Kommanditist",
+    "mit Verlust",
+    "Verlust unter null:",
+    "nur mit späteren",
+    "Gewinnen derselben KG.",
+    "§ 15a Abs. 1 S. 1, Abs. 2 S. 1 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-karte-k3-25",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Entnahme bei",
+    "negativem Konto"
+  ],
+  "norm": "§ 15a Abs. 3 EStG",
+  "punkte": [
+    [
+      "Entnahme drückt das Kapitalkonto unter null: Gewinn wird zugerechnet.",
+      "warn",
+      "§ 15a Abs. 3 S. 1 EStG"
+    ],
+    [
+      "Höchstens bis zu den ausgeglichenen Verlusten von elf Jahren.",
+      "ok",
+      "§ 15a Abs. 3 S. 2 EStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Norm des Tages",
+    "Entnahme bei",
+    "negativem Konto",
+    "§ 15a Abs. 3 EStG",
+    "Entnahme drückt das Kapitalkonto unter null: Gewinn wird zugerechnet.",
+    "§ 15a Abs. 3 S. 1 EStG",
+    "Höchstens bis zu den ausgeglichenen Verlusten von elf Jahren.",
+    "§ 15a Abs. 3 S. 2 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
