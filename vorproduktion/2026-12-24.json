@@ -1,0 +1,684 @@
+{
+  "datum": "2026-12-24",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "spickzettel",
+        "themaId": "est-aufb-est-ks2-19-03",
+        "themaTitel": "Arbeitszimmer oder Homeoffice-Pauschale: Was ist abziehbar?",
+        "fach": "est",
+        "klausur": 2
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "schema",
+        "themaId": "bilanz-aufb-bil-melzer-11-02",
+        "themaTitel": "Rücklage für Ersatzbeschaffung: Wann greift R 6.6 EStR?",
+        "fach": "bilanz",
+        "klausur": 3
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "ao-modul-ao-304",
+        "themaTitel": "Verwaltungsakt: Liegt überhaupt ein VA vor?",
+        "fach": "ao",
+        "klausur": 1
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "ust-quiz-ust-2"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "ust-quiz-ust-2"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "istr-aufb-istr-gh-4-17"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "persg-aufb-persg-melzer-1-6"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "ao-modul-ao-305"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "spickzettel",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": "est-aufb-est-ks2-19-03",
+      "caption": "Arbeitszimmer oder Homeoffice-Pauschale? Der Spickzettel für die Feiertage und für Klausur 2.\n\n▸ Häusliches Arbeitszimmer: Abzug nur, wenn es den Mittelpunkt der gesamten betrieblichen und beruflichen Betätigung bildet; dann tatsächliche Kosten oder Jahrespauschale 1.260 €, je vollem Monat ohne Mittelpunkt ein Zwölftel weniger (§ 4 Abs. 5 S. 1 Nr. 6b S. 2–4 EStG).\n▸ Sonst Tagespauschale: 6 € je Kalendertag mit überwiegender Tätigkeit zu Hause, an dem keine erste Tätigkeitsstätte aufgesucht wird; höchstens 1.260 € im Jahr (§ 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG).\n▸ Steht dauerhaft kein anderer Arbeitsplatz zur Verfügung, gibt es die Tagespauschale auch an Tagen mit Tätigkeit auswärts oder an der ersten Tätigkeitsstätte (§ 4 Abs. 5 S. 1 Nr. 6c S. 2 EStG).\n▸ Kein Doppelabzug neben dem Arbeitszimmer (§ 4 Abs. 5 S. 1 Nr. 6c S. 3 EStG). Für Arbeitnehmer gilt das über § 9 Abs. 5 S. 1 EStG.\n\nBeispiel: 230 Tage × 6 € = 1.380 €, abziehbar 1.260 €.\n\nZum Schluss: § 4 Abs. 5 S. 1 Nr. 6b, 6c EStG zum Markieren. Speichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#einkommensteuer"
+      ],
+      "quellen": [
+        "§ 4 Abs. 5 S. 1 Nr. 6b, 6c EStG",
+        "§ 9 Abs. 5 S. 1 EStG"
+      ],
+      "slug": "2026-12-24-b1",
+      "kurztitel": "Arbeitszimmer oder Homeoffice-Pauschale: Was ist abziehbar?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Spickzettel",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Spickzettel",
+          "text": "Spickzettel · Arbeitszimmer · oder Pauschale? · § 4 Abs. 5 S. 1 Nr. 6b, 6c EStG · auf einer Karte · + Markier-Guide § 4 EStG · höchstens · 1.260 € · im Jahr",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Die Karte · Mittelpunkt? · § 4 Abs. 5 S. 1 Nr. 6b S. 2, 3 EStG · Kosten oder 1.260 € · Kein Mittelpunkt? · § 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG · 6 € je Homeoffice-Tag · Deckel · höchstens 1.260 € im Jahr · Nie doppelt · § 4 Abs. 5 S. 1 Nr. 6c S. 3 EStG · Am Ende: § 4 EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Zimmer oder Tage? · Mittelpunkt · Tatsächliche Kosten · Nr. 6b S. 2 · oder pauschal 1.260 € · Nr. 6b S. 3 · Monat ohne Mittelpunkt: 1/12 weniger · Nr. 6b S. 4 · Kein Mittelpunkt · 6 € je Tag, höchstens 1.260 € · Nr. 6c S. 1 · Kein eigenes Zimmer nötig · Was passt zu mir?"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Der Tag mit Büro · Vormittags zu Hause, nachmittags im Büro des Arbeitgebers: keine Tagespauschale. · § 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG · Ausnahme: Es gibt dauerhaft keinen anderen Arbeitsplatz. · § 4 Abs. 5 S. 1 Nr. 6c S. 2 EStG · Ich bin Nele, Lehrerin."
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "Beispiel: 230 Homeoffice-Tage × 6 € = 1.380 € · gedeckelt: 1.260 € abziehbar · Mittelpunkt: Zimmer, · sonst 6 € je Tag, · Deckel 1.260 €. · Speichern für Klausur 2 · Wie viele Homeoffice-Tage hattest du 2026? · Weiterwischen: § 4 EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Einkommensteuer",
+          "text": "§ 4 Abs. 5 S. 1 EStG (Auszug) · Mittelpunkt? · Jahrespauschale · überwiegend zu Hause · 6 € je Tag · 230 Tage × 6 € = 1.380 € · gedeckelt: 1.260 € abziehbar"
+        }
+      ]
+    },
+    "b2": {
+      "format": "schema",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-aufb-bil-melzer-11-02",
+      "caption": "Rücklage für Ersatzbeschaffung: das Prüfschema nach R 6.6 EStR für die Bilanzklausur.\n\n1. Ein Wirtschaftsgut scheidet infolge höherer Gewalt (z. B. Brand, Sturm, Diebstahl) oder infolge oder zur Vermeidung eines behördlichen Eingriffs aus (R 6.6 Abs. 1, 2 EStR).\n2. Es fließt eine Entschädigung, die stille Reserven aufdeckt (R 6.6 Abs. 1 EStR). Beispiel: 30.000 € – 8.000 € Buchwert = 22.000 €.\n3. Ist am Jahresende noch kein Ersatz da, aber ernstlich geplant: steuerfreie Rücklage in Höhe der aufgedeckten Reserven; keine Nachholung in späteren Jahren (R 6.6 Abs. 4 S. 1, 2 EStR).\n4. Frist: bei beweglichen Wirtschaftsgütern Auflösung am Ende des Folgejahres, wenn bis dahin kein Ersatz angeschafft oder hergestellt ist; bei Wirtschaftsgütern im Sinne des § 6b Abs. 1 S. 1 EStG vier Jahre, bei neu hergestellten Gebäuden sechs Jahre; im Einzelfall Verlängerung auf bis zu vier Jahre (R 6.6 Abs. 4 S. 3–5 EStR).\n\nBeispiel: Ersatz für 42.000 € im Februar 2027, Rücklage übertragen, Bemessungsgrundlage 20.000 €. Ersatz erst 2028: Auflösung zum 31.12.2027 mit + 22.000 € Gewinn.\n\nZum Schluss: R 6.6 EStR zum Markieren. Speichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#bilanzsteuerrecht"
+      ],
+      "quellen": [
+        "R 6.6 Abs. 1, 2, 4 S. 1–5 EStR",
+        "§ 6b Abs. 1 S. 1 EStG"
+      ],
+      "slug": "2026-12-24-b2",
+      "kurztitel": "Rücklage für Ersatzbeschaffung: Wann greift R 6.6 EStR?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Prüfschema",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Prüfschema",
+          "text": "Prüfschema · Ersatz · beschaffen · R 6.6 EStR · in 4 Schritten · + Markier-Guide R 6.6 EStR · Versicherung · 30.000 € · Gewinn sofort?",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "Ersatz in 4 Schritten · Unfreiwillig weg? · R 6.6 Abs. 1, 2 EStR · höhere Gewalt oder Behörde · Gegen Entschädigung? · R 6.6 Abs. 1 EStR · etwa von der Versicherung · Ersatz geplant? · R 6.6 Abs. 4 S. 1 EStR · dann Rücklage am Jahresende · Frist beachten · R 6.6 Abs. 4 S. 3, 4 EStR · 1, 4 oder 6 Jahre · Am Ende: R 6.6 EStR markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "1 · Unfreiwillig weg? · Ronjas Lieferwagen wird gestohlen. Diebstahl zählt als höhere Gewalt. · R 6.6 Abs. 2 EStR · Ebenso Brand, Sturm, Überschwemmung oder ein Eingriff der Behörde. · Verkauf aus freien Stücken: Hier nicht anwendbar. · Ich bin Ronja."
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "2 · Stille Reserven · R 6.6 Abs. 1 EStR · Zahlung der Versicherung · 30.000 € · Buchwert des Wagens · – 8.000 € · Aufgedeckte Reserven · 22.000 € · Ich bin Piet. Alles Gewinn?"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "3 · Rücklage bilden · Kein Ersatz bis zum 31.12.2026, aber ernstlich geplant: Rücklage 22.000 €. · R 6.6 Abs. 4 S. 1 EStR · Später nachholen geht nicht. · R 6.6 Abs. 4 S. 2 EStR · Neuer Wagen im Februar 2027 für 42.000 €: Rücklage übertragen, Basis 20.000 €. · Kein Gewinn 2026."
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "4 · Frist beachten · Bewegliches Wirtschaftsgut: Ersatz bis Ende des Folgejahres. · R 6.6 Abs. 4 S. 3 EStR · Grundstück oder Gebäude: 4 Jahre, neu hergestelltes Gebäude: 6 Jahre. · R 6.6 Abs. 4 S. 4 EStR · Im Einzelfall auf bis zu 4 Jahre verlängerbar. · R 6.6 Abs. 4 S. 5 EStR · Fristen notieren!"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "Jetzt du · Variante: Der neue Wagen kommt erst im März 2028. Eine Verlängerung gibt es nicht. · Was passiert mit der Rücklage? · Was meinst du?"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "Lösung · Zum 31.12.2027 ist kein Ersatz da: Rücklage gewinnerhöhend auflösen. · R 6.6 Abs. 4 S. 3 EStR · Gewinn 2027: + 22.000 €. Der Wagen 2028 bekommt volle Anschaffungskosten. · Zu spät!"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "Rücklage 22.000 € statt Gewinn 2026 · Ersatz für 42.000 €: Bemessungsgrundlage 20.000 € · Unfreiwillig weg, · Entschädigung da, · Ersatz geplant, · Frist halten. · Speichern für Klausur 3 · Welche Frist gilt bei Gebäuden? · Weiterwischen: R 6.6 EStR markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Bilanzsteuerrecht",
+          "text": "R 6.6 Abs. 4 EStR (Auszug) · Höhe · Absicht · Frist! · Grundstück · Hinweis: Richtlinie, kein Gesetz · In der Mündlichen nicht zur Hand"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": "ao-modul-ao-304",
+      "caption": "Die Prüfungsanordnung ist mehr als ein Brief: Sie ist ein Verwaltungsakt. 📬\n\n▸ Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme einer Behörde zur Regelung eines Einzelfalls auf dem Gebiet des öffentlichen Rechts mit unmittelbarer Rechtswirkung nach außen (§ 118 S. 1 AO).\n▸ Die Prüfungsanordnung bestimmt den Umfang der Außenprüfung und ist mit Rechtsbehelfsbelehrung zu erteilen (§ 196 AO). Gegen sie ist der Einspruch statthaft (§ 347 Abs. 1 AO).\n▸ Eine unverbindliche Auskunft regelt nichts und ist daher kein Verwaltungsakt.\n\nSpeichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#abgabenordnung"
+      ],
+      "quellen": [
+        "§ 118 S. 1 AO",
+        "§ 196 AO",
+        "§ 347 Abs. 1 AO"
+      ],
+      "slug": "2026-12-24-b3",
+      "kurztitel": "Verwaltungsakt: Liegt überhaupt ein VA vor?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "quizfrage",
+      "hookStil": "kippen",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "Prüfungsanordnung: nur ein Brief"
+        },
+        {
+          "art": "schritt",
+          "titel": "Die Merkmale"
+        },
+        {
+          "art": "schritt",
+          "titel": "Regelung nach außen"
+        },
+        {
+          "art": "schritt",
+          "titel": "Gegenbeispiel"
+        }
+      ],
+      "sprecher": [
+        "Post vom Finanzamt: Anordnung einer Außenprüfung. Nur eine Ankündigung? Falsch. Das ist ein Verwaltungsakt, und du kannst Einspruch einlegen.",
+        "Prüfe die Merkmale: hoheitliche Maßnahme einer Behörde, ein Einzelfall, öffentliches Recht.",
+        "Entscheidend ist die Regelung mit Wirkung nach außen. Die Anordnung legt verbindlich fest, dass und was geprüft wird.",
+        "Gegenbeispiel: eine bloße Auskunft am Telefon. Sie regelt nichts, also kein Verwaltungsakt.",
+        "Merke: Ohne Regelung kein Verwaltungsakt, ohne Verwaltungsakt kein Einspruch."
+      ],
+      "dauerS": 40.896,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-quiz-ust-2",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "Erwerbsschwelle",
+        "Halbunternehmer?"
+      ],
+      "optionen": [
+        "10.000 €",
+        "12.500 €",
+        "25.000 €"
+      ],
+      "pairId": "ust-quiz-ust-2",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Prüfungsfrage",
+        "Erwerbsschwelle",
+        "Halbunternehmer?",
+        "10.000 €",
+        "12.500 €",
+        "25.000 €",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-quiz-ust-2",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: 12.500 €",
+        "im Jahr"
+      ],
+      "optionen": [
+        "10.000 €",
+        "12.500 €",
+        "25.000 €"
+      ],
+      "richtig": 1,
+      "text": "Vorjahr nicht überschritten und im laufenden Jahr voraussichtlich auch nicht.",
+      "norm": "§ 1a Abs. 3 Nr. 2 UStG",
+      "pairId": "ust-quiz-ust-2",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Auflösung",
+        "B: 12.500 €",
+        "im Jahr",
+        "10.000 €",
+        "12.500 €",
+        "25.000 €",
+        "Vorjahr nicht überschritten und im laufenden Jahr voraussichtlich auch nicht.",
+        "§ 1a Abs. 3 Nr. 2 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Arbeitszimmer oder Pauschale?"
+      ],
+      "unter": "Spickzettel + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Einkommensteuer",
+        "Neu im Feed",
+        "Arbeitszimmer oder Pauschale?",
+        "Spickzettel + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Internationales Steuerrecht",
+      "themaId": "istr-aufb-istr-gh-4-17",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Dividende",
+        "aus dem Ausland"
+      ],
+      "norm": "Art. 10 Abs. 2 OECD-MA",
+      "punkte": [
+        [
+          "Quellenstaat darf meist höchstens 15 % einbehalten.",
+          "ok",
+          "Art. 10 Abs. 2 Buchst. b OECD-MA"
+        ],
+        [
+          "Deutschland rechnet an, höchstens 25 %.",
+          "warn",
+          "§ 32d Abs. 5 S. 1 EStG"
+        ]
+      ],
+      "sichtbareTexte": [
+        "Internationales Steuerrecht",
+        "Norm des Tages",
+        "Dividende",
+        "aus dem Ausland",
+        "Art. 10 Abs. 2 OECD-MA",
+        "Quellenstaat darf meist höchstens 15 % einbehalten.",
+        "Art. 10 Abs. 2 Buchst. b OECD-MA",
+        "Deutschland rechnet an, höchstens 25 %.",
+        "§ 32d Abs. 5 S. 1 EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Ersatz beschaffen"
+      ],
+      "unter": "Prüfschema + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Neu im Feed",
+        "Ersatz beschaffen",
+        "Prüfschema + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "ueberzeile": "Lerntipp",
+      "titel": [
+        "Heiligabend:",
+        "heute frei"
+      ],
+      "punkte": [
+        [
+          "Heute nichts Neues lernen.",
+          "ok",
+          null
+        ],
+        [
+          "Ab dem 27. wieder kurze Einheiten.",
+          "ok",
+          null
+        ],
+        [
+          "Erholung gehört zur Vorbereitung.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:christmas-tree",
+      "iconFarbe": "GRUEN",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Lerntipp",
+        "Heiligabend:",
+        "heute frei",
+        "Heute nichts Neues lernen.",
+        "Ab dem 27. wieder kurze Einheiten.",
+        "Erholung gehört zur Vorbereitung."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-aufb-persg-melzer-1-6",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Wozu eine",
+        "Ergänzungsbilanz?"
+      ],
+      "punkte": [
+        [
+          "Kaufpreis über dem Kapitalkonto: Mehrwert dort aktivieren.",
+          "ok",
+          null
+        ],
+        [
+          "Fortführen wie die Wirtschaftsgüter, etwa mit eigener AfA.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:file-plus",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Klausurtipp",
+        "Wozu eine",
+        "Ergänzungsbilanz?",
+        "Kaufpreis über dem Kapitalkonto: Mehrwert dort aktivieren.",
+        "Fortführen wie die Wirtschaftsgüter, etwa mit eigener AfA."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Nur ein Brief?"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Abgabenordnung",
+        "Neu im Feed",
+        "Nur ein Brief?",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": "ao-modul-ao-305",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Welcher",
+        "Verwaltungsakt?"
+      ],
+      "zeilen": [
+        [
+          [
+            "Steuerbescheid",
+            "a"
+          ],
+          [
+            ": §§ 172 ff.,",
+            null
+          ]
+        ],
+        [
+          [
+            "Feststellung",
+            "b"
+          ],
+          [
+            " ebenso,",
+            null
+          ]
+        ],
+        [
+          [
+            "sonstige",
+            "c"
+          ],
+          [
+            ": §§ 130, 131.",
+            null
+          ]
+        ]
+      ],
+      "norm": "§§ 155, 181 Abs. 1, 184 Abs. 1 AO",
+      "groesse": 66,
+      "sichtbareTexte": [
+        "Abgabenordnung",
+        "Merksatz",
+        "Welcher",
+        "Verwaltungsakt?",
+        "Steuerbescheid: §§ 172 ff.,",
+        "Feststellung ebenso,",
+        "sonstige: §§ 130, 131.",
+        "§§ 155, 181 Abs. 1, 184 Abs. 1 AO"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-10T15:28:02Z",
+    "pfad": "vorproduktion/2026-12-24/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
