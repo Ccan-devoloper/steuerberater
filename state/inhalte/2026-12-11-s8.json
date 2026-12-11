@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-karte-kst-2",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Vorteil bei",
+    "der GmbH?"
+  ],
+  "punkte": [
+    [
+      "Dann verdeckte Einlage prüfen.",
+      "ok",
+      "§ 8 Abs. 3 S. 3 KStG"
+    ],
+    [
+      "Nur einlagefähige Vorteile, keine Nutzungen.",
+      "warn",
+      "H 8.9 KStH"
+    ]
+  ],
+  "icon": "tabler:arrow-bar-to-down",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Klausurtipp",
+    "Vorteil bei",
+    "der GmbH?",
+    "Dann verdeckte Einlage prüfen.",
+    "§ 8 Abs. 3 S. 3 KStG",
+    "Nur einlagefähige Vorteile, keine Nutzungen.",
+    "H 8.9 KStH"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

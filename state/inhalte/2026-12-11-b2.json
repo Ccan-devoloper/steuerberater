@@ -1,0 +1,87 @@
+{
+  "format": "kurzvortrag",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-3-10",
+  "caption": "Kurzvortrag für die mündliche Prüfung: Zuzug oder Wegzug im laufenden Jahr. Eine Veranlagung statt zwei, Gliederung für 10 Minuten.\n\nEinleitung: Die Einkommensteuer ist eine Jahressteuer (§ 2 Abs. 7 S. 1, 2 EStG). Bei Zu- oder Wegzug wechseln beschränkte und unbeschränkte Steuerpflicht im selben Jahr (§ 1 Abs. 1, 4 EStG).\nHauptteil I: Die während der beschränkten Steuerpflicht erzielten inländischen Einkünfte werden in eine Veranlagung zur unbeschränkten Steuerpflicht einbezogen (§ 2 Abs. 7 S. 3 EStG); Grundfreibetrag und Tarif wirken nur einmal.\nHauptteil II: Ausländische Einkünfte, die im Jahr nicht der deutschen Einkommensteuer unterlegen haben, erhöhen den Steuersatz (§ 32b Abs. 1 S. 1 Nr. 2 EStG). Beispiel: Zuzug am 01.07., inländische Mieteinkünfte des ganzen Jahres (§ 49 Abs. 1 Nr. 6 EStG) in einer Veranlagung, Auslandsgehalt bis Juni im Progressionsvorbehalt.\nSchluss: Ein Steuerabzug wirkt in diesen Fällen nicht abgeltend (§ 50 Abs. 2 S. 2 Nr. 3 EStG). Nach DBA freigestellte Einkünfte der unbeschränkten Zeit fallen unter § 32b Abs. 1 S. 1 Nr. 3 EStG.\n\nTypische Nachfragen: doppelter Grundfreibetrag, Beginn der unbeschränkten Pflicht (§§ 8, 9 AO), Anrechnung der Lohnsteuer.\n\nZum Schluss: § 2 Abs. 7 und § 32b EStG zum Markieren. Speichern für die Mündliche 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "§ 1 Abs. 1, 4 EStG",
+    "§ 2 Abs. 7 EStG",
+    "§ 32b Abs. 1 S. 1 Nr. 2, 3 EStG",
+    "§ 49 Abs. 1 Nr. 6 EStG",
+    "§ 50 Abs. 2 S. 2 Nr. 3 EStG",
+    "§§ 8, 9 AO"
+  ],
+  "slug": "2026-12-11-b2",
+  "kurztitel": "Zu- oder Wegzug im laufenden Jahr: eine Veranlagung statt zwei",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Kurzvortrag",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Kurzvortrag",
+      "text": "Kurzvortrag · Zuzug im Juli: · eine Veranlagung? · § 2 Abs. 7 S. 3 EStG · in 10 Minuten · + Markier-Guide § 2 EStG · JULI · 1 · Zuzug",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Gliederung für 10 Minuten · Einleitung · 1 Min. · § 2 Abs. 7 S. 1, 2 EStG · Jahressteuer, Problem · Hauptteil I · 3 Min. · § 2 Abs. 7 S. 3 EStG · eine Veranlagung · Hauptteil II · 4 Min. · § 32b Abs. 1 S. 1 Nr. 2 EStG · Beispiel, Steuersatz · Schluss · 2 Min. · § 50 Abs. 2 S. 2 Nr. 3 EStG · keine Abgeltung, Ergebnis · Am Ende: § 2 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Einleitung: das Problem · Die Einkommensteuer ist eine Jahressteuer. · § 2 Abs. 7 S. 1, 2 EStG · Wer im Jahr zuzieht oder wegzieht, ist teils beschränkt, teils unbeschränkt steuerpflichtig. · § 1 Abs. 1, 4 EStG · Frage: zwei Veranlagungen oder eine? · Mit einer Frage starten."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Hauptteil I: die Norm · Inländische Einkünfte aus der beschränkten Phase fließen in die Veranlagung als unbeschränkt Steuerpflichtiger ein. · § 2 Abs. 7 S. 3 EStG · Voraussetzung: In dieser Phase gibt es inländische Einkünfte. · § 49 Abs. 1 EStG · Folge: Grundfreibetrag und Tarif nur einmal. · Satz 3 vorlesen."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Hauptteil II: Beispiel · Zuzug am 01.07. aus Lissabon; eine Wohnung in Dresden ist ganzjährig vermietet. · Miete bis Juni: inländisch, also mit in die Veranlagung. · § 49 Abs. 1 Nr. 6 EStG · Gehalt aus Lissabon bis Juni: erhöht nur den Steuersatz. · § 32b Abs. 1 S. 1 Nr. 2 EStG · Konkret werden!"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Hauptteil II: Folgen · Steuerabzüge der beschränkten Phase gelten nicht als abgegolten, sie werden angerechnet. · § 50 Abs. 2 S. 2 Nr. 3 EStG · Beim Wegzug gilt dasselbe spiegelbildlich. · Keine Inlandseinkünfte in der beschränkten Phase: dann nur der Progressionsvorbehalt. · § 32b Abs. 1 S. 1 Nr. 2 EStG · Auch beim Wegzug."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Schluss · Ergebnis: ein Jahr, eine Veranlagung, Auslandseinkünfte nur für den Steuersatz. · Ausblick: Nach DBA freigestellte Einkünfte der unbeschränkten Zeit wirken ebenfalls auf den Steuersatz. · § 32b Abs. 1 S. 1 Nr. 3 EStG · Rund abschließen."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Typische Nachfragen · Warum nicht zwei Veranlagungen? Sonst doppelter Grundfreibetrag. · Wann beginnt die unbeschränkte Pflicht? Mit Wohnsitz oder gewöhnlichem Aufenthalt. · §§ 8, 9 AO · Lohnsteuer der beschränkten Zeit? Anrechnung. · § 50 Abs. 2 S. 2 Nr. 3 EStG · Kurz antworten!"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Ein Jahr, eine Veranlagung · Inland zusammen, Ausland nur für den Steuersatz · Jahressteuer zeigen, · Satz 3 erklären, · Progression rechnen, · Abgeltung verneinen. · Speichern für die Mündliche · Welche Nachfrage käme bei dir? · Weiterwischen: § 2 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "§ 2 Abs. 7 EStG, § 32b EStG (Auszug) · Jahressteuer · nur Inland · eine Veranlagung · Steuersatz · Randnotiz: § 50 Abs. 2 S. 2 Nr. 3 EStG · Steuerabzug hier ohne Abgeltung"
+    }
+  ]
+}

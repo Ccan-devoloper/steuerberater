@@ -1,0 +1,60 @@
+{
+  "format": "reel",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-13",
+  "caption": "Einbringung in die GmbH: Müssen immer neue Anteile ausgegeben werden? 🏪\n\n▸ § 20 UmwStG setzt voraus, dass der Einbringende für den Betrieb neue Anteile erhält (Sacheinlage, § 20 Abs. 1 UmwStG). Neue Anteile entstehen bei Sachgründung oder Sachkapitalerhöhung.\n▸ Keine neuen Anteile etwa bei bloßer verdeckter Einlage oder ausschließlicher Hingabe eigener Anteile: dann kein § 20 UmwStG.\n▸ Wertansatz auf Antrag mit dem Buchwert (§ 20 Abs. 2 S. 2 UmwStG); er gilt für den Einbringenden als Veräußerungspreis und als Anschaffungskosten der Anteile (§ 20 Abs. 3 S. 1 UmwStG).\n▸ Was über das neue Nennkapital hinausgeht, ist eine nicht in das Nennkapital geleistete Einlage und erhöht das steuerliche Einlagekonto (§ 27 Abs. 1 KStG).\n\nBeispiel: Buchwert 150.000 €, Nennkapital 25.000 €, Zugang zum Einlagekonto 125.000 €; Anschaffungskosten der Anteile 150.000 €.\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umwandlungssteuerrecht"
+  ],
+  "quellen": [
+    "§ 20 Abs. 1, 2, 3 UmwStG",
+    "§ 27 Abs. 1 KStG"
+  ],
+  "slug": "2026-12-11-b3",
+  "kurztitel": "Müssen für die Einbringung immer neue Anteile ausgegeben werden?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "rechnung",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Betrieb in die GmbH"
+    },
+    {
+      "art": "schritt",
+      "titel": "Ohne neue Anteile nichts"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die Zahlen"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die Rechnung"
+    }
+  ],
+  "sprecher": [
+    "In die GmbH: fünfundzwanzigtausend Nennkapital, Rest ins Einlagekonto. Aber nur mit neuen Anteilen.",
+    "Ohne neue Anteile kein Paragraf zwanzig. Sie entstehen nur bei Sachgründung oder Sachkapitalerhöhung.",
+    "Hanna bringt ihren Betrieb ein, Buchwert hundertfünfzigtausend, gegen Anteile über fünfundzwanzigtausend. Die GmbH bleibt beim Buchwert.",
+    "Hundertfünfzigtausend minus fünfundzwanzigtausend: hundertfünfundzwanzigtausend ins steuerliche Einlagekonto.",
+    "Merke: Neue Anteile sind Pflicht, der Überhang geht ins Einlagekonto!"
+  ],
+  "dauerS": 40.006,
+  "tempo": 1
+}

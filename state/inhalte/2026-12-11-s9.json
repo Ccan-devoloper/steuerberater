@@ -1,0 +1,71 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-karte-k3-18",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Berichtigung",
+    "oder Änderung?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Falsch",
+        "a"
+      ],
+      [
+        ": berichtigen.",
+        null
+      ]
+    ],
+    [
+      [
+        "Richtig, aber ",
+        null
+      ],
+      [
+        "anders",
+        "b"
+      ],
+      [
+        ":",
+        null
+      ]
+    ],
+    [
+      [
+        "nur mit ",
+        null
+      ],
+      [
+        "Berichtigung",
+        "c"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 4 Abs. 2 S. 1, 2 EStG",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Merksatz",
+    "Berichtigung",
+    "oder Änderung?",
+    "Falsch: berichtigen.",
+    "Richtig, aber anders:",
+    "nur mit Berichtigung.",
+    "§ 4 Abs. 2 S. 1, 2 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

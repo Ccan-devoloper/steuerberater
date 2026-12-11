@@ -1,0 +1,38 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-quiz-k3-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: die Zurechnung"
+  ],
+  "optionen": [
+    "Die Bewertung",
+    "Wem es gehört",
+    "Die Buchung"
+  ],
+  "richtig": 1,
+  "text": "Erst die Zurechnung, dann Ansatz und Bewertung, zuletzt die Buchung.",
+  "norm": "§ 39 AO",
+  "pairId": "bilanz-quiz-k3-0",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Auflösung",
+    "B: die Zurechnung",
+    "Die Bewertung",
+    "Wem es gehört",
+    "Die Buchung",
+    "Erst die Zurechnung, dann Ansatz und Bewertung, zuletzt die Buchung.",
+    "§ 39 AO"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

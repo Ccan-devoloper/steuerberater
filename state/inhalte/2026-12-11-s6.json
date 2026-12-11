@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-aufb-erbst-t1-2",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Erbschaft mit",
+    "Auslandsbezug"
+  ],
+  "norm": "§ 2 Abs. 1 ErbStG",
+  "punkte": [
+    [
+      "Erblasser oder Erbe ist Inländer: der gesamte Erwerb.",
+      "ok",
+      "§ 2 Abs. 1 Nr. 1 ErbStG"
+    ],
+    [
+      "Kein Inländer beteiligt: nur Inlandsvermögen.",
+      "warn",
+      "§ 2 Abs. 1 Nr. 3 ErbStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Erbschaftsteuer",
+    "Norm des Tages",
+    "Erbschaft mit",
+    "Auslandsbezug",
+    "§ 2 Abs. 1 ErbStG",
+    "Erblasser oder Erbe ist Inländer: der gesamte Erwerb.",
+    "§ 2 Abs. 1 Nr. 1 ErbStG",
+    "Kein Inländer beteiligt: nur Inlandsvermögen.",
+    "§ 2 Abs. 1 Nr. 3 ErbStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

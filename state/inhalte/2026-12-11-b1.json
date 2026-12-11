@@ -1,0 +1,84 @@
+{
+  "format": "minifall",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-aufb-ust-m-b04-14",
+  "caption": "Mini-Fall Umsatzsteuer: drei Unternehmen, ein Lkw. Welche Lieferung ist bewegt?\n\n▸ Reihengeschäft: Mehrere Unternehmer schließen über denselben Gegenstand Liefergeschäfte ab, und die Ware geht ohne Zwischenstation direkt zum letzten Abnehmer. Die Beförderung wird nur einer Lieferung zugeordnet (§ 3 Abs. 6a S. 1 UStG).\n▸ Befördert der erste Unternehmer, ist seine Lieferung bewegt (§ 3 Abs. 6a S. 2 UStG); befördert der letzte Abnehmer, die Lieferung an ihn (§ 3 Abs. 6a S. 3 UStG); beim Zwischenhändler gilt § 3 Abs. 6a S. 4 UStG.\n▸ Ort der bewegten Lieferung: Beginn der Beförderung (§ 3 Abs. 6 S. 1 UStG). Vorangehende ruhende Lieferungen: Beginn, nachfolgende: Ende der Beförderung (§ 3 Abs. 7 S. 2 Nr. 1, 2 UStG).\n▸ Holt der Zwischenhändler die Ware erst in sein eigenes Lager und schickt sie später weiter, fehlt die unmittelbare Warenbewegung: kein Reihengeschäft.\n\nLösung: Sägewerk an Händlerin bewegt, Ort Freiburg; Händlerin an Kundin ruhend, Ort Kassel. Variante (Kundin holt ab): Lieferung an die Kundin bewegt, beide Orte Freiburg.\n\nZum Schluss: § 3 Abs. 6a, 7 UStG zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umsatzsteuer"
+  ],
+  "quellen": [
+    "§ 3 Abs. 6 S. 1 UStG",
+    "§ 3 Abs. 6a S. 1–4 UStG",
+    "§ 3 Abs. 7 S. 2 Nr. 1, 2 UStG"
+  ],
+  "slug": "2026-12-11-b1",
+  "kurztitel": "Reihengeschäft erkennen: Mehrere Lieferungen, eine Warenbewegung",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Mini-Fall",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Mini-Fall",
+      "text": "Mini-Fall · Drei Firmen, · ein Lkw · § 3 Abs. 6a UStG · Der Fall · + Markier-Guide § 3 UStG",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Der Fall · Die Holzbau Krämer GmbH in Kassel ordert Balken bei Händlerin Sophie, Hamburg. · Sophie ordert beim Sägewerk in Freiburg; das fährt mit eigenem Lkw direkt nach Kassel. · Welche Lieferung ist bewegt? Wo liegen die Orte? · Ich bin Sophie."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "1 · Reihengeschäft? · Mehrere Unternehmer schließen Liefergeschäfte über denselben Gegenstand. · § 3 Abs. 6a S. 1 UStG · Die Ware reist ohne Zwischenstopp vom Sägewerk zur Kundin. · Hier: zwei Lieferungen, ein Transport. Ja. · Kein Umweg über Hamburg."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "2 · Welche ist bewegt? · Nur eine Lieferung bekommt die Beförderung. · § 3 Abs. 6a S. 1 UStG · Transportiert der erste Unternehmer, ist es seine Lieferung. · § 3 Abs. 6a S. 2 UStG · Holt der letzte Abnehmer ab, ist es die Lieferung an ihn. · § 3 Abs. 6a S. 3 UStG · Wer fährt?"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "3 · Die Orte · Bewegte Lieferung: wo die Beförderung beginnt. · § 3 Abs. 6 S. 1 UStG · Ruhende Lieferung davor: ebenfalls am Beginn. · § 3 Abs. 7 S. 2 Nr. 1 UStG · Ruhende Lieferung danach: am Ende der Beförderung. · § 3 Abs. 7 S. 2 Nr. 2 UStG · Davor oder danach?"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Lösung · Sägewerk an Sophie · bewegt, Ort Freiburg · § 3 Abs. 6 S. 1 UStG · Sophie an Holzbau · ruhend, danach: Ort Kassel · § 3 Abs. 7 S. 2 Nr. 2 UStG · Beide im Inland."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Jetzt du · Variante: Die Holzbau GmbH holt die Balken mit eigenem Lkw in Freiburg ab. · Welche Lieferung ist jetzt bewegt, und wo liegt die andere? · Die Kundin holt ab."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Lösung der Variante · Bewegt ist die Lieferung an den letzten Abnehmer, also Sophie an Holzbau: Ort Freiburg. · § 3 Abs. 6a S. 3 UStG · Die vorangehende Lieferung des Sägewerks ruht, Ort ebenfalls Freiburg. · § 3 Abs. 7 S. 2 Nr. 1 UStG · Erst ins Lager nach Hamburg? Kein Reihengeschäft · Verstanden!"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Eine Ware, ein Transport, eine bewegte Lieferung · Wer transportiert, bestimmt die bewegte Lieferung · Reihe erkennen, · Transport zuordnen, · Orte davor und danach. · Speichern für Klausur 1 · Wer fährt in deinem letzten Fall? · Weiterwischen: § 3 UStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "§ 3 UStG Lieferung (Auszug) · nur eine · Sägewerk fährt · Variante: Abholung · davor: Beginn · Sägewerk fährt: Freiburg bewegt · Sophie an Holzbau ruht: Kassel"
+    }
+  ]
+}

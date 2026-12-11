@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Teil hängt?",
+    "Weiterschreiben!"
+  ],
+  "punkte": [
+    [
+      "Platz lassen und markieren.",
+      "ok",
+      null
+    ],
+    [
+      "Mit Annahme weiterrechnen.",
+      "ok",
+      null
+    ],
+    [
+      "Am Ende zurückkehren.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:player-skip-forward",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Teil hängt?",
+    "Weiterschreiben!",
+    "Platz lassen und markieren.",
+    "Mit Annahme weiterrechnen.",
+    "Am Ende zurückkehren."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

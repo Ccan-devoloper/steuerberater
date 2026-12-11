@@ -1,0 +1,102 @@
+{
+  "datum": "2026-12-11",
+  "erzeugt": "2026-12-11T02:00:54.507Z",
+  "quelle": "vorproduktion",
+  "providerKostenUsd": 0,
+  "beitraege": [
+    {
+      "slot": "b1",
+      "zeit": "08:30",
+      "format": "minifall",
+      "themaId": "ust-aufb-ust-m-b04-14",
+      "themaTitel": "Reihengeschäft erkennen: Mehrere Lieferungen, eine Warenbewegung",
+      "fach": "ust",
+      "klausur": 1,
+      "status": "geplant"
+    },
+    {
+      "slot": "b2",
+      "zeit": "13:30",
+      "format": "kurzvortrag",
+      "themaId": "istr-aufb-istr-gh-3-10",
+      "themaTitel": "Zu- oder Wegzug im laufenden Jahr: eine Veranlagung statt zwei",
+      "fach": "istr",
+      "klausur": 2,
+      "status": "geplant"
+    },
+    {
+      "slot": "b3",
+      "zeit": "19:00",
+      "format": "reel",
+      "themaId": "umwst-aufb-umw-2-13",
+      "themaTitel": "Müssen für die Einbringung immer neue Anteile ausgegeben werden?",
+      "fach": "umwst",
+      "klausur": 3,
+      "status": "geplant"
+    }
+  ],
+  "stories": [
+    {
+      "slot": "s4",
+      "zeit": "07:07",
+      "art": "frage",
+      "themaId": "bilanz-quiz-k3-0",
+      "status": "geplant"
+    },
+    {
+      "slot": "s5",
+      "zeit": "07:09",
+      "art": "antwort",
+      "themaId": "bilanz-quiz-k3-0",
+      "status": "geplant"
+    },
+    {
+      "slot": "s1",
+      "zeit": "08:30",
+      "art": "teaser",
+      "beitragSlot": "b1",
+      "status": "geplant"
+    },
+    {
+      "slot": "s6",
+      "zeit": "12:14",
+      "art": "norm",
+      "themaId": "erbst-aufb-erbst-t1-2",
+      "status": "geplant"
+    },
+    {
+      "slot": "s2",
+      "zeit": "13:30",
+      "art": "teaser",
+      "beitragSlot": "b2",
+      "status": "geplant"
+    },
+    {
+      "slot": "s7",
+      "zeit": "14:40",
+      "art": "tipp",
+      "status": "geplant"
+    },
+    {
+      "slot": "s8",
+      "zeit": "17:04",
+      "art": "tipp",
+      "themaId": "kst-karte-kst-2",
+      "status": "geplant"
+    },
+    {
+      "slot": "s3",
+      "zeit": "19:00",
+      "art": "teaser",
+      "beitragSlot": "b3",
+      "status": "geplant"
+    },
+    {
+      "slot": "s9",
+      "zeit": "19:12",
+      "art": "merksatz",
+      "themaId": "bilanz-karte-k3-18",
+      "status": "geplant"
+    }
+  ]
+}
