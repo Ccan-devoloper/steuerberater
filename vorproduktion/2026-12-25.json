@@ -1,0 +1,709 @@
+{
+  "datum": "2026-12-25",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "minifall",
+        "themaId": "persg-aufb-persg-melzer-1-7",
+        "themaTitel": "Wie ermittelt man den Gewinn eines Mitunternehmers?",
+        "fach": "persg",
+        "klausur": 3
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "kurzvortrag",
+        "themaId": "ust-modul-ust-162",
+        "themaTitel": "Bemessungsgrundlage: Entgelt, durchlaufende Posten, Tausch und tauschähnlicher Umsatz",
+        "fach": "ust",
+        "klausur": 1
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "est-aufb-est-ks2-23-04",
+        "themaTitel": "So wird der Gewinn aus privaten Veräußerungen ermittelt",
+        "fach": "est",
+        "klausur": 2
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "kst-quiz-kst-4"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "kst-quiz-kst-4"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "umwst-aufb-umw-3-12"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "ust-karte-ust-8"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "est-aufb-est-ks2-ea-03"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "minifall",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-aufb-persg-melzer-1-7",
+      "caption": "Mini-Fall zum ersten Weihnachtstag: Wie viel Gewinn entfällt auf Bodo? Die zweistufige Gewinnermittlung für die Bilanzklausur.\n\n▸ Stufe 1: Der Gewinn der Gesellschaft (Steuerbilanz, ggf. Ergänzungsbilanzen) wird nach dem Gewinnverteilungsschlüssel verteilt (§ 15 Abs. 1 S. 1 Nr. 2 EStG).\n▸ Stufe 2: Vergütungen für Tätigkeit, Darlehen und Überlassung von Wirtschaftsgütern sind gewerbliche Einkünfte des Gesellschafters; dazu kommen seine Sonderbetriebseinnahmen und -ausgaben (§ 15 Abs. 1 S. 1 Nr. 2 EStG).\n▸ Die Einkünfte werden gesondert und einheitlich festgestellt (§ 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO).\n\nLösung: Bodo 80.000 € + 24.000 € – 8.000 € = 96.000 €. Aurelia 120.000 € + 60.000 € = 180.000 €. Gesamtgewinn 276.000 €.\nKlausurfalle: Das Geschäftsführergehalt ist kein Arbeitslohn, sondern Sondervergütung.\n\nZum Schluss: § 15 EStG zum Markieren. Speichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#personengesellschaften"
+      ],
+      "quellen": [
+        "§ 15 Abs. 1 S. 1 Nr. 2 EStG",
+        "§ 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO"
+      ],
+      "slug": "2026-12-25-b1",
+      "kurztitel": "Wie ermittelt man den Gewinn eines Mitunternehmers?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Mini-Fall",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Mini-Fall",
+          "text": "Mini-Fall · Wie viel · für Bodo? · § 15 Abs. 1 S. 1 Nr. 2 EStG · in 2 Stufen · + Markier-Guide § 15 EStG · KG-Gewinn · 200.000 € · + Sonderbereich?",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Der Fall · Aurelia (60 %) und Bodo (40 %) betreiben eine KG. Steuerbilanzgewinn: 200.000 €. · Aurelia bekommt 60.000 € Gehalt als Geschäftsführerin. Die KG mietet von Bodo eine Halle für 24.000 €; seine Kosten dafür: 8.000 €. · Ich bin Bodo."
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Die Frage · Gehalt und Miete hat die KG als Aufwand gebucht. · Wie hoch ist Bodos Gewinnanteil, und wie hoch der Gewinn der KG insgesamt? · Ich bin Aurelia."
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Zwei Stufen · Gesellschaftsebene · § 15 Abs. 1 S. 1 Nr. 2 EStG · Gewinn nach Schlüssel verteilen · Sonderbereich · § 15 Abs. 1 S. 1 Nr. 2 EStG · Vergütungen, Sonderbetriebsausgaben · Feststellen · § 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO · gesondert und einheitlich · Am Ende: § 15 EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Lösung für Bodo · § 15 Abs. 1 S. 1 Nr. 2 EStG · 40 % von 200.000 € · 80.000 € · Miete der Halle · + 24.000 € · Sonderbetriebsausgaben · – 8.000 € · Bodos Gewinn · 96.000 € · Miete zählt mit."
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Gehalt ist kein Lohn · Aurelias Gehalt mindert den Gewinn der KG, wird aber bei ihr wieder hinzugerechnet. · Keine Einkünfte aus nichtselbständiger Arbeit, sondern aus Gewerbebetrieb. · § 15 Abs. 1 S. 1 Nr. 2 EStG · Kein Arbeitslohn?"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Jetzt du · Wie hoch ist Aurelias Gewinnanteil? · Und wie hoch ist der Gewinn der Mitunternehmerschaft insgesamt? · Rechnest du mit?"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Lösung · § 15 Abs. 1 S. 1 Nr. 2 EStG · 60 % von 200.000 € · 120.000 € · Gehalt als Sondervergütung · + 60.000 € · Aurelias Gewinn · 180.000 € · Gewinn KG gesamt · 276.000 € · Mehr als 200.000 €!"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "Bodo: 96.000 € · Aurelia: 180.000 € · Gesamtgewinn 276.000 € statt 200.000 € · Stufe 1: Anteil am Gewinn, · Stufe 2: Sonderbereich, · Vergütungen zurück. · Speichern für Klausur 3 · Hättest du nur 200.000 € verteilt? · Weiterwischen: § 15 EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Personengesellschaften",
+          "text": "§ 15 Abs. 1 S. 1 Nr. 2 EStG (Auszug) · Stufe 1 · Stufe 2 · Gehalt · Miete · Verfahren: § 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO · Gewinn gesondert und einheitlich feststellen"
+        }
+      ]
+    },
+    "b2": {
+      "format": "kurzvortrag",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-modul-ust-162",
+      "caption": "Kurzvortrag für die mündliche Prüfung: Was ist Entgelt? So baust du 10 Minuten zur Bemessungsgrundlage auf.\n\n1. Einstieg (1 Min.): Bemessen wird nach dem Entgelt (§ 10 Abs. 1 S. 1 UStG).\n2. Entgelt (3 Min.): alles, was den Wert der Gegenleistung bildet, die der Unternehmer vom Leistungsempfänger oder einem Dritten erhält oder erhalten soll, einschließlich unmittelbar preisbezogener Subventionen, abzüglich der geschuldeten Umsatzsteuer (§ 10 Abs. 1 S. 2 UStG).\n3. Durchlaufende Posten (2 Min.): was der Unternehmer in fremdem Namen und auf fremde Rechnung einnimmt und weiterleitet, ist kein Entgelt (§ 10 Abs. 1 S. 4 UStG).\n4. Tausch und tauschähnlicher Umsatz (2 Min.): Begriffe in § 3 Abs. 12 UStG; der Wert jedes Umsatzes gilt als Entgelt für den anderen, die Umsatzsteuer gehört nicht dazu (§ 10 Abs. 2 S. 2, 3 UStG). Beispiel: Transporter im Wert von 11.900 € als Gegenleistung, Entgelt 10.000 €.\n5. Fazit (2 Min.): ein klarer Schlusssatz, Zeit für Nachfragen. Ausblick: Mindestbemessungsgrundlage (§ 10 Abs. 5 UStG).\n\nIn der Prüfung: drei Themen zur Wahl, eine halbe Stunde vor Beginn (§ 26 Abs. 6 DVStB).\n\nZum Schluss: § 10 UStG zum Markieren. Speichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#umsatzsteuer"
+      ],
+      "quellen": [
+        "§ 10 Abs. 1 S. 1, 2, 4 UStG",
+        "§ 10 Abs. 2 S. 2, 3 UStG",
+        "§ 3 Abs. 12 UStG",
+        "§ 10 Abs. 5 UStG",
+        "§ 26 Abs. 6 DVStB"
+      ],
+      "slug": "2026-12-25-b2",
+      "kurztitel": "Bemessungsgrundlage: Entgelt, durchlaufende Posten, Tausch und tauschähnlicher Umsatz",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Kurzvortrag",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Kurzvortrag",
+          "text": "Kurzvortrag · Was ist · Entgelt? · § 10 UStG · 10 Minuten · + Markier-Guide § 10 UStG",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Der Fahrplan · Einstieg · 1 Min. · § 10 Abs. 1 S. 1 UStG · Warum die Frage zählt · Entgelt · 3 Min. · § 10 Abs. 1 S. 2 UStG · Durchlaufende Posten · 2 Min. · § 10 Abs. 1 S. 4 UStG · Tausch, Fazit · 4 Min. · § 10 Abs. 2 S. 2, 3 UStG · Am Ende: § 10 UStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Der Einstieg (1 Min.) · Warum die Frage zählt: Erst die Bemessungsgrundlage macht aus dem Umsatz einen Betrag. · Die Regel nennen: bemessen wird nach dem Entgelt. · § 10 Abs. 1 S. 1 UStG · Dann den Fahrplan in einem Satz. · Ich bin Liv, ich trage vor."
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Entgelt: 3 Minuten · Alles, was der Empfänger oder ein Dritter für die Leistung aufwendet. · § 10 Abs. 1 S. 2 UStG · Auch Zuschüsse, die direkt mit dem Preis zusammenhängen. · Die Umsatzsteuer selbst gehört nicht dazu. · Ich bin Bent, ich prüfe."
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Durchlaufende Posten: 2 Min. · In fremdem Namen und auf fremde Rechnung eingenommen und ausgegeben: kein Entgelt. · § 10 Abs. 1 S. 4 UStG · Typisch: Gebühren, die im Namen des Kunden an Behörden gehen. · Handelt der Unternehmer im eigenen Namen, zählt der Betrag zum Entgelt. · Wessen Name?"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Tausch: 2 Minuten · Tausch: Lieferung gegen Lieferung. Tauschähnlich: sonstige Leistung gegen Leistung. · § 3 Abs. 12 UStG · Der Wert jeder Leistung ist Entgelt für die andere, ohne Umsatzsteuer. · § 10 Abs. 2 S. 2, 3 UStG · Ein Beispiel bitte."
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Beispiel im Vortrag · § 3 Abs. 12 S. 2, § 10 Abs. 2 S. 2, 3 UStG · Agentur bekommt Transporter · 11.900 € · Umsatzsteuer heraus (19 %) · – 1.900 € · Entgelt der Agentur · 10.000 € · Wert gegen Wert."
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Fazit: 2 Minuten · Ein Satz: Maßstab ist, was der Empfänger aufwendet, ohne Umsatzsteuer. · Zeit für Nachfragen lassen. · In der Mündlichen keine Richtlinien: alles mit dem Gesetz begründen. · Gut gegliedert."
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "10 Minuten: 1 + 3 + 2 + 4 · Einstieg, Entgelt, Posten, Tausch mit Fazit · Entgelt ohne Steuer, · Posten bleiben draußen, · Tausch: Wert gegen Wert. · Speichern für Klausur 1 · Welches Beispiel bringst du mit? · Weiterwischen: § 10 UStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "§ 10 UStG (Auszug) · Grundsatz · Gegenleistung · netto · Tausch · Daneben: § 10 Abs. 5 UStG · Mindestbemessungsgrundlage bei Nahestehenden"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": "est-aufb-est-ks2-23-04",
+      "caption": "Vermietete Wohnung innerhalb von zehn Jahren verkauft: So rechnest du den Gewinn nach § 23 EStG. 🏢\n\n▸ Steuerpflichtig ist die Veräußerung eines Grundstücks, wenn zwischen Anschaffung und Veräußerung nicht mehr als zehn Jahre liegen (§ 23 Abs. 1 S. 1 Nr. 1 EStG).\n▸ Gewinn = Veräußerungspreis – Anschaffungskosten – Werbungskosten, etwa Verkaufskosten (§ 23 Abs. 3 S. 1 EStG).\n▸ Die Anschaffungskosten mindern sich um die Abschreibungen, die bei den Vermietungseinkünften abgezogen wurden (§ 23 Abs. 3 S. 4 EStG).\n▸ Beispiel: 360.000 € – 6.000 € – (300.000 € – 6 × 4.800 €) = 82.800 €.\n\nSpeichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#einkommensteuer"
+      ],
+      "quellen": [
+        "§ 23 Abs. 1 S. 1 Nr. 1 EStG",
+        "§ 23 Abs. 3 S. 1, 4 EStG"
+      ],
+      "slug": "2026-12-25-b3",
+      "kurztitel": "So wird der Gewinn aus privaten Veräußerungen ermittelt",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "rechnung",
+      "hookStil": "knall",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "Wohnung verkauft"
+        },
+        {
+          "art": "schritt",
+          "titel": "Erst die Kosten"
+        },
+        {
+          "art": "schritt",
+          "titel": "Abschreibung abziehen"
+        },
+        {
+          "art": "schritt",
+          "titel": "Ergebnis"
+        }
+      ],
+      "sprecher": [
+        "Wohnung für dreihunderttausend gekauft, nach sechs Jahren für dreihundertsechzigtausend verkauft. Sechzigtausend Gewinn? Falsch, es ist mehr.",
+        "Innerhalb von zehn Jahren ist der Verkauf steuerpflichtig. Vom Preis gehen zuerst die Verkaufskosten ab, sechstausend.",
+        "Dann die Anschaffungskosten, gemindert um die Abschreibung aus der Vermietung: sechs Jahre mal viertausendachthundert.",
+        "Ergebnis: Gewinn zweiundachtzigtausendachthundert Euro statt sechzigtausend.",
+        "Merke: Bei vermieteten Objekten erhöht die Abschreibung den Gewinn."
+      ],
+      "dauerS": 37.398,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-4",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "Was ist nicht",
+        "einlagefähig?"
+      ],
+      "optionen": [
+        "Grundstück unter Wert an die GmbH",
+        "Zinsloses Darlehen an die GmbH",
+        "Verzicht auf werthaltige Forderung"
+      ],
+      "pairId": "kst-quiz-kst-4",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Prüfungsfrage",
+        "Was ist nicht",
+        "einlagefähig?",
+        "Grundstück unter Wert an die GmbH",
+        "Zinsloses Darlehen an die GmbH",
+        "Verzicht auf werthaltige Forderung",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-4",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: der Zins-",
+        "vorteil"
+      ],
+      "optionen": [
+        "Grundstück unter Wert an die GmbH",
+        "Zinsloses Darlehen an die GmbH",
+        "Verzicht auf werthaltige Forderung"
+      ],
+      "richtig": 1,
+      "text": "Nutzungsvorteile sind nicht einlagefähig.",
+      "norm": "H 8.9 KStH",
+      "pairId": "kst-quiz-kst-4",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Auflösung",
+        "B: der Zins-",
+        "vorteil",
+        "Grundstück unter Wert an die GmbH",
+        "Zinsloses Darlehen an die GmbH",
+        "Verzicht auf werthaltige Forderung",
+        "Nutzungsvorteile sind nicht einlagefähig.",
+        "H 8.9 KStH"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Wie viel für Bodo?"
+      ],
+      "unter": "Mini-Fall + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Neu im Feed",
+        "Wie viel für Bodo?",
+        "Mini-Fall + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": "umwst-aufb-umw-3-12",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Übernahmegewinn",
+        "der GmbH"
+      ],
+      "norm": "§ 12 Abs. 2 UmwStG",
+      "punkte": [
+        [
+          "Grundsatz: bleibt außer Ansatz.",
+          "ok",
+          "§ 12 Abs. 2 S. 1 UmwStG"
+        ],
+        [
+          "Soweit er der eigenen Beteiligung entspricht: § 8b KStG, also 5 % steuerpflichtig.",
+          "warn",
+          "§ 12 Abs. 2 S. 2 UmwStG"
+        ]
+      ],
+      "sichtbareTexte": [
+        "Umwandlungssteuerrecht",
+        "Norm des Tages",
+        "Übernahmegewinn",
+        "der GmbH",
+        "§ 12 Abs. 2 UmwStG",
+        "Grundsatz: bleibt außer Ansatz.",
+        "§ 12 Abs. 2 S. 1 UmwStG",
+        "Soweit er der eigenen Beteiligung entspricht: § 8b KStG, also 5 % steuerpflichtig.",
+        "§ 12 Abs. 2 S. 2 UmwStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Was ist Entgelt?"
+      ],
+      "unter": "Kurzvortrag + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Neu im Feed",
+        "Was ist Entgelt?",
+        "Kurzvortrag + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "ueberzeile": "Lerntipp",
+      "titel": [
+        "Feiertage:",
+        "klein, aber täglich"
+      ],
+      "punkte": [
+        [
+          "Zwei Einheiten zu 45 Minuten genügen.",
+          "ok",
+          null
+        ],
+        [
+          "Nur wiederholen, nichts Neues.",
+          "ok",
+          null
+        ],
+        [
+          "Morgens lernen, danach feiern.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:gift",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Lerntipp",
+        "Feiertage:",
+        "klein, aber täglich",
+        "Zwei Einheiten zu 45 Minuten genügen.",
+        "Nur wiederholen, nichts Neues.",
+        "Morgens lernen, danach feiern."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-karte-ust-8",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "§ 15a UStG:",
+        "die Eckdaten"
+      ],
+      "normImTitel": true,
+      "punkte": [
+        [
+          "Zeitraum 5 Jahre, bei Grundstücken 10 Jahre.",
+          "ok",
+          "§ 15a Abs. 1 UStG"
+        ],
+        [
+          "Keine Berichtigung bis 1.000 € Vorsteuer.",
+          "ok",
+          "§ 44 Abs. 1 UStDV"
+        ]
+      ],
+      "icon": "tabler:calendar-stats",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Klausurtipp",
+        "§ 15a UStG:",
+        "die Eckdaten",
+        "Zeitraum 5 Jahre, bei Grundstücken 10 Jahre.",
+        "§ 15a Abs. 1 UStG",
+        "Keine Berichtigung bis 1.000 € Vorsteuer.",
+        "§ 44 Abs. 1 UStDV"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "60.000 € Gewinn?"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Einkommensteuer",
+        "Neu im Feed",
+        "60.000 € Gewinn?",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": "est-aufb-est-ks2-ea-03",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Miterben teilen",
+        "den Betrieb"
+      ],
+      "zeilen": [
+        [
+          [
+            "Realteilung",
+            "a"
+          ],
+          [
+            " ins",
+            null
+          ]
+        ],
+        [
+          [
+            "Betriebsvermögen",
+            "b"
+          ],
+          [
+            ":",
+            null
+          ]
+        ],
+        [
+          [
+            "Buchwerte",
+            "c"
+          ],
+          [
+            ".",
+            null
+          ]
+        ]
+      ],
+      "norm": "§ 16 Abs. 3 S. 2 EStG",
+      "groesse": 76,
+      "sichtbareTexte": [
+        "Einkommensteuer",
+        "Merksatz",
+        "Miterben teilen",
+        "den Betrieb",
+        "Realteilung ins",
+        "Betriebsvermögen:",
+        "Buchwerte.",
+        "§ 16 Abs. 3 S. 2 EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-11T16:34:41Z",
+    "pfad": "vorproduktion/2026-12-25/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
