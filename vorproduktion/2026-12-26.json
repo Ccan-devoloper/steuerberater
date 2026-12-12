@@ -1,0 +1,696 @@
+{
+  "datum": "2026-12-26",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "klausurtechnik",
+        "themaId": "klausurtechnik-k1-erbst-2026-52",
+        "themaTitel": "Der Erbschaftsteuer-Teil in Klausur 1: Zeit, Aufbau, Darstellung",
+        "fach": "erbst",
+        "klausur": 1
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "rechenweg",
+        "themaId": "kst-modul-kst-3",
+        "themaTitel": "Nichtabziehbare Aufwendungen und Spenden",
+        "fach": "kst",
+        "klausur": 2
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "persg-aufb-persg-melzer-2-1",
+        "themaTitel": "Wie bilanziert man eine Beteiligung an einer Personengesellschaft?",
+        "fach": "persg",
+        "klausur": 3
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "persg-quiz-persg-0"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "persg-quiz-persg-0"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "erbst-modul-erbst-503"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "kst-karte-kst-8"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "bilanz-karte-k3-15"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "klausurtechnik",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": "klausurtechnik-k1-erbst-2026-52",
+      "caption": "Klausurtechnik für den Erbschaftsteuer-Teil in Klausur 1: Zeit, Aufbau, Darstellung.\n\n1. Zeit: Bearbeitungszeit durch Gesamtpunkte teilen und die Minuten für den ErbSt-Teil vorab festlegen. Die Bearbeitungszeit beträgt je Aufsichtsarbeit vier bis sechs Stunden (§ 18 Abs. 1 S. 3 DVStB).\n2. Aufbau: je Erwerber eine eigene Staffel vom Vermögensanfall bis zum abgerundeten steuerpflichtigen Erwerb (§ 10 Abs. 1 ErbStG), danach Steuerklasse und Steuersatz (§§ 15, 19 ErbStG).\n3. Darstellung: Norm, kurze Subsumtion, Ergebnis.\n4. Zeitfalle Bewertung: nur so tief wie gefragt; fehlende Werte als Annahme kennzeichnen.\n\nZum Schluss: § 10 Abs. 1, 5 ErbStG zum Markieren. Speichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#erbschaftsteuer"
+      ],
+      "quellen": [
+        "§ 10 Abs. 1, 5 ErbStG",
+        "§§ 15, 19 ErbStG",
+        "§ 18 Abs. 1 S. 3 DVStB"
+      ],
+      "slug": "2026-12-26-b1",
+      "kurztitel": "Der Erbschaftsteuer-Teil in Klausur 1: Zeit, Aufbau, Darstellung",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Klausurtechnik",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Klausurtechnik",
+          "text": "Klausurtechnik · ErbSt-Teil · im Griff · für Klausur 1 · + Markier-Guide § 10 ErbStG",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Vier Regeln · Minuten je Punkt · Zeit vorab verteilen · Je Erwerber rechnen · § 10 Abs. 1 ErbStG · eine Staffel pro Person · Norm zuerst · dann das Ergebnis in einem Satz · Annahmen kennzeichnen · wenn ein Wert fehlt · Am Ende: § 10 ErbStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "1 · Zeit verteilen · Bearbeitungszeit durch Gesamtpunkte teilen: So viele Minuten hat jeder Punkt. · Beispiel: 360 Minuten, 100 Punkte, davon 20 für die ErbSt: rund 72 Minuten. · Endzeit des Teils notieren und einhalten. · Ich bin Hedda."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "2 · Je Erwerber eine Staffel · Mehrere Erwerber: jeden getrennt durchrechnen. · Staffel: Anfall, Schulden, Befreiungen, Freibetrag, abgerundeter Erwerb, Satz. · § 10 Abs. 1 ErbStG · Das spart Text und macht Punkte sichtbar. · Eine Person, eine Rechnung."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "3 · Norm zuerst · Jeder Schritt beginnt mit der Norm, dann folgt das Ergebnis. · Keine Lehrbuchsätze: kurz unter das Gesetz fassen. · Zwischenergebnisse deutlich hervorheben. · Kurz und prüfbar."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "4 · Zeitfalle Bewertung · Grundstück oder Betrieb bewerten frisst Zeit: nur so tief, wie die Aufgabe fragt. · Fehlt ein Wert: Annahme treffen, kennzeichnen, weiterrechnen. · Nicht verzetteln."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Erst Minuten, dann Staffel je Erwerber · Norm, Ergebnis, weiter · Zeit zuerst, · Erwerber einzeln, · Staffel statt Text. · Speichern für Klausur 1 · Wie viele Minuten gibst du der ErbSt? · Weiterwischen: § 10 ErbStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "§ 10 Abs. 1, 5 ErbStG (Auszug) · Kern · Befreiungen · Abrunden! · Schulden · Dann: § 15, § 19 ErbStG · Steuerklasse und Satz zum Schluss"
+        }
+      ]
+    },
+    "b2": {
+      "format": "rechenweg",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-modul-kst-3",
+      "caption": "Spenden und nichtabziehbare Aufwendungen der GmbH: der Rechenweg für Klausur 2.\n\n▸ Nicht abziehbar: Steuern vom Einkommen samt Soli (§ 10 Nr. 2 KStG) und die Hälfte der Aufsichtsratsvergütungen (§ 10 Nr. 4 KStG).\n▸ Spenden für steuerbegünstigte Zwecke sind abziehbar bis 20 % des Einkommens oder 4 ‰ der Summe aus Umsätzen und Löhnen (§ 9 Abs. 1 Nr. 2 S. 1 KStG).\n▸ Maßgeblich ist das Einkommen vor Spendenabzug und vor Verlustabzug (§ 9 Abs. 2 S. 1 KStG).\n▸ Was den Höchstbetrag übersteigt, wird in Folgejahren abgezogen und gesondert festgestellt (§ 9 Abs. 1 Nr. 2 S. 9, 10 KStG).\n\nRechnung: 150.000 € + 30.000 € + 10.000 € + 25.000 € = 215.000 €; Höchstbetrag 43.000 €; Einkommen 190.000 €. Variante mit 50.000 € Spenden: 240.000 € – 48.000 € = 192.000 €, Vortrag 2.000 €.\n\nZum Schluss: §§ 9, 10 KStG zum Markieren. Speichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#körperschaftsteuer"
+      ],
+      "quellen": [
+        "§ 9 Abs. 1 Nr. 2, Abs. 2 S. 1 KStG",
+        "§ 10 Nr. 2, 4 KStG"
+      ],
+      "slug": "2026-12-26-b2",
+      "kurztitel": "Nichtabziehbare Aufwendungen und Spenden",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Rechenweg",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Rechenweg",
+          "text": "Rechenweg · Spenden · der GmbH · § 9 Abs. 1 Nr. 2 KStG · mit Zahlen · + Markier-Guide §§ 9, 10 KStG · Höchstbetrag · 20 % · vom Einkommen",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Körperschaftsteuer",
+          "text": "Der Fall · Jahresüberschuss der GmbH: 150.000 €. · Als Aufwand gebucht: Körperschaftsteuer und Soli 30.000 €, Aufsichtsratsvergütung 20.000 €, Spenden an einen gemeinnützigen Verein 25.000 €. · Wie hoch ist das Einkommen? · Ich bin Ilka, Geschäftsführerin."
+        },
+        {
+          "art": "text",
+          "titel": "Körperschaftsteuer",
+          "text": "Was zurück muss · Körperschaftsteuer und Soli: nicht abziehbar. · § 10 Nr. 2 KStG · Aufsichtsratsvergütung: zur Hälfte nicht abziehbar. · § 10 Nr. 4 KStG · Spenden erst voll hinzurechnen, dann mit Höchstbetrag abziehen. · § 9 Abs. 2 S. 1 KStG · Drei Korrekturen."
+        },
+        {
+          "art": "text",
+          "titel": "Körperschaftsteuer",
+          "text": "Einkommen vor Spenden · § 10 Nr. 2, 4 KStG · Jahresüberschuss · 150.000 € · + Körperschaftsteuer, Soli · 30.000 € · + Hälfte Aufsichtsrat · 10.000 € · + Spenden · 25.000 € · Einkommen vor Spenden · 215.000 €"
+        },
+        {
+          "art": "text",
+          "titel": "Körperschaftsteuer",
+          "text": "Spendenabzug · § 9 Abs. 1 Nr. 2 S. 1 Buchst. a KStG · Höchstbetrag 20 % · 43.000 € · Spenden voll abziehbar · – 25.000 € · Einkommen · 190.000 € · Alles abziehbar."
+        },
+        {
+          "art": "text",
+          "titel": "Körperschaftsteuer",
+          "text": "Falsche Basis · Die 20 % gelten vom Einkommen vor Spenden und vor Verlustabzug. · § 9 Abs. 2 S. 1 KStG · Nicht vom Jahresüberschuss rechnen: Das verschenkt Abzug. · Alternative Grenze: 4 ‰ von Umsätzen plus Löhnen. · § 9 Abs. 1 Nr. 2 S. 1 Buchst. b KStG · Welche Basis?"
+        },
+        {
+          "art": "text",
+          "titel": "Körperschaftsteuer",
+          "text": "Jetzt du · Variante: Die GmbH spendet 50.000 € statt 25.000 €. Alles andere bleibt. · Wie hoch sind Einkommen und Spendenvortrag? · Rechnest du mit?"
+        },
+        {
+          "art": "text",
+          "titel": "Körperschaftsteuer",
+          "text": "Lösung · § 9 Abs. 1 Nr. 2 S. 1, 9, 10 KStG · Einkommen vor Spenden · 240.000 € · Abzug höchstens 20 % · – 48.000 € · Einkommen · 192.000 € · Vortrag ins Folgejahr · 2.000 € · Rest kommt später."
+        },
+        {
+          "art": "text",
+          "titel": "Körperschaftsteuer",
+          "text": "Einkommen 190.000 € · Variante: 192.000 € und 2.000 € Vortrag · Steuern zurück, · Aufsichtsrat zur Hälfte, · Spenden bis 20 %. · Speichern für Klausur 2 · Von welcher Basis rechnest du die 20 %? · Weiterwischen: §§ 9, 10 KStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Körperschaftsteuer",
+          "text": "§§ 9, 10 KStG (Auszug) · Was? · Grenze · Basis! · KSt, Soli · Aufsichtsrat · Erst zurückrechnen: 215.000 € · dann 20 % als Höchstbetrag"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-aufb-persg-melzer-2-1",
+      "caption": "Beteiligung an einer KG in der Bilanz der GmbH: Handelsbilanz und Steuerbilanz gehen getrennte Wege. ⚖️\n\n▸ Handelsbilanz: Die Beteiligung ist ein Vermögensgegenstand, Ansatz höchstens mit den Anschaffungskosten (§ 253 Abs. 1 S. 1 HGB).\n▸ Steuerbilanz: Die Beteiligung an einer Mitunternehmerschaft ist kein eigenständiges Wirtschaftsgut; sie wird spiegelbildlich zum Kapitalkonto bei der Personengesellschaft ausgewiesen (Spiegelbildmethode). Der Gewinnanteil fließt über die gesonderte und einheitliche Feststellung ein (§ 15 Abs. 1 S. 1 Nr. 2 EStG; § 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO).\n▸ Folge: keine Teilwertabschreibung auf die Beteiligung; Verluste wirken über den Verlustanteil.\n\nSpeichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#personengesellschaften"
+      ],
+      "quellen": [
+        "§ 253 Abs. 1 S. 1 HGB",
+        "§ 15 Abs. 1 S. 1 Nr. 2 EStG",
+        "§ 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO"
+      ],
+      "slug": "2026-12-26-b3",
+      "kurztitel": "Wie bilanziert man eine Beteiligung an einer Personengesellschaft?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "gegensatz",
+      "hookStil": "split",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "Beteiligung an der KG"
+        },
+        {
+          "art": "schritt",
+          "titel": "Handelsbilanz"
+        },
+        {
+          "art": "schritt",
+          "titel": "Steuerbilanz"
+        },
+        {
+          "art": "schritt",
+          "titel": "Kein Teilwert"
+        }
+      ],
+      "sprecher": [
+        "Eine GmbH kauft sich für hunderttausend Euro in eine KG ein. Handelsbilanz: hunderttausend. Steuerbilanz: so viel wie das Kapitalkonto.",
+        "Im Handelsrecht ist die Beteiligung ein Vermögensgegenstand, angesetzt mit den Anschaffungskosten.",
+        "Steuerlich ist sie kein eigenes Wirtschaftsgut. Sie spiegelt das Kapital bei der KG, Gewinnanteile kommen über die Feststellung.",
+        "Eine Teilwertabschreibung gibt es darauf nicht. Verluste wirken nur über den Verlustanteil.",
+        "Merke: Handelsrecht Anschaffungskosten, Steuerrecht Spiegelbild."
+      ],
+      "dauerS": 38.174,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-quiz-persg-0",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "Wer ist",
+        "Mitunternehmer?"
+      ],
+      "optionen": [
+        "Initiative und Risiko",
+        "Kapital und Haftung",
+        "Geschäftsführung und Gehalt"
+      ],
+      "pairId": "persg-quiz-persg-0",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Prüfungsfrage",
+        "Wer ist",
+        "Mitunternehmer?",
+        "Initiative und Risiko",
+        "Kapital und Haftung",
+        "Geschäftsführung und Gehalt",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-quiz-persg-0",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "A: Initiative",
+        "und Risiko"
+      ],
+      "optionen": [
+        "Initiative und Risiko",
+        "Kapital und Haftung",
+        "Geschäftsführung und Gehalt"
+      ],
+      "richtig": 0,
+      "text": "Beides muss da sein. Ist eines schwach, muss das andere stark sein.",
+      "norm": "H 15.8 (1) EStH",
+      "pairId": "persg-quiz-persg-0",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Auflösung",
+        "A: Initiative",
+        "und Risiko",
+        "Initiative und Risiko",
+        "Kapital und Haftung",
+        "Geschäftsführung und Gehalt",
+        "Beides muss da sein. Ist eines schwach, muss das andere stark sein.",
+        "H 15.8 (1) EStH"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "ErbSt-Teil im Griff"
+      ],
+      "unter": "Klausurtechnik + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Erbschaftsteuer",
+        "Neu im Feed",
+        "ErbSt-Teil im Griff",
+        "Klausurtechnik + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": "erbst-modul-erbst-503",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Schenkung mit",
+        "Gegenleistung"
+      ],
+      "norm": "§ 7 Abs. 1 Nr. 1 ErbStG",
+      "punkte": [
+        [
+          "Bereicherung: Steuerwert minus Gegenleistung oder Auflage.",
+          "ok",
+          "R E 7.4 ErbStR"
+        ],
+        [
+          "Nur der freigebige Teil ist Schenkung.",
+          "warn",
+          null
+        ]
+      ],
+      "sichtbareTexte": [
+        "Erbschaftsteuer",
+        "Norm des Tages",
+        "Schenkung mit",
+        "Gegenleistung",
+        "§ 7 Abs. 1 Nr. 1 ErbStG",
+        "Bereicherung: Steuerwert minus Gegenleistung oder Auflage.",
+        "R E 7.4 ErbStR",
+        "Nur der freigebige Teil ist Schenkung."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Spenden der GmbH"
+      ],
+      "unter": "Rechenweg + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Neu im Feed",
+        "Spenden der GmbH",
+        "Rechenweg + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Nach den Feiertagen:",
+        "Probeklausur"
+      ],
+      "punkte": [
+        [
+          "Volle Zeit am Stück, bis zu sechs Stunden.",
+          "ok",
+          "§ 18 Abs. 1 S. 3 DVStB"
+        ],
+        [
+          "Nur zugelassene Hilfsmittel.",
+          "ok",
+          null
+        ],
+        [
+          "Danach selbst korrigieren.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:pencil",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Klausurtipp",
+        "Nach den Feiertagen:",
+        "Probeklausur",
+        "Volle Zeit am Stück, bis zu sechs Stunden.",
+        "§ 18 Abs. 1 S. 3 DVStB",
+        "Nur zugelassene Hilfsmittel.",
+        "Danach selbst korrigieren."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-karte-kst-8",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Organschaft:",
+        "die Zeiten"
+      ],
+      "punkte": [
+        [
+          "Mehrheit der Stimmrechte ab Beginn des Wirtschaftsjahres.",
+          "ok",
+          "§ 14 Abs. 1 S. 1 Nr. 1 KStG"
+        ],
+        [
+          "Vertrag mindestens fünf Jahre, durchgehend gelebt.",
+          "ok",
+          "§ 14 Abs. 1 S. 1 Nr. 3 KStG"
+        ]
+      ],
+      "icon": "tabler:hourglass",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Klausurtipp",
+        "Organschaft:",
+        "die Zeiten",
+        "Mehrheit der Stimmrechte ab Beginn des Wirtschaftsjahres.",
+        "§ 14 Abs. 1 S. 1 Nr. 1 KStG",
+        "Vertrag mindestens fünf Jahre, durchgehend gelebt.",
+        "§ 14 Abs. 1 S. 1 Nr. 3 KStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Beteiligung an der KG"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Neu im Feed",
+        "Beteiligung an der KG",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-karte-k3-15",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Teileinkünfte",
+        "im Betrieb"
+      ],
+      "zeilen": [
+        [
+          [
+            "40 %",
+            "a"
+          ],
+          [
+            " steuerfrei,",
+            null
+          ]
+        ],
+        [
+          [
+            "60 %",
+            "b"
+          ],
+          [
+            " der Kosten",
+            null
+          ]
+        ],
+        [
+          [
+            "abziehbar",
+            "c"
+          ],
+          [
+            ".",
+            null
+          ]
+        ]
+      ],
+      "norm": "§ 3 Nr. 40, § 3c Abs. 2 EStG",
+      "groesse": 76,
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Merksatz",
+        "Teileinkünfte",
+        "im Betrieb",
+        "40 % steuerfrei,",
+        "60 % der Kosten",
+        "abziehbar.",
+        "§ 3 Nr. 40, § 3c Abs. 2 EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-12T15:41:53Z",
+    "pfad": "vorproduktion/2026-12-26/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
