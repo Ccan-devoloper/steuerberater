@@ -1,0 +1,38 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-11",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "A: Leistung und Rechnung"
+  ],
+  "optionen": [
+    "Leistung fürs Unternehmen und ordnungsgemäße Rechnung",
+    "Nur die bezahlte Rechnung",
+    "Erlaubnis vom Finanzamt"
+  ],
+  "richtig": 0,
+  "text": "Dazu: kein Ausschluss wegen steuerfreier Umsätze.",
+  "norm": "§ 15 Abs. 1 S. 1 Nr. 1, Abs. 2 UStG",
+  "pairId": "ust-quiz-ust-11",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Auflösung",
+    "A: Leistung und Rechnung",
+    "Leistung fürs Unternehmen und ordnungsgemäße Rechnung",
+    "Nur die bezahlte Rechnung",
+    "Erlaubnis vom Finanzamt",
+    "Dazu: kein Ausschluss wegen steuerfreier Umsätze.",
+    "§ 15 Abs. 1 S. 1 Nr. 1, Abs. 2 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

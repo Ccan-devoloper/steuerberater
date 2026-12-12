@@ -1,0 +1,87 @@
+{
+  "format": "rechenweg",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-aufb-persg-melzer-1-3",
+  "caption": "Vermietetes Grundstück an die eigene KG: Sonderbetriebsvermögen I, Einlage und AfA. Der Rechenweg für Klausur 3.\n\n1. Ein Wirtschaftsgut, das einem Mitunternehmer gehört und dem Betrieb der Gesellschaft unmittelbar dient, ist Sonderbetriebsvermögen I (R 4.2 Abs. 2 S. 2 EStR). Die Miete ist Sondervergütung (§ 15 Abs. 1 S. 1 Nr. 2 EStG).\n2. Der Wechsel aus dem Privatvermögen ist eine Einlage (§ 4 Abs. 1 S. 8 EStG), bewertet mit dem Teilwert; bei Anschaffung innerhalb der letzten drei Jahre höchstens mit den um die AfA gekürzten Anschaffungskosten (§ 6 Abs. 1 Nr. 5 S. 1 Buchst. a, S. 2 EStG).\n3. War das Gebäude vorher vermietet, mindert sich der Einlagewert für die weitere AfA um die bisher abgezogene AfA, höchstens bis zu den fortgeführten Anschaffungskosten (§ 7 Abs. 1 S. 5 EStG).\n4. Betriebsgebäude, nicht zu Wohnzwecken, Bauantrag nach dem 31.03.1985: 3 % (§ 7 Abs. 4 S. 1 Nr. 1 EStG).\n\nBeispiel: 560.000 € − 100.000 € = 460.000 € × 3 % = 13.800 €. Variante mit Kauf 2024: Einlage 480.000 €, keine weitere Kürzung, AfA 14.400 €.\n\nZum Schluss: §§ 6, 7 EStG und R 4.2 EStR zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#personengesellschaften"
+  ],
+  "quellen": [
+    "R 4.2 Abs. 2 S. 2 EStR",
+    "§ 4 Abs. 1 S. 8 EStG",
+    "§ 6 Abs. 1 Nr. 5 S. 1, 2 EStG",
+    "§ 7 Abs. 1 S. 5 EStG",
+    "§ 7 Abs. 4 S. 1 Nr. 1 EStG",
+    "§ 15 Abs. 1 S. 1 Nr. 2 EStG"
+  ],
+  "slug": "2026-12-12-b2",
+  "kurztitel": "Wann wird ein vermietetes Grundstück Sonderbetriebsvermögen I?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Rechenweg",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Rechenweg",
+      "text": "Rechenweg · Büro an · die eigene KG · § 7 Abs. 1 S. 5 EStG · mit Zahlen · + Markier-Guide §§ 6, 7 + R 4.2 · AfA nach Einlage · 13.800 € · nicht 16.800 €",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Der Rechenweg · Sonderbetriebsvermögen I? · R 4.2 Abs. 2 S. 2 EStR · dient der KG unmittelbar · Einlage bewerten · § 6 Abs. 1 Nr. 5 EStG · Teilwert, Dreijahresgrenze · AfA-Basis kürzen · § 7 Abs. 1 S. 5 EStG · um bisherige AfA · AfA-Satz · § 7 Abs. 4 S. 1 Nr. 1 EStG · 3 % für Betriebsgebäude · Am Ende: §§ 6, 7 EStG + R 4.2 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Der Fall · Ben, Kommanditist der Feldlerche KG, kaufte 2016 privat ein Bürogebäude (ohne Boden) für 500.000 €. · Bis 2025 fremdvermietet, zehn Jahre je 10.000 € AfA. · Ab 2026 mietet die KG. Teilwert Gebäude: 560.000 €. AfA 2026? · Ich bin Ben."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "1 · Sonderbetriebsvermögen I · Es gehört einem Mitunternehmer und dient der KG unmittelbar. · R 4.2 Abs. 2 S. 2 EStR · Die Miete wird Sondervergütung, Bens Kosten Sonderbetriebsausgaben. · § 15 Abs. 1 S. 1 Nr. 2 EStG · Vom Privatvermögen ins SBV: eine Einlage. · § 4 Abs. 1 S. 8 EStG · Jetzt betrieblich."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "2 · Einlagewert · § 6 Abs. 1 Nr. 5 S. 1 EStG · Kauf binnen drei Jahren? · nein · Einlage zum Teilwert · 560.000 € · Teilwert zählt."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "3–4 · AfA-Basis, AfA 2026 · § 7 Abs. 1 S. 5 EStG · § 7 Abs. 4 S. 1 Nr. 1 EStG · Einlagewert · 560.000 € · − AfA 2016 bis 2025 · 100.000 € · AfA-Basis · 460.000 € · × 3 % = AfA 2026 · 13.800 € · Nicht 560.000 €?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Jetzt du · Variante: Ben erwarb das Gebäude erst Anfang 2024 für 500.000 €, bisher 2 × 10.000 € AfA. · Teilwert am 01.01.2026: 560.000 €. · Einlagewert und AfA 2026? · Drei Jahre?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Lösung · § 6 Abs. 1 Nr. 5 S. 1, 2 EStG · § 7 Abs. 1 S. 5 EStG · Einlage: 500.000 € − 20.000 € · 480.000 € · Kürzung unter 480.000 €? · nein · AfA 3 % von 480.000 € · 14.400 € · Die Untergrenze greift."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Einlagewert − bisherige AfA = AfA-Basis · nie unter die fortgeführten Anschaffungskosten · SBV I erkennen, · Einlage bewerten, · AfA-Basis kürzen, · 3 % ansetzen. · Speichern für Klausur 3 · Hättest du die Basis gekürzt? · Weiterwischen: §§ 6, 7 + R 4.2 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "§§ 6, 7 EStG (Auszug) · Ben: 560.000 € · Variante 2024 · AfA abziehen · Untergrenze · R 4.2 Abs. 2 EStR (Auszug) · Büro an die KG · SBV I · Ben: 560.000 € − 100.000 € · AfA 3 % von 460.000 € = 13.800 €"
+    }
+  ]
+}

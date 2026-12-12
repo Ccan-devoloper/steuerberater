@@ -1,0 +1,79 @@
+{
+  "format": "klausurtechnik",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Ertragsteuern",
+  "themaId": "klausurtechnik-k2-2026-50",
+  "caption": "Klausurtechnik für Tag 2: die Ertragsteuer-Klausur zeitlich planen.\n\n1. Sichten: alle Teile überfliegen, Punkte notieren, Verknüpfungen zwischen den Teilen markieren.\n2. Zeitplan: Die Bearbeitungszeit beträgt höchstens sechs Stunden (§ 18 Abs. 1 S. 3 DVStB). Beispiel: 360 Minuten minus 30 Minuten für Sichten und Reserve; ein Teil mit 40 % der Punkte bekommt rund 132 Minuten.\n3. Bearbeiten: sichere Teile zuerst, je Teilfrage Ergebnis, Norm und kurze Begründung; bei Unklarheit eine Annahme offenlegen und weiterrechnen.\n4. Schluss: offene Teile wenigstens mit Ergebnis und Norm füllen. Abgegeben wird auch eine unvollendete Arbeit (§ 20 Abs. 2 S. 1 DVStB).\n\nWarum das zählt: Aus den Aufsichtsarbeiten wird eine Gesamtnote gebildet; liegt sie über 4,5, ist die mündliche Prüfung ausgeschlossen (§ 25 Abs. 1, 2 DVStB).\n\nZum Schluss: DVStB zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#ertragsteuern"
+  ],
+  "quellen": [
+    "§ 18 Abs. 1 S. 2, 3 DVStB",
+    "§ 20 Abs. 2 S. 1 DVStB",
+    "§ 25 Abs. 1, 2 DVStB"
+  ],
+  "slug": "2026-12-12-b1",
+  "kurztitel": "Tag 2: die Ertragsteuer-Klausur zeitlich planen",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Klausurtechnik",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Klausurtechnik",
+      "text": "Klausurtechnik · Tag 2: · Zeit planen · § 18 Abs. 1 S. 3 DVStB · Strategie · + Markier-Guide DVStB",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Ertragsteuern",
+      "text": "Der Plan für Tag 2 · Sichten · Teile und Punkte erfassen · Zeitplan · Minuten nach Punkten verteilen · Bearbeiten · Sicheres zuerst, Annahmen statt Stillstand · Schluss · Lücken mit Ergebnis und Norm füllen · Am Ende: DVStB markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Ertragsteuern",
+      "text": "1 · Sichten statt losschreiben · Alle Teile überfliegen, bevor du schreibst. · Punkte je Teil notieren, soweit angegeben. · Verknüpfungen markieren: Ergebnisse eines Teils braucht oft ein anderer. · Erst lesen, dann los."
+    },
+    {
+      "art": "text",
+      "titel": "Ertragsteuern",
+      "text": "2 · Zeit nach Punkten · § 18 Abs. 1 S. 3 DVStB · Bei sechs Stunden · 360 Min. · − Sichten und Reserve · 30 Min. · Teil mit 40 % der Punkte · 132 Min. · Uhrzeit notieren!"
+    },
+    {
+      "art": "text",
+      "titel": "Ertragsteuern",
+      "text": "3 · Sichere Punkte zuerst · Mit dem Teil beginnen, der dir am besten liegt. · Je Teilfrage: Ergebnis, Norm, kurze Begründung. · Etwas hängt? Annahme offenlegen, weiterrechnen, Folgepunkte sichern. · Nicht festbeißen."
+    },
+    {
+      "art": "text",
+      "titel": "Ertragsteuern",
+      "text": "4 · Die letzten Minuten · Offene Teile: wenigstens Ergebnis und Norm hinschreiben. · Abgabe ist Pflicht, auch unvollendet. · § 20 Abs. 2 S. 1 DVStB · Nichts Neues anfangen, das du nicht beenden kannst. · Noch 15 Minuten!"
+    },
+    {
+      "art": "text",
+      "titel": "Ertragsteuern",
+      "text": "Warum jeder Teil zählt · Aus den drei Arbeiten wird eine Gesamtnote gebildet. · § 25 Abs. 1 DVStB · Liegt sie über 4,5, ist die mündliche Prüfung ausgeschlossen. · § 25 Abs. 2 DVStB · Jeder Punkt in einem leeren Teil fehlt am Ende. · Kein Teil bleibt leer."
+    },
+    {
+      "art": "text",
+      "titel": "Ertragsteuern",
+      "text": "Sichten, Zeit nach Punkten, Reserve am Ende · Kein Teil bleibt leer · Sichten, dann planen, · Sicheres zuerst, · Annahmen statt Stillstand, · nichts leer lassen. · Speichern für Klausur 2 · Wo verlierst du die meiste Zeit? · Weiterwischen: DVStB markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Ertragsteuern",
+      "text": "§§ 18, 20, 25 DVStB (Auszug) · Zeitrahmen · trotzdem abgeben · Grenze 4,5 · Randnotiz: § 18 Abs. 1 S. 2 DVStB · Hilfsmittel und Zeit legt die Behörde fest"
+    }
+  ]
+}

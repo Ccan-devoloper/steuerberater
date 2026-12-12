@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Normen",
+    "genau zitieren"
+  ],
+  "punkte": [
+    [
+      "Paragraf, Absatz, Satz, Nummer.",
+      "ok",
+      null
+    ],
+    [
+      "Zitat direkt an die Aussage.",
+      "ok",
+      null
+    ],
+    [
+      "Richtlinie nur, wo sie entscheidet.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:book",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Normen",
+    "genau zitieren",
+    "Paragraf, Absatz, Satz, Nummer.",
+    "Zitat direkt an die Aussage.",
+    "Richtlinie nur, wo sie entscheidet."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

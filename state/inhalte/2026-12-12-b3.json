@@ -1,0 +1,61 @@
+{
+  "format": "reel",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-aufb-erbst-t1-4",
+  "caption": "Schenkung nur, wenn beide sich einig sind? Zivilrecht und Steuerrecht im Gegensatz 🎁\n\n▸ Zivilrecht: Schenkung setzt voraus, dass beide Teile über die Unentgeltlichkeit einig sind (§ 516 Abs. 1 BGB).\n▸ Steuerrecht: Als Schenkung gilt jede freigebige Zuwendung unter Lebenden, soweit der Bedachte auf Kosten des Zuwendenden bereichert wird (§ 7 Abs. 1 Nr. 1 ErbStG). Eine Einigung über die Unentgeltlichkeit ist nicht nötig; subjektiv genügt der Wille des Zuwendenden zur Unentgeltlichkeit (R E 7.1 Abs. 1 ErbStR).\n▸ Auch die Befreiung von einer Schuld bereichert den Empfänger, selbst wenn er davon nichts weiß.\n\nSpeichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#erbschaftsteuer"
+  ],
+  "quellen": [
+    "§ 516 Abs. 1 BGB",
+    "§ 7 Abs. 1 Nr. 1 ErbStG",
+    "R E 7.1 Abs. 1 ErbStR"
+  ],
+  "slug": "2026-12-12-b3",
+  "kurztitel": "Freigebige Zuwendung: Wann ist eine Schenkung steuerpflichtig?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "gegensatz",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Schenkung nur, wenn beide wollen?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Zivilrecht"
+    },
+    {
+      "art": "schritt",
+      "titel": "Steuerrecht"
+    },
+    {
+      "art": "schritt",
+      "titel": "Der Fall"
+    }
+  ],
+  "sprecher": [
+    "Schenkung nur, wenn beide wollen? Falsch! Der Wille des Gebers reicht, jedenfalls steuerlich.",
+    "Im Zivilrecht braucht die Schenkung Einigkeit: Beide wissen, dass die Zuwendung unentgeltlich ist.",
+    "Das Steuerrecht ist weiter. Der Empfänger ist auf Kosten des Gebers bereichert, und der Geber will unentgeltlich leisten. Mehr braucht es nicht.",
+    "Opa Ewald tilgt heimlich Linas Studienkredit. Lina ahnt nichts. Trotzdem eine steuerbare Schenkung.",
+    "Merke: Zivilrecht braucht beide, Steuerrecht nur den Geber."
+  ],
+  "dauerS": 36.594,
+  "tempo": 1
+}

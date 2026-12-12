@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "gewst",
+  "klausur": 2,
+  "fachLabel": "Gewerbesteuer",
+  "themaId": "gewst-aufb-gewst-ks-05",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Nur eigener",
+    "Grundbesitz?"
+  ],
+  "norm": "§ 9 Nr. 1 S. 2 GewStG",
+  "punkte": [
+    [
+      "Nur eigenen Grundbesitz verwalten: Ertrag daraus wird gekürzt.",
+      "ok",
+      "§ 9 Nr. 1 S. 2 GewStG"
+    ],
+    [
+      "Nicht, wenn er dem Betrieb eines Gesellschafters dient.",
+      "nein",
+      "§ 9 Nr. 1 S. 5 Nr. 1 GewStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Gewerbesteuer",
+    "Norm des Tages",
+    "Nur eigener",
+    "Grundbesitz?",
+    "§ 9 Nr. 1 S. 2 GewStG",
+    "Nur eigenen Grundbesitz verwalten: Ertrag daraus wird gekürzt.",
+    "§ 9 Nr. 1 S. 2 GewStG",
+    "Nicht, wenn er dem Betrieb eines Gesellschafters dient.",
+    "§ 9 Nr. 1 S. 5 Nr. 1 GewStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

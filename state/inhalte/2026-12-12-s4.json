@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-11",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Vorsteuerabzug:",
+    "Was brauchst du?"
+  ],
+  "optionen": [
+    "Leistung fürs Unternehmen und ordnungsgemäße Rechnung",
+    "Nur die bezahlte Rechnung",
+    "Erlaubnis vom Finanzamt"
+  ],
+  "pairId": "ust-quiz-ust-11",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Prüfungsfrage",
+    "Vorsteuerabzug:",
+    "Was brauchst du?",
+    "Leistung fürs Unternehmen und ordnungsgemäße Rechnung",
+    "Nur die bezahlte Rechnung",
+    "Erlaubnis vom Finanzamt",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
