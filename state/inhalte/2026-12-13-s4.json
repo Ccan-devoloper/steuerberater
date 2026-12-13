@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-12",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Gemeinnütziger Verein:",
+    "Was ist steuerpflichtig?"
+  ],
+  "optionen": [
+    "Ideeller Bereich",
+    "Geschäftsbetrieb",
+    "Vermögensverwaltung"
+  ],
+  "pairId": "kst-quiz-kst-12",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Prüfungsfrage",
+    "Gemeinnütziger Verein:",
+    "Was ist steuerpflichtig?",
+    "Ideeller Bereich",
+    "Geschäftsbetrieb",
+    "Vermögensverwaltung",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

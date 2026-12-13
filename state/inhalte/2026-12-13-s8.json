@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-11",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Halbunternehmer:",
+    "Erwerbsschwelle"
+  ],
+  "punkte": [
+    [
+      "Bis 12.500 €: kein Erwerb.",
+      "ok",
+      "§ 1a Abs. 3 Nr. 2 UStG"
+    ],
+    [
+      "Verzicht bindet zwei Jahre.",
+      "warn",
+      "§ 1a Abs. 4 S. 3 UStG"
+    ]
+  ],
+  "icon": "tabler:truck",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Klausurtipp",
+    "Halbunternehmer:",
+    "Erwerbsschwelle",
+    "Bis 12.500 €: kein Erwerb.",
+    "§ 1a Abs. 3 Nr. 2 UStG",
+    "Verzicht bindet zwei Jahre.",
+    "§ 1a Abs. 4 S. 3 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

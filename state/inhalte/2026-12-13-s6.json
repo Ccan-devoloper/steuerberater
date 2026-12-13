@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-23",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Betrieb mit",
+    "negativem Kapital"
+  ],
+  "norm": "§ 20 Abs. 2 S. 2 Nr. 2 UmwStG",
+  "punkte": [
+    [
+      "Wertansatz mindestens null: Aktiva aufstocken.",
+      "warn",
+      "§ 20 Abs. 2 S. 2 Nr. 2 UmwStG"
+    ],
+    [
+      "Der Gewinn daraus ist nicht begünstigt.",
+      "nein",
+      "§ 20 Abs. 4 UmwStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Umwandlungssteuerrecht",
+    "Norm des Tages",
+    "Betrieb mit",
+    "negativem Kapital",
+    "§ 20 Abs. 2 S. 2 Nr. 2 UmwStG",
+    "Wertansatz mindestens null: Aktiva aufstocken.",
+    "§ 20 Abs. 2 S. 2 Nr. 2 UmwStG",
+    "Der Gewinn daraus ist nicht begünstigt.",
+    "§ 20 Abs. 4 UmwStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

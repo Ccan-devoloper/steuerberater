@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Rechnungen",
+    "nachvollziehbar"
+  ],
+  "punkte": [
+    [
+      "Jede Zahl mit Herkunft.",
+      "ok",
+      null
+    ],
+    [
+      "Zwischenergebnisse stehen lassen.",
+      "ok",
+      null
+    ],
+    [
+      "Ergebnis klar hervorheben.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:list-numbers",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Rechnungen",
+    "nachvollziehbar",
+    "Jede Zahl mit Herkunft.",
+    "Zwischenergebnisse stehen lassen.",
+    "Ergebnis klar hervorheben."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

@@ -1,0 +1,60 @@
+{
+  "format": "reel",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-3-11",
+  "caption": "Was macht Einkünfte eines Gebietsfremden zu inländischen? Der Merksatz zu § 49 EStG 🌍\n\n▸ Beschränkt steuerpflichtig ist nur, wer inländische Einkünfte im Sinne des § 49 EStG hat (§ 1 Abs. 4 EStG).\n▸ § 49 Abs. 1 EStG knüpft an die Einkunftsarten an und verlangt je ein Inlandsmerkmal.\n▸ Gewerbe: inländische Betriebsstätte oder ständiger Vertreter (§ 49 Abs. 1 Nr. 2 Buchst. a EStG); daneben Sondertatbestände wie Darbietungen (Buchst. d), Anteilsveräußerungen (Buchst. e) und inländischer Grundbesitz (Buchst. f).\n▸ Nichtselbständige Arbeit: im Inland ausgeübt oder verwertet (§ 49 Abs. 1 Nr. 4 Buchst. a EStG).\n▸ Kapitalvermögen: etwa Dividenden, wenn der Schuldner Sitz oder Geschäftsleitung im Inland hat (§ 49 Abs. 1 Nr. 5 Buchst. a EStG).\n▸ Vermietung und Verpachtung: inländisches Grundstück (§ 49 Abs. 1 Nr. 6 EStG).\n▸ Danach: Ein DBA kann das deutsche Besteuerungsrecht begrenzen.\n\nSpeichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "§ 1 Abs. 4 EStG",
+    "§ 49 Abs. 1 Nr. 2 Buchst. a, d, e, f, Nr. 4 Buchst. a, Nr. 5 Buchst. a, Nr. 6 EStG"
+  ],
+  "slug": "2026-12-13-b3",
+  "kurztitel": "Was macht Einkünfte eines Gebietsfremden zu inländischen?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "merksatz",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Wann ist es inländisch?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Gewerbe"
+    },
+    {
+      "art": "schritt",
+      "titel": "Vermietung und Kapital"
+    },
+    {
+      "art": "schritt",
+      "titel": "Arbeit"
+    }
+  ],
+  "sprecher": [
+    "Einkunftsart allein reicht nicht. Erst das Inlandsmerkmal macht die Einkunft inländisch.",
+    "Gewerbe: Betriebsstätte oder ständiger Vertreter im Inland. Ohne sie bleiben nur Sondertatbestände, etwa Darbietungen.",
+    "Vermietung: Das Grundstück liegt im Inland. Kapital: Der Schuldner sitzt im Inland, etwa die deutsche GmbH.",
+    "Arbeit: Sie wird im Inland ausgeübt oder verwertet.",
+    "Merke: Einkunftsart plus Inlandsmerkmal. Fehlt eins, keine beschränkte Steuerpflicht."
+  ],
+  "dauerS": 36.81,
+  "tempo": 1
+}

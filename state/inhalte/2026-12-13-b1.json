@@ -1,0 +1,80 @@
+{
+  "format": "wochenrueckblick",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Alle Klausuren",
+  "themaId": "wochenrueckblick-alle-2026-50",
+  "caption": "Wochenrückblick KW 50: je Klausur die Themen der Woche.\n\nKlausur 1 (AO, USt, ErbSt)\n1. Nießbrauch und andere Nutzungen: Der Jahreswert ist höchstens der Steuerwert des genutzten Wirtschaftsguts geteilt durch 18,6 (§ 16 BewG); Vervielfältiger nach § 13 Abs. 1, 2 oder § 14 BewG.\n2. Schenkung ist jede freigebige Zuwendung, soweit der Bedachte auf Kosten des Zuwendenden bereichert wird; eine Einigung über die Unentgeltlichkeit wie im Zivilrecht ist nicht nötig (§ 7 Abs. 1 Nr. 1 ErbStG).\n\nKlausur 2 (Ertragsteuern)\n3. Körperschaftsteuer und Solidaritätszuschlag sind nicht abziehbar und werden außerhalb der Bilanz hinzugerechnet (§ 10 Nr. 2 KStG); die Gewerbesteuer ist keine Betriebsausgabe (§ 4 Abs. 5b EStG).\n4. Den Freibetrag von 24.500 € beim Gewerbeertrag erhalten nur natürliche Personen und Personengesellschaften (§ 11 Abs. 1 S. 3 Nr. 1 GewStG).\n\nKlausur 3 (Buchführung und Bilanzwesen)\n5. Mitunternehmer ist, wer Mitunternehmerrisiko trägt und Mitunternehmerinitiative entfalten kann; beides muss vorliegen (§ 15 Abs. 1 S. 1 Nr. 2 EStG; H 15.8 (1) EStH).\n6. Ein Grundstück, das ein Mitunternehmer der KG überlässt, ist Sonderbetriebsvermögen I (R 4.2 Abs. 2 S. 2 EStR); die Miete ist Sondervergütung (§ 15 Abs. 1 S. 1 Nr. 2 EStG).\n\nZum Schluss: § 15 Abs. 1 S. 1 Nr. 2 EStG und R 4.2 Abs. 2 EStR zum Markieren. Speichern für alle drei Klausuren 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#steuerrecht"
+  ],
+  "quellen": [
+    "§ 16 BewG",
+    "§ 13 Abs. 1, 2, § 14 BewG",
+    "§ 7 Abs. 1 Nr. 1 ErbStG",
+    "§ 10 Nr. 2 KStG",
+    "§ 4 Abs. 5b EStG",
+    "§ 11 Abs. 1 S. 3 Nr. 1 GewStG",
+    "§ 15 Abs. 1 S. 1 Nr. 2 EStG",
+    "H 15.8 (1) EStH",
+    "R 4.2 Abs. 2 S. 1, 2 EStR"
+  ],
+  "slug": "2026-12-13-b1",
+  "kurztitel": "Alle Klausuren: sechs Themen der Woche 50",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Wochenrückblick",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Wochenrückblick",
+      "text": "Wochenrückblick · Alle 3 · Klausuren · 6 Themen · + Markier-Guide § 15 + R 4.2 · DEZEMBER · 13 · Wochenrückblick",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in 3 Klausuren · Klausur 1 · Erbschaftsteuer · § 16 BewG · § 7 ErbStG · Nießbrauch und Schenkung · Klausur 2 · KSt und GewSt · § 10 Nr. 2 KStG · § 11 GewStG · Steuern und Freibetrag · Klausur 3 · PersG · § 15 Abs. 1 S. 1 Nr. 2 EStG · Mitunternehmer und SBV I · Am Ende: § 15 EStG + R 4.2 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 1 · Erbschaftsteuer · Nießbrauch: Jahreswert höchstens Steuerwert des Wirtschaftsguts geteilt durch 18,6. · § 16 BewG · Schenkung braucht keine Einigung über die Unentgeltlichkeit: Die Bereicherung genügt. · § 7 Abs. 1 Nr. 1 ErbStG · Deckel prüfen!"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 2 · KSt und GewSt · Körperschaftsteuer und Solidaritätszuschlag außerhalb der Bilanz hinzurechnen. · § 10 Nr. 2 KStG · Gewerbesteuer ist keine Betriebsausgabe. · § 4 Abs. 5b EStG · Freibetrag 24.500 € nur für natürliche Personen und Personengesellschaften, nicht für die GmbH. · § 11 Abs. 1 S. 3 Nr. 1 GewStG · Und die GmbH?"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 3 · Personengesellschaften · Mitunternehmer ist nur, wer Risiko trägt und Initiative entfalten kann. · § 15 Abs. 1 S. 1 Nr. 2 EStG; H 15.8 (1) EStH · Grundstück an die eigene KG vermietet: Sonderbetriebsvermögen I, Miete ist Sondervergütung. · R 4.2 Abs. 2 S. 2 EStR · Beides nötig!"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in allen 3 Klausuren · Erbschaft · Ertragsteuern · Bilanz · 18,6 deckelt Nutzungen, · Steuern zurück ins Einkommen, · Freibetrag nicht für GmbH, · Risiko und Initiative. · Speichern für alle 3 Klausuren · Welche Klausur wackelt noch? · Weiterwischen: § 15 + R 4.2 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "§ 15 Abs. 1 S. 1 Nr. 2 EStG · Gewinnanteil · Risiko + Initiative · Sondervergütung · SBV I · Mitunternehmer: H 15.8 Abs. 1 EStH · Risiko und Initiative, beide nötig"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "R 4.2 Abs. 2 EStR (Auszug) · Gesamthand: BV · SBV · kein Wahlrecht · Grundstück an die KG · Ausnahme: H 4.2 Abs. 11 EStH · Fast nur privat genutzt: kein BV"
+    }
+  ]
+}

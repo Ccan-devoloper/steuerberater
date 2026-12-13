@@ -1,0 +1,71 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-3-14",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Wer zahlt,",
+    "der haftet"
+  ],
+  "zeilen": [
+    [
+      [
+        "Zahler",
+        "a"
+      ],
+      [
+        " behält ein,",
+        null
+      ]
+    ],
+    [
+      [
+        "meist ",
+        null
+      ],
+      [
+        "15 %",
+        "b"
+      ],
+      [
+        ",",
+        null
+      ]
+    ],
+    [
+      [
+        "und ",
+        null
+      ],
+      [
+        "haftet",
+        "c"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 50a Abs. 2 S. 1, Abs. 5 S. 2, 5 EStG",
+  "sichtbareTexte": [
+    "Internationales Steuerrecht",
+    "Merksatz",
+    "Wer zahlt,",
+    "der haftet",
+    "Zahler behält ein,",
+    "meist 15 %,",
+    "und haftet.",
+    "§ 50a Abs. 2 S. 1, Abs. 5 S. 2, 5 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
