@@ -1,0 +1,699 @@
+{
+  "datum": "2026-12-27",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "wochenrueckblick",
+        "themaId": "wochenrueckblick-alle-2026-52",
+        "themaTitel": "Alle Klausuren: sieben Themen der Weihnachtswoche",
+        "fach": null,
+        "klausur": 0
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "pruefungsfrage",
+        "themaId": "umwst-aufb-umw-4-11",
+        "themaTitel": "Wann verhindert die Trennung von Gesellschafterstämmen den Buchwert?",
+        "fach": "umwst",
+        "klausur": 3
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "ust-karte-ust-13",
+        "themaTitel": "Kleinunternehmer seit 2025 (§ 19 UStG n. F.)",
+        "fach": "ust",
+        "klausur": 1
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "ust-quiz-ust-3"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "ust-quiz-ust-3"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "istr-aufb-istr-gh-4-22"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "persg-aufb-persg-melzer-2-5"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "ao-modul-ao-306"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "wochenrueckblick",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Alle Klausuren",
+      "themaId": "wochenrueckblick-alle-2026-52",
+      "caption": "Wochenrückblick KW 52: je Klausur die Themen der Weihnachtswoche.\n\nKlausur 1 (AO, USt, ErbSt)\n1. Besteht eine Erklärungspflicht, beginnt die Festsetzungsfrist erst mit Ablauf des Jahres der Abgabe, spätestens mit Ablauf des dritten Jahres nach Entstehung der Steuer (§ 170 Abs. 2 S. 1 Nr. 1 AO); vier Jahre Dauer (§ 169 Abs. 2 S. 1 Nr. 2 AO).\n2. Die Prüfungsanordnung regelt den Umfang der Außenprüfung und ist ein Verwaltungsakt (§§ 118, 196 AO); gegen sie ist der Einspruch statthaft (§ 347 Abs. 1 AO).\n\nKlausur 2 (Ertragsteuern)\n3. Gewerbeverlust: bis 1 Mio. € voll, darüber nur bis 60 % des Gewerbeertrags abziehbar (§ 10a S. 1, 2 GewStG); bei Mitunternehmerschaften nach dem allgemeinen Gewinnverteilungsschlüssel zugerechnet (§ 10a S. 4 GewStG).\n4. Scheidet ein Mitunternehmer aus, entfällt der auf ihn entfallende Verlustabzug (R 10a.3 Abs. 3 S. 9 GewStR).\n5. Tagespauschale: 6 € je Tag mit überwiegender Tätigkeit zu Hause, höchstens 1.260 € im Jahr (§ 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG).\n\nKlausur 3 (Buchführung und Bilanzwesen)\n6. Sieben Jahre lang muss der Einbringende jährlich bis 31.05. nachweisen, wem die Anteile zuzurechnen sind; sonst gelten sie als veräußert, der Einbringungsgewinn I entsteht (§ 22 Abs. 3 S. 1, 2, Abs. 1 UmwStG).\n7. Instandsetzung und Modernisierung innerhalb von drei Jahren nach Anschaffung, die ohne Umsatzsteuer 15 % der Gebäude-Anschaffungskosten übersteigen, sind Herstellungskosten (§ 6 Abs. 1 Nr. 1a S. 1 EStG).\n\nZum Schluss: § 10a GewStG und R 10a.3 Abs. 3 GewStR zum Markieren. Speichern für alle drei Klausuren 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#steuerrecht"
+      ],
+      "quellen": [
+        "§ 170 Abs. 2 S. 1 Nr. 1 AO",
+        "§ 169 Abs. 2 S. 1 Nr. 2 AO",
+        "§§ 118, 196, 347 Abs. 1 AO",
+        "§ 10a S. 1, 2, 4 GewStG",
+        "R 10a.3 Abs. 3 GewStR",
+        "§ 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG",
+        "§ 22 Abs. 1, 3 UmwStG",
+        "§ 6 Abs. 1 Nr. 1a S. 1 EStG"
+      ],
+      "slug": "2026-12-27-b1",
+      "kurztitel": "Alle Klausuren: sieben Themen der Weihnachtswoche",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Wochenrückblick",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Wochenrückblick",
+          "text": "Wochenrückblick · Alle 3 · Klausuren · 7 Themen · + Markier-Guide § 10a + R 10a.3 · DEZEMBER · 27 · Woche 52",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Alle Klausuren",
+          "text": "Die Woche in 3 Klausuren · Klausur 1 · Abgabenordnung · § 170 Abs. 2, § 196 AO · Anlaufhemmung, Prüfungsanordnung · Klausur 2 · GewSt und ESt · § 10a GewStG · § 4 Abs. 5 EStG · Gewerbeverlust, Homeoffice · Klausur 3 · UmwSt und Bilanz · § 22 Abs. 3 UmwStG · § 6 EStG · Nachweisfrist, Sanierung · Am Ende: § 10a + R 10a.3 markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Alle Klausuren",
+          "text": "Klausur 1 · Abgabenordnung · Erklärungspflicht: Frist beginnt erst mit Ablauf des Abgabejahres, spätestens nach drei Jahren. · § 170 Abs. 2 S. 1 Nr. 1 AO · Prüfungsanordnung ist Verwaltungsakt: Einspruch statthaft. · §§ 118, 196, 347 Abs. 1 AO · Wann abgegeben?"
+        },
+        {
+          "art": "text",
+          "titel": "Alle Klausuren",
+          "text": "Klausur 2 · GewSt und ESt · Gewerbeverlust: über 1 Mio. € nur zu 60 % abziehbar. · § 10a S. 1, 2 GewStG · Scheidet ein Mitunternehmer aus, geht sein Verlustanteil unter. · R 10a.3 Abs. 3 S. 9 GewStR · Homeoffice: 6 € je Tag, höchstens 1.260 € im Jahr. · § 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG · Nicht 70 %!"
+        },
+        {
+          "art": "text",
+          "titel": "Alle Klausuren",
+          "text": "Klausur 3 · UmwSt und Bilanz · Nachweis der Anteilszurechnung bis 31.05. vergessen: Anteile gelten als veräußert. · § 22 Abs. 3 S. 1, 2 UmwStG · Sanierung binnen drei Jahren über 15 % netto: anschaffungsnahe Herstellungskosten. · § 6 Abs. 1 Nr. 1a S. 1 EStG · Frist verpasst?"
+        },
+        {
+          "art": "text",
+          "titel": "Alle Klausuren",
+          "text": "Die Woche in allen 3 Klausuren · Verfahren · Ertragsteuern · Bilanz · Abgabe startet die Frist, · 60 % beim Gewerbeverlust, · 31.05. nachweisen, · 15 % netto prüfen. · Speichern für alle 3 Klausuren · Welche Klausur wackelt noch? · Weiterwischen: § 10a + R 10a.3 markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Alle Klausuren",
+          "text": "§ 10a GewStG (Auszug) · Sockel · nicht 70 %! · je Mitunternehmer · Schlüssel · Einkommensteuer: über 1 Mio. € 70 % · Gewerbesteuer: nur 60 %"
+        },
+        {
+          "art": "text",
+          "titel": "Alle Klausuren",
+          "text": "R 10a.3 Abs. 3 GewStR (Auszug) · je Kopf · Gewinnschlüssel · geht unter · Neuer Gesellschafter: Altverlust nur · gegen den Anteil der Altgesellschafter"
+        }
+      ]
+    },
+    "b2": {
+      "format": "pruefungsfrage",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": "umwst-aufb-umw-4-11",
+      "caption": "Aufspaltung zur Trennung von Gesellschafterstämmen: Wann geht der Buchwert verloren? Eine Prüfungsfrage für Klausur 3.\n\n▸ Grundvoraussetzung: Auf jede Übernehmerin geht ein Teilbetrieb über (§ 15 Abs. 1 S. 2 UmwStG); dann ist der Buchwertansatz nach § 11 Abs. 2 UmwStG möglich.\n▸ Trennung von Gesellschafterstämmen: Nach der Aufspaltung sind nicht mehr alle Anteilsinhaber an allen übernehmenden Körperschaften beteiligt (BMF vom 02.01.2025, UmwStE Rn. 15.37).\n▸ Dann müssen die Beteiligungen an der übertragenden Körperschaft mindestens fünf Jahre vor dem steuerlichen Übertragungsstichtag bestanden haben (§ 15 Abs. 2 S. 8 UmwStG); Änderungen der Beteiligungshöhe sind unschädlich (Rn. 15.36). Besteht die übertragende Körperschaft noch keine fünf Jahre, ist eine steuerneutrale Trennung grundsätzlich nicht möglich (Rn. 15.38).\n▸ Fehlt der Vorbesitz, gilt der gemeine Wert (§ 11 Abs. 1 UmwStG).\n▸ Daneben: Die Spaltung darf keine Veräußerung an außenstehende Personen vollziehen oder vorbereiten; werden innerhalb von fünf Jahren Anteile von mehr als 20 % des Werts an Außenstehende veräußert, wird das unwiderlegbar vermutet (§ 15 Abs. 2 S. 2–5 UmwStG).\n\nLösung: Rasmus seit März 2023 beteiligt, also kein Buchwert. Variante seit 2019: Buchwert möglich.\n\nZum Schluss: § 15 UmwStG und UmwStE Rn. 15.36–15.38 zum Markieren. Speichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#umwandlungssteuerrecht"
+      ],
+      "quellen": [
+        "§ 15 Abs. 1 S. 1, 2, Abs. 2 S. 2–5, 8 UmwStG",
+        "§ 11 Abs. 1, 2 UmwStG",
+        "BMF vom 02.01.2025 (UmwStE), Rn. 15.36–15.38"
+      ],
+      "slug": "2026-12-27-b2",
+      "kurztitel": "Wann verhindert die Trennung von Gesellschafterstämmen den Buchwert?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Prüfungsfrage",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Prüfungsfrage",
+          "text": "Prüfungsfrage · Getrennte · Wege · § 15 Abs. 2 S. 8 UmwStG · Die Frage · + Markier-Guide § 15 + UmwStE · Vorbesitz · 5 Jahre · erfüllt?",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Die Klausurfrage · Wanda und Rasmus halten je 50 % an einer GmbH von 2015 mit zwei Teilbetrieben: Restaurant und Hotel. · Rasmus ist erst seit März 2023 beteiligt. · Aufspaltung zum 31.12.2026, jeder bekommt eine GmbH allein. Buchwerte möglich? · Ich bin Wanda."
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Erst die Grundvoraussetzung · Auf jede neue GmbH geht ein Teilbetrieb über. · § 15 Abs. 1 S. 2 UmwStG · Damit ist der Buchwert grundsätzlich möglich. · § 15 Abs. 1 S. 1, § 11 Abs. 2 UmwStG · Aber dann die Sperren in Absatz 2 prüfen. · Ich bin Rasmus."
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Trennung von Stämmen · Nicht mehr jeder ist an jeder GmbH beteiligt: Die Stämme werden getrennt. · BMF vom 02.01.2025, Rn. 15.37 · Dann müssen alle Beteiligungen mindestens fünf Jahre vor dem Stichtag bestanden haben. · § 15 Abs. 2 S. 8 UmwStG · Fünf Jahre zurück."
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Rasmus ist zu kurz dabei · März 2023 bis 31.12.2026: keine fünf Jahre. · Folge: kein Buchwert, die bisherige GmbH setzt den gemeinen Wert an. · § 11 Abs. 1 UmwStG · Nur wegen mir?"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Jetzt du · Variante: Beide sind seit 2019 beteiligt. Ein Verkauf ist nicht geplant. · Ist der Buchwert jetzt möglich? · Was meinst du?"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Lösung · Ja: Teilbetriebe liegen vor, Vorbesitz über fünf Jahre. · § 15 Abs. 1 S. 2, Abs. 2 S. 8 UmwStG · Änderungen der Quote innerhalb der Frist schaden nicht. · BMF vom 02.01.2025, Rn. 15.36 · Danach 5 Jahre kein Verkauf an Fremde · § 15 Abs. 2 S. 2–5 UmwStG · Dann klappt es."
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "Rasmus erst seit 2023: gemeiner Wert · Variante seit 2019: Buchwert möglich · Teilbetrieb zuerst, · Stämme getrennt? · 5 Jahre Vorbesitz. · Speichern für Klausur 3 · Hättest du die Vorbesitzzeit geprüft? · Weiterwischen: § 15 + UmwStE markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "§ 15 UmwStG (Auszug) · Teilbetrieb · Stämme · Vorbesitz · Danach 5 Jahre kein Verkauf an Fremde · § 15 Abs. 2 S. 2–5 UmwStG"
+        },
+        {
+          "art": "text",
+          "titel": "Umwandlungssteuerrecht",
+          "text": "UmwStE 2025 (Auszug) · Vorbesitz · Quote egal · getrennt · junge GmbH: nein · Rasmus seit März 2023 dabei · Fünf Jahre bis 31.12.2026 nicht erfüllt"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-karte-ust-13",
+      "caption": "Kleinunternehmer seit 2025: nicht mehr \"nicht erhoben\", sondern steuerfrei. 🧾\n\n▸ Umsätze eines im Inland ansässigen Kleinunternehmers sind steuerfrei, wenn der Gesamtumsatz im Vorjahr 25.000 € nicht überschritten hat und im laufenden Jahr 100.000 € nicht überschreitet (§ 19 Abs. 1 S. 1 UStG).\n▸ Wird die 100.000-€-Grenze im laufenden Jahr überschritten, endet die Befreiung schon in diesem Jahr.\n▸ Steuerfreie Umsätze schließen den Vorsteuerabzug aus (§ 15 Abs. 2 S. 1 Nr. 1 UStG).\n▸ Verzicht bis Ende Februar des übernächsten Jahres möglich, bindet mindestens fünf Kalenderjahre (§ 19 Abs. 3 UStG).\n\nSpeichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#umsatzsteuer"
+      ],
+      "quellen": [
+        "§ 19 Abs. 1 S. 1, Abs. 3 UStG",
+        "§ 15 Abs. 2 S. 1 Nr. 1 UStG"
+      ],
+      "slug": "2026-12-27-b3",
+      "kurztitel": "Kleinunternehmer seit 2025 (§ 19 UStG n. F.)",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "merksatz",
+      "hookStil": "kippen",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "Kleinunternehmer: nicht erhoben"
+        },
+        {
+          "art": "schritt",
+          "titel": "Vorjahr"
+        },
+        {
+          "art": "schritt",
+          "titel": "Laufendes Jahr"
+        },
+        {
+          "art": "schritt",
+          "titel": "Die Kehrseite"
+        }
+      ],
+      "sprecher": [
+        "Kleinunternehmer: Die Steuer wird nur nicht erhoben? Das war einmal. Seit zweitausendfünfundzwanzig sind die Umsätze steuerfrei.",
+        "Erste Grenze: Gesamtumsatz im Vorjahr höchstens fünfundzwanzigtausend Euro.",
+        "Zweite Grenze: im laufenden Jahr nicht über hunderttausend. Wird sie überschritten, endet die Befreiung sofort, nicht erst im Folgejahr.",
+        "Die Kehrseite: steuerfrei heißt kein Vorsteuerabzug. Verzichten geht, bindet aber fünf Jahre.",
+        "Merke: Vorjahr fünfundzwanzig, laufend hundert, steuerfrei ohne Vorsteuer."
+      ],
+      "dauerS": 39.437,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-quiz-ust-3",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "§ 15a bei",
+        "Grundstücken?"
+      ],
+      "optionen": [
+        "5 Jahre",
+        "10 Jahre",
+        "20 Jahre"
+      ],
+      "pairId": "ust-quiz-ust-3",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Prüfungsfrage",
+        "§ 15a bei",
+        "Grundstücken?",
+        "5 Jahre",
+        "10 Jahre",
+        "20 Jahre",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-quiz-ust-3",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: zehn",
+        "Jahre"
+      ],
+      "optionen": [
+        "5 Jahre",
+        "10 Jahre",
+        "20 Jahre"
+      ],
+      "richtig": 1,
+      "text": "Sonst gilt der Zeitraum von fünf Jahren ab erstmaliger Verwendung.",
+      "norm": "§ 15a Abs. 1 S. 2 UStG",
+      "pairId": "ust-quiz-ust-3",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Auflösung",
+        "B: zehn",
+        "Jahre",
+        "5 Jahre",
+        "10 Jahre",
+        "20 Jahre",
+        "Sonst gilt der Zeitraum von fünf Jahren ab erstmaliger Verwendung.",
+        "§ 15a Abs. 1 S. 2 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Alle Klausuren",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Woche kompakt: alle 3 Klausuren"
+      ],
+      "unter": "Wochenrückblick + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Alle Klausuren",
+        "Neu im Feed",
+        "Woche kompakt: alle 3 Klausuren",
+        "Wochenrückblick + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Internationales Steuerrecht",
+      "themaId": "istr-aufb-istr-gh-4-22",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "183 Tage:",
+        "Lohn bleibt daheim?"
+      ],
+      "norm": "Art. 15 Abs. 2 OECD-MA",
+      "punkte": [
+        [
+          "Höchstens 183 Tage in zwölf Monaten vor Ort.",
+          "ok",
+          "Art. 15 Abs. 2 Buchst. a OECD-MA"
+        ],
+        [
+          "Arbeitgeber und Betriebsstätte nicht im Tätigkeitsstaat.",
+          "warn",
+          "Art. 15 Abs. 2 Buchst. b, c OECD-MA"
+        ]
+      ],
+      "sichtbareTexte": [
+        "Internationales Steuerrecht",
+        "Norm des Tages",
+        "183 Tage:",
+        "Lohn bleibt daheim?",
+        "Art. 15 Abs. 2 OECD-MA",
+        "Höchstens 183 Tage in zwölf Monaten vor Ort.",
+        "Art. 15 Abs. 2 Buchst. a OECD-MA",
+        "Arbeitgeber und Betriebsstätte nicht im Tätigkeitsstaat.",
+        "Art. 15 Abs. 2 Buchst. b, c OECD-MA"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Getrennte Wege"
+      ],
+      "unter": "Prüfungsfrage + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Umwandlungssteuerrecht",
+        "Neu im Feed",
+        "Getrennte Wege",
+        "Prüfungsfrage + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Vor Silvester:",
+        "deine Fehlerliste"
+      ],
+      "punkte": [
+        [
+          "Die drei häufigsten Fehler des Jahres notieren.",
+          "ok",
+          null
+        ],
+        [
+          "Zu jedem die passende Norm markieren.",
+          "ok",
+          null
+        ],
+        [
+          "Im Januar genau diese Fälle üben.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:list-details",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Klausurtipp",
+        "Vor Silvester:",
+        "deine Fehlerliste",
+        "Die drei häufigsten Fehler des Jahres notieren.",
+        "Zu jedem die passende Norm markieren.",
+        "Im Januar genau diese Fälle üben."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "persg",
+      "klausur": 3,
+      "fachLabel": "Personengesellschaften",
+      "themaId": "persg-aufb-persg-melzer-2-5",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Einlage in die KG:",
+        "Tausch oder nicht?"
+      ],
+      "punkte": [
+        [
+          "Gutschrift auf dem Konto, das den Gewinnanteil bestimmt: Tausch.",
+          "ok",
+          null
+        ],
+        [
+          "Nur auf einer Rücklage ohne Rechte: unentgeltliche Einlage.",
+          "warn",
+          null
+        ]
+      ],
+      "icon": "tabler:arrows-exchange",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Personengesellschaften",
+        "Klausurtipp",
+        "Einlage in die KG:",
+        "Tausch oder nicht?",
+        "Gutschrift auf dem Konto, das den Gewinnanteil bestimmt: Tausch.",
+        "Nur auf einer Rücklage ohne Rechte: unentgeltliche Einlage."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Kleinunternehmer: steuerfrei"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Neu im Feed",
+        "Kleinunternehmer: steuerfrei",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "ao",
+      "klausur": 1,
+      "fachLabel": "Abgabenordnung",
+      "themaId": "ao-modul-ao-306",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Wann ist ein",
+        "Bescheid nichtig?"
+      ],
+      "zeilen": [
+        [
+          [
+            "Schwer",
+            "a"
+          ],
+          [
+            " und",
+            null
+          ]
+        ],
+        [
+          [
+            "offenkundig",
+            "b"
+          ],
+          [
+            " fehlerhaft:",
+            null
+          ]
+        ],
+        [
+          [
+            "nichtig",
+            "c"
+          ],
+          [
+            ", also unwirksam.",
+            null
+          ]
+        ]
+      ],
+      "norm": "§ 125 Abs. 1, § 124 Abs. 3 AO",
+      "groesse": 70,
+      "sichtbareTexte": [
+        "Abgabenordnung",
+        "Merksatz",
+        "Wann ist ein",
+        "Bescheid nichtig?",
+        "Schwer und",
+        "offenkundig fehlerhaft:",
+        "nichtig, also unwirksam.",
+        "§ 125 Abs. 1, § 124 Abs. 3 AO"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-13T14:31:41Z",
+    "pfad": "vorproduktion/2026-12-27/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
