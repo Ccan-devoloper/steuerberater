@@ -1,0 +1,59 @@
+{
+  "format": "reel",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-formel-afa-zeitanteilig",
+  "caption": "Lineare AfA im Kaufjahr: nur zeitanteilig. 🧮\n\n▸ Lineare AfA: Anschaffungskosten gleichmäßig auf die betriebsgewöhnliche Nutzungsdauer verteilen (§ 7 Abs. 1 S. 1, 2 EStG).\n▸ Im Jahr der Anschaffung mindert sich der Jahresbetrag um ein Zwölftel für jeden vollen Monat vor dem Anschaffungsmonat; der Anschaffungsmonat zählt also voll (§ 7 Abs. 1 S. 4 EStG).\n▸ Beispiel: 36.000 € : 6 Jahre = 6.000 € pro Jahr. Kauf am 20.11.: 6.000 € × 2/12 = 1.000 €. Buchwert 31.12.: 35.000 €.\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§ 7 Abs. 1 S. 1, 2, 4 EStG"
+  ],
+  "slug": "2026-12-14-b3",
+  "kurztitel": "Lineare AfA pro rata temporis",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "rechnung",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Kauf im November: volle Jahres-AfA?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Der Kauf"
+    },
+    {
+      "art": "schritt",
+      "titel": "Zeitanteilig"
+    },
+    {
+      "art": "schritt",
+      "titel": "Ergebnis"
+    }
+  ],
+  "sprecher": [
+    "Maschine im November gekauft, volle Jahres-Afa? Falsch. Nur zwei Zwölftel.",
+    "Pia kauft am zwanzigsten November eine Maschine für sechsunddreißigtausend Euro. Nutzungsdauer sechs Jahre.",
+    "Pro Jahr wären das sechstausend Euro. Im Kaufjahr aber nur zeitanteilig: Der November zählt voll, also zwei Monate.",
+    "Sechstausend mal zwei Zwölftel ergibt tausend Euro Afa. Buchwert am Jahresende: fünfunddreißigtausend Euro.",
+    "Merke: Jahres-Afa mal Monate durch zwölf. Der Kaufmonat zählt mit."
+  ],
+  "dauerS": 38.414,
+  "tempo": 1
+}

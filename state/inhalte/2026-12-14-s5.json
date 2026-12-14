@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-quiz-k3-31",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: gemeiner Wert",
+    "als Regel"
+  ],
+  "optionen": [
+    "Nur der Buchwert",
+    "Gemeiner Wert, auf Antrag Buch- oder Zwischenwert",
+    "Nur der Teilwert"
+  ],
+  "richtig": 1,
+  "text": "Buch- oder Zwischenwert nur auf Antrag, höchstens gemeiner Wert.",
+  "norm": "§ 24 Abs. 2 S. 1, 2 UmwStG",
+  "pairId": "persg-quiz-k3-31",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Auflösung",
+    "B: gemeiner Wert",
+    "als Regel",
+    "Nur der Buchwert",
+    "Gemeiner Wert, auf Antrag Buch- oder Zwischenwert",
+    "Nur der Teilwert",
+    "Buch- oder Zwischenwert nur auf Antrag, höchstens gemeiner Wert.",
+    "§ 24 Abs. 2 S. 1, 2 UmwStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

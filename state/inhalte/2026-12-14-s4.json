@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-quiz-k3-31",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Einbringung in KG:",
+    "welcher Wert?"
+  ],
+  "optionen": [
+    "Nur der Buchwert",
+    "Gemeiner Wert, auf Antrag Buch- oder Zwischenwert",
+    "Nur der Teilwert"
+  ],
+  "pairId": "persg-quiz-k3-31",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Prüfungsfrage",
+    "Einbringung in KG:",
+    "welcher Wert?",
+    "Nur der Buchwert",
+    "Gemeiner Wert, auf Antrag Buch- oder Zwischenwert",
+    "Nur der Teilwert",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

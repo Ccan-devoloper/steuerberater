@@ -1,0 +1,45 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Einkommensteuer",
+  "themaId": "est-aufb-est-ks2-17-01",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "§ 17 EStG:",
+    "wann greift er?"
+  ],
+  "normImTitel": true,
+  "punkte": [
+    [
+      "Mind. 1 % in fünf Jahren.",
+      "ok",
+      "§ 17 Abs. 1 S. 1 EStG"
+    ],
+    [
+      "Gewinn zu 60 % steuerpflichtig.",
+      "warn",
+      "§ 3 Nr. 40 S. 1 Buchst. c EStG"
+    ]
+  ],
+  "icon": "tabler:percentage",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Einkommensteuer",
+    "Klausurtipp",
+    "§ 17 EStG:",
+    "wann greift er?",
+    "Mind. 1 % in fünf Jahren.",
+    "§ 17 Abs. 1 S. 1 EStG",
+    "Gewinn zu 60 % steuerpflichtig.",
+    "§ 3 Nr. 40 S. 1 Buchst. c EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

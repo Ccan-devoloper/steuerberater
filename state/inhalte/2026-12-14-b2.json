@@ -1,0 +1,91 @@
+{
+  "format": "schema",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-schema-0",
+  "caption": "KSt-Prüfschema: vom Gewinn zum zu versteuernden Einkommen in 5 Schritten.\n\n1. Steuerpflicht: Sitz oder Geschäftsleitung im Inland, unbeschränkt mit sämtlichen Einkünften (§ 1 Abs. 1 Nr. 1, Abs. 2 KStG); alle Einkünfte sind gewerblich (§ 8 Abs. 2 KStG).\n2. Start: Gewinn laut Steuerbilanz, Ermittlung nach EStG und KStG (§ 8 Abs. 1 S. 1 KStG).\n3. Hinzurechnen: Steuern vom Einkommen (§ 10 Nr. 2 KStG), Gewerbesteuer (§ 4 Abs. 5b EStG), verdeckte Gewinnausschüttungen (§ 8 Abs. 3 S. 2 KStG).\n4. Abziehen: Dividenden bleiben außer Ansatz, wenn die Beteiligung zu Beginn des Kalenderjahres mindestens 10 % betrug (§ 8b Abs. 1 S. 1, Abs. 4 S. 1 KStG); 5 % gelten als nicht abziehbare Ausgaben (§ 8b Abs. 5 S. 1 KStG). Verdeckte Einlagen erhöhen das Einkommen nicht (§ 8 Abs. 3 S. 3 KStG).\n5. Verlustvortrag bis 1 Mio. € unbeschränkt, darüber zu 70 % (§ 10d Abs. 2 S. 1 EStG i. V. m. § 8 Abs. 1 KStG). Dann zvE (§ 7 Abs. 2 KStG) × 15 % für VZ bis 2027, danach sinkt der Satz stufenweise (§ 23 Abs. 1 KStG), plus 5,5 % Solidaritätszuschlag (§ 4 S. 1 SolZG).\n\nBeispiel: 150.000 + 45.000 + 15.000 − 20.000 + 1.000 = 191.000 € zvE, KSt 28.650 €.\nDas amtliche Schema steht in R 7.1 Abs. 1 KStR.\n\nZum Schluss: §§ 7, 8, 23 KStG und R 7.1 Abs. 1 KStR zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#körperschaftsteuer"
+  ],
+  "quellen": [
+    "§ 1 Abs. 1 Nr. 1, Abs. 2 KStG",
+    "§ 7 Abs. 1, 2 KStG",
+    "§ 8 Abs. 1, 2, 3 KStG",
+    "§ 8b Abs. 1, 4, 5 KStG",
+    "§ 10 Nr. 2 KStG",
+    "§ 23 Abs. 1 KStG",
+    "§ 4 Abs. 5b EStG",
+    "§ 10d Abs. 2 EStG",
+    "§ 4 SolZG",
+    "R 7.1 Abs. 1 KStR"
+  ],
+  "slug": "2026-12-14-b2",
+  "kurztitel": "KSt-Grundschema: Steuerpflicht bis zvE",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · Vom Gewinn · zum zvE · §§ 7, 8 KStG · in 5 Schritten · + Markier-Guide §§ 7, 8, 23 + R 7.1 · Jahresüberschuss · 150.000 € · zvE?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "zvE in 5 Schritten · Steuerpflicht klären · § 1 KStG · Gewinn laut Steuerbilanz · § 8 Abs. 1 S. 1 KStG · Steuern und vGA dazu · § 10 Nr. 2, § 8 Abs. 3 S. 2 KStG · Dividenden ab, 5 % dazu · § 8b Abs. 1, 5 KStG · Verlust ab, dann 15 % · § 10d EStG, § 23 KStG · Am Ende: §§ 7, 8, 23 KStG + R 7.1 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "1 · Steuerpflicht · GmbH mit Sitz oder Geschäftsleitung im Inland: unbeschränkt steuerpflichtig. · § 1 Abs. 1 Nr. 1 KStG · Erfasst sind sämtliche Einkünfte. · § 1 Abs. 2 KStG · Und alle gelten als gewerblich. · § 8 Abs. 2 KStG · Erst wer, dann wie viel"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "2 + 3 · Start und Zurechnung · Start ist der Gewinn laut Steuerbilanz. · § 8 Abs. 1 S. 1 KStG · KSt, SolZ und Gewerbesteuer wieder dazu. · § 10 Nr. 2 KStG, § 4 Abs. 5b EStG · vGA außerhalb der Bilanz hinzurechnen. · § 8 Abs. 3 S. 2 KStG · Steuern sind kein Aufwand"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "4 · Abziehen · Dividenden aus Beteiligungen ab 10 % bleiben außer Ansatz. · § 8b Abs. 1 S. 1, Abs. 4 S. 1 KStG · Aber 5 % davon gelten als nicht abziehbare Ausgaben. · § 8b Abs. 5 S. 1 KStG · Verdeckte Einlagen erhöhen das Einkommen nicht. · § 8 Abs. 3 S. 3 KStG · Und unter 10 %?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Beispiel: Arvelo GmbH · § 8b Abs. 1, 5 KStG · § 23 Abs. 1 KStG · Jahresüberschuss · 150.000 € · KSt, SolZ, GewSt · + 45.000 € · vGA · + 15.000 € · Dividende (20 %) · − 20.000 € · 5 % davon · + 1.000 € · zvE · 191.000 € · KSt 15 % · 28.650 €"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "5 · Verlust und Steuersatz · Verlustvortrag: 1 Mio. € voll, Rest zu 70 %. · § 10d Abs. 2 S. 1 EStG · KSt 15 % bis VZ 2027, ab 2028 sinkt der Satz jährlich. · § 23 Abs. 1 KStG · Dazu 5,5 % Solidaritätszuschlag. · § 4 S. 1 SolZG · Ab 2028 weniger?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Beispiel: zvE 191.000 €, KSt 28.650 € · Gewinn + Zurechnungen − Steuerfreies − Verlust · Steuerbilanz als Start, · Steuern wieder rein, · § 8b raus, 5 % rein, · Verlust zuletzt. · Speichern für Klausur 2 · Welcher Schritt fehlt? · Weiterwischen: KStG + R 7.1 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "§§ 7, 8, 23 KStG (Auszug) · Basis · Einkommen = Kern · EStG gilt mit · Arvelo: 15 % · Weiterwischen: R 7.1 Abs. 1 KStR · das Schema der Verwaltung"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "R 7.1 Abs. 1 S. 2 KStR (Auszug) · vGA · Steuern · Dividenden · Verlust zuletzt · Steuern vom Einkommen und GewSt · stecken in Zeile 14"
+    }
+  ]
+}

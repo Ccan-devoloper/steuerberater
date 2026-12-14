@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-aufb-erbst-v-19",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Lohnsumme",
+    "verfehlt?"
+  ],
+  "norm": "§ 13a Abs. 3 ErbStG",
+  "punkte": [
+    [
+      "Fünf Jahre zusammen mindestens 400 % der Ausgangslohnsumme.",
+      "ok",
+      "§ 13a Abs. 3 S. 1 ErbStG"
+    ],
+    [
+      "Weniger: Abschlag sinkt rückwirkend im selben Verhältnis.",
+      "warn",
+      "§ 13a Abs. 3 S. 5 ErbStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Erbschaftsteuer",
+    "Norm des Tages",
+    "Lohnsumme",
+    "verfehlt?",
+    "§ 13a Abs. 3 ErbStG",
+    "Fünf Jahre zusammen mindestens 400 % der Ausgangslohnsumme.",
+    "§ 13a Abs. 3 S. 1 ErbStG",
+    "Weniger: Abschlag sinkt rückwirkend im selben Verhältnis.",
+    "§ 13a Abs. 3 S. 5 ErbStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

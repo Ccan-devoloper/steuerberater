@@ -1,0 +1,49 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Zweiter Anlauf",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "ueberzeile": "Lernstrategie",
+  "titel": [
+    "Zweiter Anlauf:",
+    "Echtzeit üben"
+  ],
+  "punkte": [
+    [
+      "Jede Woche eine Klausur.",
+      "ok",
+      null
+    ],
+    [
+      "Sechs Stunden am Stück.",
+      "ok",
+      null
+    ],
+    [
+      "Fehler in eine Liste.",
+      "warn",
+      null
+    ]
+  ],
+  "icon": "tabler:clock-hour-4",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Zweiter Anlauf",
+    "Lernstrategie",
+    "Zweiter Anlauf:",
+    "Echtzeit üben",
+    "Jede Woche eine Klausur.",
+    "Sechs Stunden am Stück.",
+    "Fehler in eine Liste."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
