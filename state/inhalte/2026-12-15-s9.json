@@ -1,0 +1,59 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-aufb-ao-jacobs-7-7",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "§ 173 AO:",
+    "wessen Wissen?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Es zählt die",
+        null
+      ]
+    ],
+    [
+      [
+        "Veranlagungsstelle",
+        "a"
+      ]
+    ],
+    [
+      [
+        "samt ",
+        null
+      ],
+      [
+        "Akte",
+        "b"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 173 Abs. 1 AO",
+  "sichtbareTexte": [
+    "Abgabenordnung",
+    "Merksatz",
+    "§ 173 AO:",
+    "wessen Wissen?",
+    "Es zählt die",
+    "Veranlagungsstelle",
+    "samt Akte.",
+    "§ 173 Abs. 1 AO"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

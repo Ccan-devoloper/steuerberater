@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Sachverhalt",
+    "in Farben"
+  ],
+  "punkte": [
+    [
+      "Beträge gelb markieren.",
+      "ok",
+      null
+    ],
+    [
+      "Daten und Fristen rot.",
+      "ok",
+      null
+    ],
+    [
+      "Aufgabe am Ende zuerst lesen.",
+      "warn",
+      null
+    ]
+  ],
+  "icon": "tabler:highlight",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Sachverhalt",
+    "in Farben",
+    "Beträge gelb markieren.",
+    "Daten und Fristen rot.",
+    "Aufgabe am Ende zuerst lesen."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

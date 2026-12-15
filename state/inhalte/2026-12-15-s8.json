@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-karte-k3-27",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Grundstück",
+    "zurückbehalten?"
+  ],
+  "punkte": [
+    [
+      "Zum Buchwert in einen anderen Betrieb.",
+      "warn",
+      "§ 6 Abs. 5 S. 2 EStG"
+    ],
+    [
+      "Dann keine Tarifbegünstigung.",
+      "nein",
+      "H 16 (4) EStH"
+    ]
+  ],
+  "icon": "tabler:building-warehouse",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Klausurtipp",
+    "Grundstück",
+    "zurückbehalten?",
+    "Zum Buchwert in einen anderen Betrieb.",
+    "§ 6 Abs. 5 S. 2 EStG",
+    "Dann keine Tarifbegünstigung.",
+    "H 16 (4) EStH"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

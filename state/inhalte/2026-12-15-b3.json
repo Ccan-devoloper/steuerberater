@@ -1,0 +1,64 @@
+{
+  "format": "reel",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-aufb-ao-jacobs-7-5",
+  "caption": "Schlichter Änderungsantrag oder Einspruch – was ist klüger? ⚖️\n\n▸ Schlichter Antrag: formlos; zugunsten des Steuerpflichtigen nur, soweit er vor Ablauf der Einspruchsfrist gestellt ist. Was bis dahin nicht konkret beantragt ist, ist verloren (§ 172 Abs. 1 S. 1 Nr. 2 Buchst. a AO).\n▸ Einspruch: innerhalb eines Monats (§ 355 Abs. 1 S. 1 AO), schriftlich oder elektronisch (§ 357 Abs. 1 S. 1 AO); er kann bis zur Entscheidung erweitert werden, das Finanzamt prüft die Sache in vollem Umfang (§ 367 Abs. 2 S. 1 AO).\n▸ Aussetzung der Vollziehung setzt einen angefochtenen Verwaltungsakt voraus (§ 361 Abs. 2 S. 1 AO).\n▸ Risiko: Verböserung, aber nur nach Hinweis mit Gelegenheit zur Äußerung (§ 367 Abs. 2 S. 2 AO); dann kann der Einspruch zurückgenommen werden (§ 362 Abs. 1 S. 1 AO).\n▸ Falsch bezeichnet? Unrichtige Bezeichnung des Einspruchs schadet nicht (§ 357 Abs. 1 S. 3 AO).\n\nSpeichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#abgabenordnung"
+  ],
+  "quellen": [
+    "§ 172 Abs. 1 S. 1 Nr. 2 Buchst. a AO",
+    "§ 355 Abs. 1 S. 1 AO",
+    "§ 357 Abs. 1 AO",
+    "§ 367 Abs. 2 S. 1, 2 AO",
+    "§ 361 Abs. 2 S. 1 AO",
+    "§ 362 Abs. 1 S. 1 AO"
+  ],
+  "slug": "2026-12-15-b3",
+  "kurztitel": "Schlichter Änderungsantrag oder Einspruch – was ist klüger?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "gegensatz",
+  "hookStil": "knall",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Antrag statt Einspruch?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Schlichter Antrag"
+    },
+    {
+      "art": "schritt",
+      "titel": "Einspruch"
+    },
+    {
+      "art": "schritt",
+      "titel": "Das Risiko"
+    }
+  ],
+  "sprecher": [
+    "Ein schlichter Änderungsantrag ist immer die bessere Wahl? Nein! Oft ist der Einspruch klüger.",
+    "Der schlichte Antrag ist formlos. Aber was du bis zum Fristende nicht konkret beantragst, ist später verloren.",
+    "Den Einspruch kannst du bis zur Entscheidung erweitern. Und nur er öffnet die Aussetzung der Vollziehung.",
+    "Sein Risiko: Das Finanzamt prüft den ganzen Fall neu und darf nach einem Hinweis verbösern.",
+    "Merke: Antrag starr, Einspruch flexibel, aber mit Verböserungsrisiko."
+  ],
+  "dauerS": 36.038,
+  "tempo": 1
+}

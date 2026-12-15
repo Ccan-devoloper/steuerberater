@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-12",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: nur bis",
+    "800.000 € Umsatz"
+  ],
+  "optionen": [
+    "Generell verboten",
+    "Erlaubt bei Vorjahresumsatz bis 800.000 €",
+    "Ohne jede Grenze erlaubt"
+  ],
+  "richtig": 1,
+  "text": "Maßgeblich ist der Gesamtumsatz des Ausstellers im Vorjahr. Übermittlung bis 31.12.2027.",
+  "norm": "§ 27 Abs. 38 Nr. 2 UStG",
+  "pairId": "ust-quiz-ust-12",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Auflösung",
+    "B: nur bis",
+    "800.000 € Umsatz",
+    "Generell verboten",
+    "Erlaubt bei Vorjahresumsatz bis 800.000 €",
+    "Ohne jede Grenze erlaubt",
+    "Maßgeblich ist der Gesamtumsatz des Ausstellers im Vorjahr. Übermittlung bis 31.12.2027.",
+    "§ 27 Abs. 38 Nr. 2 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

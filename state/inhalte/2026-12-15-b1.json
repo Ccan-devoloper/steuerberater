@@ -1,0 +1,87 @@
+{
+  "format": "rechenweg",
+  "fach": "gewst",
+  "klausur": 2,
+  "fachLabel": "Gewerbesteuer",
+  "themaId": "gewst-aufb-gewst-ks-08",
+  "caption": "Gewerbesteuer-Zerlegung: Wie wird der Messbetrag auf die Gemeinden verteilt? Der Rechenweg.\n\n1. Betriebsstätten in mehreren Gemeinden: Der Steuermessbetrag wird zerlegt (§ 28 Abs. 1 S. 1 GewStG).\n2. Maßstab: Verhältnis der Arbeitslöhne je Gemeinde zur Summe aller Arbeitslöhne (§ 29 Abs. 1 Nr. 1 GewStG). Ausbildungsvergütungen zählen nicht (§ 31 Abs. 2 GewStG).\n3. Bei Unternehmen, die keine juristische Person betreibt, werden für die tätigen Unternehmer insgesamt 25.000 € angesetzt (§ 31 Abs. 5 GewStG).\n4. Arbeitslöhne je Gemeinde auf volle 1.000 € abrunden (§ 29 Abs. 3 GewStG).\n5. Jede Gemeinde wendet ihren Hebesatz auf ihren Zerlegungsanteil an (§ 16 Abs. 1 GewStG).\n\nBeispiel: Nordstadt 350.800 € + 25.000 € = 375.800 € → 375.000 €; Südheim 125.600 € → 125.000 €. Messbetrag 8.000 €: Nordstadt 6.000 €, Südheim 2.000 €. Bei 400 % und 320 %: 24.000 € + 6.400 € = 30.400 €.\n\nÜber die Zerlegung ergeht ein eigener Bescheid (§ 188 Abs. 1 AO); Einwände gegen den Anteil richten sich gegen diesen Bescheid (§ 351 Abs. 2 AO).\n\nZum Schluss: §§ 29, 31 GewStG zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#gewerbesteuer"
+  ],
+  "quellen": [
+    "§ 28 Abs. 1 S. 1 GewStG",
+    "§ 29 Abs. 1 Nr. 1, Abs. 3 GewStG",
+    "§ 31 Abs. 2, 5 GewStG",
+    "§ 16 Abs. 1 GewStG",
+    "§§ 184, 188 Abs. 1 AO",
+    "§ 351 Abs. 2 AO"
+  ],
+  "slug": "2026-12-15-b1",
+  "kurztitel": "Zerlegung: Wie wird der Messbetrag auf Gemeinden verteilt?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Rechenweg",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Rechenweg",
+      "text": "Rechenweg · Messbetrag · zerlegen · §§ 28, 29 GewStG · mit Zahlen · + Markier-Guide § 29 GewStG · Messbetrag · 8.000 € · 2 Gemeinden",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Zerlegen in 5 Schritten · Betriebsstätten je Gemeinde · § 28 Abs. 1 S. 1 GewStG · Arbeitslöhne summieren · § 29 Abs. 1 Nr. 1, § 31 GewStG · Unternehmerlohn 25.000 € · § 31 Abs. 5 GewStG · Abrunden, Verhältnis bilden · § 29 Abs. 3 GewStG · Anteil mal Hebesatz · § 16 Abs. 1 GewStG · Am Ende: § 29 GewStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Der Fall · Ilvy führt einen Handwerksbetrieb mit Betriebsstätten in Nordstadt und Südheim. · Gewerbesteuer-Messbetrag: 8.000 €. Ilvy arbeitet selbst in Nordstadt. · Wer bekommt was?"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Löhne je Gemeinde · § 31 Abs. 5 GewStG · § 29 Abs. 3 GewStG · Nordstadt, Löhne · 350.800 € · Unternehmerlohn · + 25.000 € · Nordstadt, gerundet · 375.000 € · Südheim, Löhne · 125.600 € · Südheim, gerundet · 125.000 € · Azubi-Vergütungen zählen nicht"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Jetzt du · Welchen Anteil am Messbetrag von 8.000 € erhält Nordstadt? · Und wie viel Gewerbesteuer bei 400 % Hebesatz? · Erst rechnen, dann weiterwischen · Dein Ergebnis?"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Lösung · § 29 Abs. 1 Nr. 1 GewStG · § 16 Abs. 1 GewStG · Summe gerundet · 500.000 € · Nordstadt 375/500 · 6.000 € · Südheim 125/500 · 2.000 € · Nordstadt × 400 % · 24.000 € · Südheim × 320 % · 6.400 € · Gewerbesteuer gesamt: 30.400 €"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Nicht die Steuer zerlegen · Zerlegt wird der Messbetrag, nicht die Gewerbesteuer. · § 28 Abs. 1 S. 1 GewStG · Erst danach wendet jede Gemeinde ihren eigenen Hebesatz an. · § 16 Abs. 1 GewStG · Reihenfolge!"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Die Bescheidkette · Messbescheid des Finanzamts, dann Zerlegungsbescheid. · §§ 184, 188 Abs. 1 AO · Auf dieser Basis setzt jede Gemeinde die Gewerbesteuer fest. · § 16 Abs. 1 GewStG · Einwände gegen den Anteil: gegen den Zerlegungsbescheid. · § 351 Abs. 2 AO · Drei Bescheide"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Nordstadt 6.000 €, Südheim 2.000 € · GewSt: 24.000 € + 6.400 € = 30.400 € · Löhne je Gemeinde, · 25.000 € für Ilvy, · abrunden, verteilen, · Hebesatz zuletzt. · Speichern für Klausur 2 · Richtig gerechnet? · Weiterwischen: § 29 GewStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "§§ 29, 31 GewStG (Auszug) · Lohnschlüssel · abrunden! · fiktiver Lohn · Azubis raus: § 31 Abs. 2 GewStG · Ausbildungsvergütungen zählen nicht mit"
+    }
+  ]
+}

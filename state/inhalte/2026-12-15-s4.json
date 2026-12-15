@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-12",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Papierrechnung B2B",
+    "für Umsätze 2027?"
+  ],
+  "optionen": [
+    "Generell verboten",
+    "Erlaubt bei Vorjahresumsatz bis 800.000 €",
+    "Ohne jede Grenze erlaubt"
+  ],
+  "pairId": "ust-quiz-ust-12",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Prüfungsfrage",
+    "Papierrechnung B2B",
+    "für Umsätze 2027?",
+    "Generell verboten",
+    "Erlaubt bei Vorjahresumsatz bis 800.000 €",
+    "Ohne jede Grenze erlaubt",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

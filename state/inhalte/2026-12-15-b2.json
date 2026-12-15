@@ -1,0 +1,86 @@
+{
+  "format": "kurzvortrag",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-aufb-bil-melzer-ue-18",
+  "caption": "Kurzvortrag für die mündliche Prüfung: Gebäudeabriss – Aufwand oder Anschaffungskosten? So füllst du 10 Minuten.\n\nGliederung: Einstieg (1 Min.), Grundlagen (2 Min.), drei Fallgruppen (4 Min.), Beispiel (2 Min.), Fazit (1 Min.).\n\nKernaussagen:\n▸ Anschaffungs- und Herstellungskosten (§ 255 Abs. 1, 2 HGB, § 6 Abs. 1 Nr. 1, 2 EStG).\n▸ Ohne Abrissabsicht (selbst errichtet oder ohne Absicht erworben): Absetzung für außergewöhnliche Abnutzung auf den Restbuchwert und Abbruchkosten sofort als Betriebsausgabe (§ 7 Abs. 4 S. 3 i. V. m. Abs. 1 S. 7 EStG; H 6.4 EStH „Abbruchkosten“).\n▸ Erwerb mit Abrissabsicht, Gebäude nicht verbraucht: Restbuchwert und Abbruchkosten sind Herstellungskosten des neuen Wirtschaftsguts, wenn ein enger wirtschaftlicher Zusammenhang mit der Herstellung besteht, sonst Anschaffungskosten des Grund und Bodens. War das Gebäude beim Erwerb objektiv wertlos, entfällt der volle Kaufpreis auf den Grund und Boden (H 6.4 EStH).\n▸ Beginnt der Abriss innerhalb von drei Jahren nach dem Erwerb, spricht der Beweis des ersten Anscheins für eine Abrissabsicht (H 6.4 EStH).\n\nTypische Nachfragen, kurz beantwortet:\n▸ Einlage in Abrissabsicht: Wert des eingelegten Gebäudes und Abbruchkosten gehören zu den Herstellungskosten des neuen Gebäudes (H 6.4 EStH).\n▸ Erlöse aus Abbruchmaterial mindern die Abbruchkosten.\n▸ Rechtsgrundlage der Ausbuchung: § 7 Abs. 4 S. 3 i. V. m. Abs. 1 S. 7 EStG.\n\nHinweis: In der mündlichen Prüfung stehen dir keine Richtlinien und Hinweise zur Verfügung (§ 26 Abs. 3, 6 DVStB regeln Vortrag und Themenwahl). Die Fallgruppen musst du kennen.\n\nZum Schluss: § 7 EStG zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§ 255 Abs. 1, 2 HGB",
+    "§ 6 Abs. 1 Nr. 1, 2 EStG",
+    "§ 7 Abs. 1 S. 7, Abs. 4 S. 3 EStG",
+    "H 6.4 EStH (Abbruchkosten)",
+    "§ 26 Abs. 3, 6 DVStB"
+  ],
+  "slug": "2026-12-15-b2",
+  "kurztitel": "Gebäudeabriss: Aufwand oder Teil der Anschaffungskosten?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Kurzvortrag",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Kurzvortrag",
+      "text": "Kurzvortrag · Gebäudeabriss: · Aufwand? · H 6.4 EStH · in 10 Minuten · + Markier-Guide § 7 EStG",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Gliederung: 10 Minuten · Einstieg · 1 Min. · Fallfrage stellen · Grundlagen · 2 Min. · § 255 Abs. 1, 2 HGB · Drei Fallgruppen · 4 Min. · H 6.4 EStH · Beispiel · 2 Min. · eine Rechnung, ein Ergebnis · Fazit · 1 Min. · Kernsatz wiederholen · Am Ende: § 7 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Einstieg und Grundlagen · Fallfrage: Wohin mit Restbuchwert und Abbruchkosten, wenn ein Gebäude fällt? · Anschaffungs- und Herstellungskosten: Aufwand, um ein Wirtschaftsgut zu erwerben oder zu schaffen. · § 255 Abs. 1 S. 1, Abs. 2 S. 1 HGB · Restbuchwert: Absetzung für außergewöhnliche Abnutzung. · § 7 Abs. 4 S. 3, Abs. 1 S. 7 EStG · Erst die Frage!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Ohne oder mit Absicht? · Ohne Abrissabsicht · Selbst gebaut oder ohne Absicht gekauft · Restwert und Abbruch: sofort Aufwand · H 6.4 EStH · Mit Abrissabsicht · Gekauft, um abzureißen · Kosten gehen in Neubau oder Boden · H 6.4 EStH · Was wollte der Käufer?"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Mit Absicht: der Zustand · Gebäude noch nutzbar, Neubau folgt: Restwert und Abbruch sind Herstellungskosten des Neubaus. · H 6.4 EStH · Kein enger Zusammenhang mit einem Neubau: Anschaffungskosten des Bodens. · Gebäude objektiv wertlos: ganzer Kaufpreis auf den Boden. · Zustand prüfen"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Indiz: drei Jahre · Beginnt der Abriss innerhalb von drei Jahren nach dem Kauf, spricht der erste Anschein für Abrissabsicht. · H 6.4 EStH · Der Anschein lässt sich widerlegen, etwa durch einen ungewöhnlichen Verlauf nach dem Kauf. · Nur ein Indiz"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Beispiel: Abriss nach 14 Monaten · H 6.4 EStH · Absicht da, Gebäude nutzbar · ja · Restbuchwert Halle · 147.000 € · Abbruchkosten · + 33.000 € · HK Neubau · 180.000 € · Aufwand im Abrissjahr · 0 € · Ohne Absicht: 180.000 € sofort Aufwand"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Typische Nachfragen · Gebäude aus dem Privatvermögen in Abrissabsicht eingelegt? · Wohin mit Erlösen aus verkauftem Abbruchmaterial? · Welche Norm trägt die Ausbuchung des Restwerts? · Antworten in der Beschreibung · Noch Fragen?"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Kern in einem Satz: · Ohne Absicht Aufwand, mit Absicht Neubau oder Boden · Absicht prüfen, · Zustand prüfen, · Neubau oder Boden, · 3 Jahre als Indiz. · Speichern für Klausur 3 · Schaffst du es in 10 Minuten? · Weiterwischen: § 7 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "§ 7 EStG (Auszug) · Restwert raus · Gegenstück · gilt auch für Gebäude · Fallgruppen: H 6.4 EStH · In der Mündlichen nur im Kopf: Hinweise sind nicht zugelassen"
+    }
+  ]
+}
