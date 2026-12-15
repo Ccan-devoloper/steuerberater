@@ -1,0 +1,720 @@
+{
+  "datum": "2026-12-29",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "rechenweg",
+        "themaId": "ust-aufb-ust-m-b05-6",
+        "themaTitel": "B2B-Dienstleistung: Wo liegt der Ort nach § 3a Abs. 2 UStG?",
+        "fach": "ust",
+        "klausur": 1
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "kurzvortrag",
+        "themaId": "istr-aufb-istr-gh-4-30",
+        "themaTitel": "Freistellung oder Anrechnung: Was entscheidet der Methodenartikel?",
+        "fach": "istr",
+        "klausur": 2
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "umwst-aufb-umw-ks-1-01",
+        "themaTitel": "Warum braucht man für steuerneutrale Umwandlungen das UmwStG?",
+        "fach": "umwst",
+        "klausur": 3
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "bilanz-quiz-k3-11"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "bilanz-quiz-k3-11"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "erbst-modul-erbst-507"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "tipp"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "kst-karte-kst-9"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "bilanz-karte-k3-17"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "rechenweg",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-aufb-ust-m-b05-6",
+      "caption": "Beratung aus Wien für einen Shop in Leipzig: Wo liegt der Ort, wer zahlt? Der Rechenweg für Klausur 1.\n\n1. Vorrangige Sonderregeln ausschließen, etwa Grundstücksleistungen, kurzfristige Vermietung von Beförderungsmitteln (§ 3a Abs. 3 Nr. 1, 2 UStG) oder Personenbeförderung (§ 3b Abs. 1 S. 1 UStG).\n2. Leistung an einen Unternehmer für dessen Unternehmen: Ort ist, von wo aus der Empfänger sein Unternehmen betreibt; bei Leistung an eine Betriebsstätte deren Ort (§ 3a Abs. 2 S. 1, 2 UStG).\n3. Ort im Inland, leistender Unternehmer im übrigen Gemeinschaftsgebiet ansässig: Der unternehmerische Empfänger schuldet die Steuer; sie entsteht mit Ablauf des Voranmeldungszeitraums der Leistung (§ 13b Abs. 1, 5 S. 1 UStG).\n4. Vorsteuerabzug in gleicher Höhe (§ 15 Abs. 1 S. 1 Nr. 4 UStG).\n\nBeispiel: 6.000 € netto → 1.140 € Steuer und 1.140 € Vorsteuer, Zahllast 0 €.\nUmgekehrt (Leistung an einen Unternehmer in Frankreich): in Deutschland nicht steuerbar, Rechnung mit Hinweis „Steuerschuldnerschaft des Leistungsempfängers“ bis zum 15. des Folgemonats (§ 14a Abs. 1 S. 1, 2 UStG), Angabe in der Zusammenfassenden Meldung (§ 18a Abs. 2 UStG).\n\nZum Schluss: § 3a Abs. 2, § 13b Abs. 1, 5 UStG zum Markieren. Speichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#umsatzsteuer"
+      ],
+      "quellen": [
+        "§ 1 Abs. 1 Nr. 1 UStG",
+        "§ 3a Abs. 2 S. 1, 2, Abs. 3 Nr. 1, 2 UStG",
+        "§ 3b Abs. 1 S. 1 UStG",
+        "§ 13b Abs. 1, 5 S. 1 UStG",
+        "§ 15 Abs. 1 S. 1 Nr. 4 UStG",
+        "§ 14a Abs. 1 S. 1, 2 UStG",
+        "§ 18a Abs. 2 UStG"
+      ],
+      "slug": "2026-12-29-b1",
+      "kurztitel": "B2B-Dienstleistung: Wo liegt der Ort nach § 3a Abs. 2 UStG?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Rechenweg",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Rechenweg",
+          "text": "Rechenweg · Beratung · aus Wien · § 3a Abs. 2 UStG · Wer zahlt? · + Markier-Guide §§ 3a, 13b UStG · Rechnung · 6.000 € · ohne Steuer",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Der Rechenweg in 4 Schritten · Sonderregel ausschließen · § 3a Abs. 3 UStG, § 3b UStG · Grundstück, Beförderung, Fahrzeug? · Kunde Unternehmer? · § 3a Abs. 2 S. 1 UStG · Leistung für sein Unternehmen · Ort und Schuldner · § 13b Abs. 1, 5 S. 1 UStG · Inland: Kunde schuldet · Steuer und Vorsteuer · § 15 Abs. 1 S. 1 Nr. 4 UStG · Zahllast meist 0 € · Am Ende: §§ 3a, 13b UStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Der Fall · Tilda betreibt in Leipzig einen Onlineshop und versteuert regulär. · Eine Wiener Agentur berät sie im Mai zur Werbung. Rechnung: 6.000 € ohne Steuer. · Wo ist der Ort, und wer schuldet wie viel? · Ich bin Tilda."
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "1 · Erst die Sonderregeln · Grundstücksleistung oder kurzfristige Fahrzeugmiete? Dann gilt die Sonderregel. · § 3a Abs. 3 Nr. 1, 2 UStG · Personenbeförderung: dort, wo gefahren wird. · § 3b Abs. 1 S. 1 UStG · Werbeberatung: keine Sonderregel, also Grundregel. · Zuerst ausschließen!"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "2 und 3 · Ort und Schuldner · Leistung an Unternehmerin für ihr Unternehmen: Ort ist, von wo sie es betreibt. · § 3a Abs. 2 S. 1 UStG · Leipzig: Inland, steuerbar und steuerpflichtig. · § 1 Abs. 1 Nr. 1 UStG · Agentur aus der EU: Tilda schuldet die Steuer. · § 13b Abs. 1, 5 S. 1 UStG · Ich zahle die Steuer?"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "4 · Tildas Voranmeldung · § 13b Abs. 1 UStG · § 15 Abs. 1 S. 1 Nr. 4 UStG · Bemessungsgrundlage · 6.000 € · Steuer 19 %, geschuldet · 1.140 € · Vorsteuer · −1.140 € · Zahllast · 0 € · Null – aber melden!"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Jetzt du · Umgekehrt: Tilda berät einen Händler in Lyon und berechnet 2.000 €. · Deutsche Steuer? Und was muss sie bei Rechnung und Meldung beachten? · Jetzt in die andere Richtung."
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "Lösung · Ort in Frankreich, in Deutschland nicht steuerbar. · § 3a Abs. 2 S. 1 UStG · Rechnung mit „Steuerschuldnerschaft des Leistungsempfängers“, bis zum 15. des Folgemonats. · § 14a Abs. 1 S. 1, 2 UStG · In die Zusammenfassende Meldung. · § 18a Abs. 2 UStG · Der Kunde zahlt dort."
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "6.000 € netto: 1.140 € Steuer, 1.140 € Vorsteuer · Zahllast 0 € · Sonderregel zuerst, · Kunde bestimmt den Ort, · Inland: Kunde schuldet, · Ausland: Meldung. · Speichern für Klausur 1 · Sonderregel geprüft? · Weiterwischen: §§ 3a, 13b UStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Umsatzsteuer",
+          "text": "§§ 3a, 13b UStG (Auszug) · Sonderregeln vorher · Sitz des Kunden · Ende Mai · Tilda schuldet · Tilda: 1.140 € − 1.140 € = 0 € · Vorsteuer im selben Monat"
+        }
+      ]
+    },
+    "b2": {
+      "format": "kurzvortrag",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Internationales Steuerrecht",
+      "themaId": "istr-aufb-istr-gh-4-30",
+      "caption": "Kurzvortrag für die mündliche Prüfung: Freistellung oder Anrechnung – was entscheidet der Methodenartikel? Ein Aufbau für 10 Minuten.\n\n1. Einstieg: Wohnsitzstaat und der andere Vertragsstaat greifen auf dieselben Einkünfte zu.\n2. Verteilungsartikel (Art. 6 bis 21 OECD-MA): Darf der andere Staat besteuern?\n3. Freistellung (Art. 23 A Abs. 1 OECD-MA): Die Einkünfte bleiben in Deutschland außer Ansatz, wirken aber über den Progressionsvorbehalt auf den Steuersatz (§ 32b Abs. 1 S. 1 Nr. 3, Abs. 2 S. 1 Nr. 2 EStG).\n4. Anrechnung (Art. 23 B Abs. 1 OECD-MA): Die Einkünfte werden voll erfasst, die abkommensgemäße Auslandsteuer wird angerechnet, höchstens bis zur anteiligen deutschen Steuer (§ 34c Abs. 6 S. 2 i. V. m. Abs. 1 S. 2 bis 5 EStG).\n5. Fazit und Ausblick: Maßgeblich ist das konkrete Abkommen; die Freistellung kann nach § 50d Abs. 9 S. 1 Nr. 1 EStG entfallen.\n\nBeispiel: 60.000 € zu versteuerndes Einkommen, 20.000 € freigestellt → Steuersatz aus 80.000 €, angewendet auf 60.000 €.\n\nZum Schluss: § 32b EStG zum Markieren. Speichern für die mündliche Prüfung 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#internationalessteuerrecht"
+      ],
+      "quellen": [
+        "Art. 6 bis 21 OECD-MA",
+        "Art. 23 A, 23 B OECD-MA",
+        "§ 32b Abs. 1 S. 1 Nr. 3, Abs. 2 S. 1 Nr. 2 EStG",
+        "§ 34c Abs. 6 S. 2 EStG",
+        "§ 50d Abs. 9 S. 1 Nr. 1 EStG"
+      ],
+      "slug": "2026-12-29-b2",
+      "kurztitel": "Freistellung oder Anrechnung: Was entscheidet der Methodenartikel?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Kurzvortrag",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Kurzvortrag",
+          "text": "Kurzvortrag · Freistellung? · Anrechnung? · Art. 23 A, 23 B OECD-MA · in 10 Minuten · + Markier-Guide § 32b EStG",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "Dein Vortrag in 5 Teilen · Einstieg: das Problem · Verteilungsartikel zuerst · Art. 6 bis 21 OECD-MA · Freistellung mit Satz · Art. 23 A OECD-MA, § 32b EStG · Anrechnung mit Grenze · Art. 23 B OECD-MA, § 34c Abs. 6 EStG · Fazit und Ausblick · § 50d Abs. 9 EStG · Am Ende: § 32b EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "1 · Einstieg · Zwei Staaten greifen auf dieselben Einkünfte zu. · Das Abkommen löst das in zwei Stufen. · Leitsatz: Der Verteilungsartikel sagt wer, der Methodenartikel wie. · Erst die Frage stellen."
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "2 · Verteilungsartikel · Er klärt, ob der andere Staat besteuern darf. · Art. 6 bis 21 OECD-MA · Erst danach fragt der Wohnsitzstaat, wie er die Doppelbesteuerung beseitigt. · Art. 23 A, 23 B OECD-MA · Nie die Steuerfreiheit direkt aus dem Verteilungsartikel ableiten. · Reihenfolge zeigen!"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "3 und 4 · Die Methoden · Freistellung · Einkünfte bleiben außen vor · Art. 23 A Abs. 1 OECD-MA · Aber sie wirken auf den Steuersatz · § 32b Abs. 1 S. 1 Nr. 3 EStG · Anrechnung · Einkünfte voll erfasst · Art. 23 B Abs. 1 OECD-MA · Auslandsteuer angerechnet, gedeckelt · § 34c Abs. 6 S. 2 EStG · Welches DBA?"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "Beispiel für den Vortrag · § 32b Abs. 2 S. 1 Nr. 2 EStG · Zu versteuerndes Einkommen · 60.000 € · Freigestellt (nur für den Satz) · 20.000 € · Steuersatz ermittelt aus · 80.000 € · Satz angewendet auf · 60.000 € · Ein Beispiel, das man frei erzählen kann"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "5 · Fazit und Ausblick · Welche Methode gilt, steht im konkreten Abkommen, nicht im Muster. · Freistellung kann entfallen, wenn der andere Staat das Abkommen anders anwendet. · § 50d Abs. 9 S. 1 Nr. 1 EStG · Schlusssatz: Freistellung schont die Basis, nicht den Steuersatz. · Mit Ausblick enden."
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "Deine 10 Minuten · 0–1 · Einstieg, Problem · 1–3 · Verteilungsartikel · 3–6 · Freistellung, Beispiel · 6–8 · Anrechnung · 8–10 · Fazit, Ausblick"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "Freistellung: Basis ohne, Satz mit Auslandseinkünften · Anrechnung: alles erfassen, Auslandsteuer abziehen · Wer darf: Verteilung, · Wie: Methodenartikel, · Freistellung + Satz, · Anrechnung + Grenze. · Speichern für die Mündliche · Welches Thema als Nächstes? · Weiterwischen: § 32b EStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Internationales Steuerrecht",
+          "text": "§ 32b EStG (Auszug) · DBA-frei · Rechtsfolge · auch negativ · Mündliche Prüfung: · Gesetz ja, Richtlinien nein"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": "umwst-aufb-umw-ks-1-01",
+      "caption": "Buchwert fortgeführt = steuerneutral? Leider nein. 🏭\n\n▸ Geht ein Betrieb auf einen anderen Rechtsträger über, liegt ohne Sondernorm eine Veräußerung oder Aufgabe vor (§ 16 Abs. 1, 3 EStG); bei der Kapitalgesellschaft droht die Liquidationsbesteuerung (§ 11 KStG). Dass die Übernehmerin die Buchwerte fortführt, ändert daran nichts.\n▸ Das UmwStG ist die Ausnahme mit eigenem Anwendungsbereich (§ 1 UmwStG): Regelwert ist der gemeine Wert, Buch- oder Zwischenwert nur auf Antrag und unter Voraussetzungen (z. B. § 3 Abs. 1, 2 UmwStG; § 11 Abs. 1, 2 UmwStG).\n▸ Außerhalb des UmwStG helfen nur Einzelnormen, etwa die unentgeltliche Übertragung eines Betriebs zum Buchwert (§ 6 Abs. 3 S. 1 EStG).\n\nSpeichern für Klausur 3 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#umwandlungssteuerrecht"
+      ],
+      "quellen": [
+        "§ 1 UmwStG",
+        "§ 3 Abs. 1, 2 UmwStG",
+        "§ 11 Abs. 1, 2 UmwStG",
+        "§ 16 Abs. 1, 3 EStG",
+        "§ 11 KStG",
+        "§ 6 Abs. 3 S. 1 EStG"
+      ],
+      "slug": "2026-12-29-b3",
+      "kurztitel": "Warum braucht man für steuerneutrale Umwandlungen das UmwStG?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "gegensatz",
+      "hookStil": "kippen",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "Buchwerte weiter = neutral?"
+        },
+        {
+          "art": "schritt",
+          "titel": "Der Grundsatz"
+        },
+        {
+          "art": "schritt",
+          "titel": "Das UmwStG"
+        },
+        {
+          "art": "schritt",
+          "titel": "Außerhalb des UmwStG"
+        }
+      ],
+      "sprecher": [
+        "Die Übernehmerin führt die Buchwerte fort, also steuerneutral? Falsch. Ohne Sondernorm werden die Reserven aufgedeckt.",
+        "Wechselt ein Betrieb den Rechtsträger, gilt das als Veräußerung oder Aufgabe. Bei der GmbH droht die Liquidationsbesteuerung.",
+        "Neutral wird es erst über das Umwandlungssteuergesetz: gemeiner Wert als Regel, Buchwert nur auf Antrag.",
+        "Daneben helfen nur Einzelnormen, etwa die unentgeltliche Übertragung eines Betriebs.",
+        "Merke: Erst die Sondernorm, dann der Buchwert."
+      ],
+      "dauerS": 35.545,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-quiz-k3-11",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "Anzahlung erhalten:",
+        "Wann entsteht die USt?"
+      ],
+      "optionen": [
+        "Erst mit der Leistung",
+        "Mit der Zahlung",
+        "Mit der Rechnung"
+      ],
+      "pairId": "bilanz-quiz-k3-11",
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Prüfungsfrage",
+        "Anzahlung erhalten:",
+        "Wann entsteht die USt?",
+        "Erst mit der Leistung",
+        "Mit der Zahlung",
+        "Mit der Rechnung",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-quiz-k3-11",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "B: mit der",
+        "Zahlung"
+      ],
+      "optionen": [
+        "Erst mit der Leistung",
+        "Mit der Zahlung",
+        "Mit der Rechnung"
+      ],
+      "richtig": 1,
+      "text": "Genauer: mit Ablauf des Voranmeldungszeitraums, in dem die Anzahlung eingeht.",
+      "norm": "§ 13 Abs. 1 Nr. 1 Buchst. a S. 4 UStG",
+      "pairId": "bilanz-quiz-k3-11",
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Auflösung",
+        "B: mit der",
+        "Zahlung",
+        "Erst mit der Leistung",
+        "Mit der Zahlung",
+        "Mit der Rechnung",
+        "Genauer: mit Ablauf des Voranmeldungszeitraums, in dem die Anzahlung eingeht.",
+        "§ 13 Abs. 1 Nr. 1 Buchst. a S. 4 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Beratung aus Wien"
+      ],
+      "unter": "Rechenweg + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Neu im Feed",
+        "Beratung aus Wien",
+        "Rechenweg + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": "erbst-modul-erbst-507",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "ErbSt-Tarif:",
+        "knapp drüber?"
+      ],
+      "norm": "§ 19 ErbStG",
+      "punkte": [
+        [
+          "Satz aus Wertstufe und Steuerklasse ablesen.",
+          "ok",
+          "§ 19 Abs. 1 ErbStG"
+        ],
+        [
+          "Knapp über einer Grenze: Härteausgleich rechnen.",
+          "warn",
+          "§ 19 Abs. 3 ErbStG"
+        ]
+      ],
+      "sichtbareTexte": [
+        "Erbschaftsteuer",
+        "Norm des Tages",
+        "ErbSt-Tarif:",
+        "knapp drüber?",
+        "§ 19 ErbStG",
+        "Satz aus Wertstufe und Steuerklasse ablesen.",
+        "§ 19 Abs. 1 ErbStG",
+        "Knapp über einer Grenze: Härteausgleich rechnen.",
+        "§ 19 Abs. 3 ErbStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Internationales Steuerrecht",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Freistellung? Anrechnung?"
+      ],
+      "unter": "Kurzvortrag + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Internationales Steuerrecht",
+        "Neu im Feed",
+        "Freistellung? Anrechnung?",
+        "Kurzvortrag + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "tipp",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Klausurtechnik",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "ueberzeile": "Klausurtechnik",
+      "titel": [
+        "Jede Teilfrage:",
+        "Ergebnis zuerst"
+      ],
+      "punkte": [
+        [
+          "Ein Satz Ergebnis vorweg.",
+          "ok",
+          null
+        ],
+        [
+          "Dann Norm, Merkmale, Betrag.",
+          "ok",
+          null
+        ],
+        [
+          "Auch ohne Endzahl gibt es Teilpunkte.",
+          "ok",
+          null
+        ]
+      ],
+      "icon": "tabler:checklist",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Klausurtechnik",
+        "Klausurtechnik",
+        "Jede Teilfrage:",
+        "Ergebnis zuerst",
+        "Ein Satz Ergebnis vorweg.",
+        "Dann Norm, Merkmale, Betrag.",
+        "Auch ohne Endzahl gibt es Teilpunkte."
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-karte-kst-9",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Verein:",
+        "wo wird es teuer?"
+      ],
+      "punkte": [
+        [
+          "Nur der wirtschaftliche Geschäftsbetrieb ist steuerpflichtig.",
+          "warn",
+          "§ 5 Abs. 1 Nr. 9 S. 2 KStG"
+        ],
+        [
+          "Einnahmen bis 50.000 € mit USt: keine KSt, keine GewSt.",
+          "ok",
+          "§ 64 Abs. 3 AO"
+        ]
+      ],
+      "icon": "tabler:ball-football",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Klausurtipp",
+        "Verein:",
+        "wo wird es teuer?",
+        "Nur der wirtschaftliche Geschäftsbetrieb ist steuerpflichtig.",
+        "§ 5 Abs. 1 Nr. 9 S. 2 KStG",
+        "Einnahmen bis 50.000 € mit USt: keine KSt, keine GewSt.",
+        "§ 64 Abs. 3 AO"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "umwst",
+      "klausur": 3,
+      "fachLabel": "Umwandlungssteuerrecht",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Buchwert = steuerneutral?"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Umwandlungssteuerrecht",
+        "Neu im Feed",
+        "Buchwert = steuerneutral?",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-karte-k3-17",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Steuerbilanz:",
+        "abzinsen?"
+      ],
+      "zeilen": [
+        [
+          [
+            "Schulden",
+            "a"
+          ],
+          [
+            ": nicht mehr,",
+            null
+          ]
+        ],
+        [
+          [
+            "Rückstellungen",
+            "b"
+          ],
+          [
+            ":",
+            null
+          ]
+        ],
+        [
+          [
+            "weiter ",
+            null
+          ],
+          [
+            "5,5 %",
+            "c"
+          ],
+          [
+            ".",
+            null
+          ]
+        ]
+      ],
+      "norm": "§ 6 Abs. 1 Nr. 3, 3a Buchst. e EStG",
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Merksatz",
+        "Steuerbilanz:",
+        "abzinsen?",
+        "Schulden: nicht mehr,",
+        "Rückstellungen:",
+        "weiter 5,5 %.",
+        "§ 6 Abs. 1 Nr. 3, 3a Buchst. e EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-15T20:24:53Z",
+    "pfad": "vorproduktion/2026-12-29/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
