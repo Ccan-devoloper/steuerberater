@@ -1,0 +1,59 @@
+{
+  "format": "reel",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-modul-persg-4",
+  "caption": "Zweistufige Gewinnermittlung: Der Bilanzgewinn der KG ist nur die halbe Wahrheit. 🧮\n\n▸ Stufe 1: Gewinn laut Gesamthandsbilanz, verteilt nach dem Gewinnverteilungsschlüssel.\n▸ Stufe 2: Ergänzungsbilanzen der einzelnen Gesellschafter und der Sonderbereich: Vergütungen für Tätigkeit, Darlehen oder Überlassung von Wirtschaftsgütern gehören zu den gewerblichen Einkünften des Mitunternehmers (§ 15 Abs. 1 S. 1 Nr. 2 EStG).\n▸ Beispiel: 200.000 € Bilanzgewinn (Gehalt der Kommanditistin als Aufwand gebucht) + 60.000 € Sondervergütung − 4.000 € aus der Ergänzungsbilanz = 256.000 € Gewinn der Mitunternehmerschaft.\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#personengesellschaften"
+  ],
+  "quellen": [
+    "§ 15 Abs. 1 S. 1 Nr. 2 EStG"
+  ],
+  "slug": "2026-12-17-b3",
+  "kurztitel": "Zweistufige Gewinnermittlung bei Mitunternehmerschaften",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "quizfrage",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Gewinn der KG = Bilanzgewinn?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Stufe 1: die KG"
+    },
+    {
+      "art": "schritt",
+      "titel": "Stufe 2: Mara"
+    },
+    {
+      "art": "schritt",
+      "titel": "Gesamtgewinn"
+    }
+  ],
+  "sprecher": [
+    "Gewinn der KG gleich Bilanzgewinn? Falsch. Erst die zweite Stufe macht ihn komplett.",
+    "Stufe eins: Die KG weist zweihunderttausend Euro Gewinn aus. Darin ist Maras Geschäftsführergehalt als Aufwand gebucht.",
+    "Stufe zwei: Maras sechzigtausend Euro Gehalt sind Sondervergütung und kommen dazu. Ihre Ergänzungsbilanz bringt minus viertausend.",
+    "Steuerlicher Gesamtgewinn: zweihundertsechsundfünfzigtausend Euro.",
+    "Merke: Gesamthand plus Ergänzungsbilanz plus Sonderbereich."
+  ],
+  "dauerS": 36.103,
+  "tempo": 1
+}

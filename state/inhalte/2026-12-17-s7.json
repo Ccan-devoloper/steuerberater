@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Ergebnis",
+    "zuerst"
+  ],
+  "punkte": [
+    [
+      "Erst das Ergebnis nennen.",
+      "ok",
+      null
+    ],
+    [
+      "Dann die Norm, genau zitiert.",
+      "ok",
+      null
+    ],
+    [
+      "Kurz subsumieren, fertig.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:checkbox",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Ergebnis",
+    "zuerst",
+    "Erst das Ergebnis nennen.",
+    "Dann die Norm, genau zitiert.",
+    "Kurz subsumieren, fertig."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

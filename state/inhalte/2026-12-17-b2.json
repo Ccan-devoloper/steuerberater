@@ -1,0 +1,76 @@
+{
+  "format": "schema",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-3-13",
+  "caption": "Veranlagung Gebietsfremder: Was § 50 EStG alles streicht – das Prüfschema für Klausur 2.\n\n1. Inländische Einkünfte abgrenzen (§ 49 Abs. 1 EStG), z. B. Vermietung inländischer Grundstücke (§ 49 Abs. 1 Nr. 6 EStG).\n2. Abgeltung: Einkünfte mit Steuerabzug vom Arbeitslohn, vom Kapitalertrag oder nach § 50a sind grundsätzlich abgegolten (§ 50 Abs. 2 S. 1 EStG); Ausnahmen in § 50 Abs. 2 S. 2 EStG, etwa für Einkünfte eines inländischen Betriebs.\n3. Betriebsausgaben und Werbungskosten nur mit wirtschaftlichem Zusammenhang zu inländischen Einkünften (§ 50 Abs. 1 S. 1 EStG).\n4. Nicht anzuwenden u. a.: § 10 Abs. 1, 1a Nr. 1, 3, 4, Abs. 2 bis 6, §§ 10a, 10c, 16 Abs. 4, 24b, 32, 32a Abs. 6, 33 bis 33b, 35a, 35c EStG (§ 50 Abs. 1 S. 4 EStG). § 10b EStG ist nicht genannt, Spenden bleiben abziehbar.\n5. Tarif: Das zvE wird für die Tarifberechnung um den Grundfreibetrag erhöht (§ 50 Abs. 1 S. 2 EStG); Grundfreibetrag VZ 2026: 12.348 € (§ 32a Abs. 1 S. 2 Nr. 1 EStG).\n\nBeispiel: 30.000 € Miete − 8.000 € Werbungskosten − 1.000 € Spende = 21.000 € zvE; Tarif angewandt auf 33.348 €.\n\nZum Schluss: § 50 Abs. 1 EStG zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "§ 49 Abs. 1 Nr. 6 EStG",
+    "§ 50 Abs. 1 S. 1, 2, 4 EStG",
+    "§ 50 Abs. 2 S. 1, 2 EStG",
+    "§ 32a Abs. 1 S. 2 Nr. 1 EStG",
+    "§ 10b EStG"
+  ],
+  "slug": "2026-12-17-b2",
+  "kurztitel": "Veranlagung Gebietsfremder: Was § 50 EStG alles streicht",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · Was § 50 EStG · alles streicht · in 5 Schritten · + Markier-Guide § 50 EStG · zvE plus · 12.348 € · Grundfreibetrag",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "In 5 Schritten · Inländische Einkünfte · § 49 Abs. 1 EStG · Abgeltung prüfen · § 50 Abs. 2 EStG · Nur Inlandskosten abziehen · § 50 Abs. 1 S. 1 EStG · Abzüge streichen · § 50 Abs. 1 S. 4 EStG · Tarif mit Aufschlag · § 50 Abs. 1 S. 2 EStG · Am Ende: § 50 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Der Fall · Lieke wohnt in Utrecht und vermietet eine Wohnung in Köln. Ihre übrigen Einkünfte sind niederländisch. · Miete 30.000 €, Werbungskosten 8.000 €, Spende an einen deutschen Verein 1.000 €. · Was darf ich abziehen?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Rechenweg · § 49 Abs. 1 Nr. 6 EStG · § 50 Abs. 1 S. 2 EStG · Einkünfte V+V · 22.000 € · Spende (§ 10b bleibt) · − 1.000 € · zvE · 21.000 € · Grundfreibetrag · + 12.348 € · Tarif angewandt auf · 33.348 € · Steuer = Tarif auf 33.348 €"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Gestrichen · Die meisten Sonderausgaben, auch der Pauschbetrag. · § 50 Abs. 1 S. 4 EStG · Kinderfreibeträge, außergewöhnliche Belastungen, haushaltsnahe Leistungen. · §§ 32, 33 bis 33b, 35a EStG · Spenden bleiben abziehbar. · § 10b EStG · So viel weg?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Erst die Abgeltung prüfen · Lohn, Kapitalerträge und § 50a-Einkünfte sind durch den Steuerabzug grundsätzlich abgegolten. · § 50 Abs. 2 S. 1 EStG · Ausnahmen, etwa Einkünfte eines inländischen Betriebs. · § 50 Abs. 2 S. 2 Nr. 1 EStG · Gar nicht veranlagen?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Beispiel: Tarif auf 33.348 €, nicht auf 21.000 € · zvE + 12.348 € Grundfreibetrag (VZ 2026) · Inland sammeln, · Abgeltung prüfen, · streichen nach § 50, · Grundfreibetrag drauf. · Speichern für Klausur 2 · Welcher Schritt fehlte dir? · Weiterwischen: § 50 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "§ 50 Abs. 1 EStG (Auszug) · nur Inland · Aufschlag! · Streichliste · Abgeltung: § 50 Abs. 2 S. 1 EStG · Ausnahmen in Satz 2, etwa inländischer Betrieb"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-4-04",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "DBA gegen",
+    "späteres Gesetz?"
+  ],
+  "punkte": [
+    [
+      "DBA gilt im Inland als einfaches Gesetz.",
+      "ok",
+      null
+    ],
+    [
+      "Spätere Spezialnorm kann es verdrängen.",
+      "warn",
+      "§ 50d Abs. 9 EStG"
+    ]
+  ],
+  "icon": "tabler:world",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Internationales Steuerrecht",
+    "Klausurtipp",
+    "DBA gegen",
+    "späteres Gesetz?",
+    "DBA gilt im Inland als einfaches Gesetz.",
+    "Spätere Spezialnorm kann es verdrängen.",
+    "§ 50d Abs. 9 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

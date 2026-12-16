@@ -1,0 +1,63 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-karte-k3-12",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Pauschal-WB:",
+    "welche Basis?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Forderungen ",
+        null
+      ],
+      [
+        "netto",
+        "a"
+      ]
+    ],
+    [
+      [
+        "ohne ",
+        null
+      ],
+      [
+        "Einzel-WB",
+        "b"
+      ]
+    ],
+    [
+      [
+        "dann ",
+        null
+      ],
+      [
+        "Prozentsatz",
+        "c"
+      ]
+    ]
+  ],
+  "norm": "§ 253 Abs. 4 HGB",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Merksatz",
+    "Pauschal-WB:",
+    "welche Basis?",
+    "Forderungen netto",
+    "ohne Einzel-WB",
+    "dann Prozentsatz",
+    "§ 253 Abs. 4 HGB"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
