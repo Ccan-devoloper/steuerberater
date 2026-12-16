@@ -1,0 +1,60 @@
+{
+  "format": "reel",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Einkommensteuer",
+  "themaId": "est-aufb-est-ks2-17-03",
+  "caption": "1-%-Grenze des § 17 EStG: Erst die eigenen Anteile der GmbH abziehen! 🧾\n\n▸ § 17 EStG erfasst Gewinne aus der Veräußerung von Anteilen, wenn der Veräußerer innerhalb der letzten fünf Jahre unmittelbar oder mittelbar zu mindestens 1 % am Kapital beteiligt war (§ 17 Abs. 1 S. 1 EStG).\n▸ Hält die Gesellschaft eigene Anteile, ist von dem um diese eigenen Anteile verminderten Nennkapital auszugehen (H 17 (2) EStH „Eigene Anteile“).\n▸ Beispiel: Stammkapital 100.000 €, eigene Anteile 20.000 €, Anteil 900 €: 900 : 80.000 = 1,125 %. Damit greift § 17 EStG.\n▸ Es genügt, wenn die Quote irgendwann in den fünf Jahren vor der Veräußerung erreicht war; maßgeblich ist die höchste Quote.\n\nSpeichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#einkommensteuer"
+  ],
+  "quellen": [
+    "§ 17 Abs. 1 S. 1 EStG",
+    "H 17 (2) EStH (Eigene Anteile)"
+  ],
+  "slug": "2026-12-16-b3",
+  "kurztitel": "Wie misst man die 1-%-Grenze des § 17 EStG richtig?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "klausurfalle",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "0,9 % beteiligt: kein § 17?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Auf dem Papier"
+    },
+    {
+      "art": "schritt",
+      "titel": "Eigene Anteile raus"
+    },
+    {
+      "art": "schritt",
+      "titel": "Fünf Jahre zurück"
+    }
+  ],
+  "sprecher": [
+    "Null Komma neun Prozent an der GmbH, also kein Paragraf siebzehn? Vorsicht, Falle!",
+    "Kemal hält neunhundert Euro vom Stammkapital über hunderttausend Euro. Auf den ersten Blick null Komma neun Prozent.",
+    "Aber die GmbH hält eigene Anteile über zwanzigtausend Euro. Die zählen nicht mit. Neunhundert von achtzigtausend sind mehr als ein Prozent.",
+    "Und es reicht, wenn die Grenze irgendwann in den letzten fünf Jahren erreicht war.",
+    "Merke: Eigene Anteile raus, die höchste Quote der letzten fünf Jahre zählt."
+  ],
+  "dauerS": 37.512,
+  "tempo": 1
+}

@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-13",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "KSt-Vorauszahlung",
+    "als Aufwand gebucht?"
+  ],
+  "optionen": [
+    "Mindert das Einkommen",
+    "Wird außerbilanziell hinzugerechnet",
+    "Nur zur Hälfte abziehbar"
+  ],
+  "pairId": "kst-quiz-kst-13",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Prüfungsfrage",
+    "KSt-Vorauszahlung",
+    "als Aufwand gebucht?",
+    "Mindert das Einkommen",
+    "Wird außerbilanziell hinzugerechnet",
+    "Nur zur Hälfte abziehbar",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

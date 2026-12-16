@@ -1,0 +1,82 @@
+{
+  "format": "schema",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-aufb-ust-m-b04-15",
+  "caption": "Reihengeschäft: Welche Lieferung ist die bewegte? Das Prüfschema für Klausur 1.\n\n1. Reihengeschäft: mehrere Unternehmer, Liefergeschäfte über denselben Gegenstand, Warenbewegung unmittelbar vom ersten Unternehmer zum letzten Abnehmer. Die Beförderung wird nur einer Lieferung zugeordnet (§ 3 Abs. 6a S. 1 UStG).\n2. Transport durch den ersten Unternehmer: seine Lieferung; durch den letzten Abnehmer: die Lieferung an ihn (§ 3 Abs. 6a S. 2, 3 UStG).\n3. Transport durch den Zwischenhändler: Lieferung an ihn, es sei denn, er weist nach, als Lieferer zu handeln. Im Binnenmarkt genügt dafür die Verwendung der USt-IdNr. des Abgangsstaats gegenüber seinem Lieferer (§ 3 Abs. 6a S. 4, 5 UStG).\n4. Ruhende Lieferungen vor der bewegten: Ort am Beginn; danach: Ort am Ende der Beförderung (§ 3 Abs. 7 S. 2 Nr. 1, 2 UStG).\n\nFall: Arne (Dresden) → Lucía (Leipzig) → Mira (Wien). Lucía holt ab und nutzt ihre deutsche USt-IdNr. Bewegt ist Lucías Lieferung an Mira: Ort Dresden (§ 3 Abs. 6 S. 1 UStG), steuerfrei als innergemeinschaftliche Lieferung (§ 4 Nr. 1 Buchst. b, § 6a Abs. 1 UStG). Arnes Lieferung ist ruhend, Ort Dresden, steuerpflichtig. Mira bewirkt einen innergemeinschaftlichen Erwerb in Österreich.\nMehr Beispiele: Abschn. 3.14 UStAE.\n\nZum Schluss: § 3 Abs. 6a, 7 UStG zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umsatzsteuer"
+  ],
+  "quellen": [
+    "§ 3 Abs. 6 S. 1 UStG",
+    "§ 3 Abs. 6a S. 1–5 UStG",
+    "§ 3 Abs. 7 S. 2 UStG",
+    "§ 4 Nr. 1 Buchst. b UStG",
+    "§ 6a Abs. 1 UStG",
+    "Abschn. 3.14 UStAE"
+  ],
+  "slug": "2026-12-16-b2",
+  "kurztitel": "Welche Lieferung ist im Reihengeschäft die bewegte?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · Bewegte · Lieferung? · § 3 Abs. 6a UStG · in 4 Schritten · + Markier-Guide § 3 UStG",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "In 4 Schritten · Reihengeschäft? · § 3 Abs. 6a S. 1 UStG · mehrere Lieferungen, eine Bewegung · Wer transportiert? · § 3 Abs. 6a S. 2, 3 UStG · Erster, Letzter, Zwischenhändler · Zwischenhändler · § 3 Abs. 6a S. 4, 5 UStG · Vermutung, Gegenbeweis per IdNr. · Ruhende Lieferungen · § 3 Abs. 7 S. 2 UStG · davor Beginn, danach Ende · Am Ende: § 3 UStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Der Fall · Arne (Dresden) verkauft an Lucía (Leipzig), sie weiter an Unternehmerin Mira (Wien). · Lucía holt die Ware in Dresden ab, fährt nach Wien und nutzt gegenüber Arne ihre deutsche USt-IdNr. · Ich fahre selbst"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Jetzt du · Welche Lieferung ist die bewegte? · Wo sind beide Lieferungen ausgeführt, und was ist steuerfrei? · Erst lösen, dann weiterwischen · Welche bewegt sich?"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Lösung 1: Zuordnung · Lucía transportiert als Zwischenhändlerin: vermutet wird die Lieferung an sie. · § 3 Abs. 6a S. 4 UStG · Aber: Sie nutzt die IdNr. des Abgangsstaats. Bewegt ist ihre Lieferung an Mira. · § 3 Abs. 6a S. 5 UStG · Meine IdNr. zählt"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Lösung 2: Orte · Arne an Lucía: ruhend, vor der bewegten. Ort Dresden, steuerpflichtig. · § 3 Abs. 7 S. 2 Nr. 1 UStG · Lucía an Mira: bewegt, Ort Dresden, steuerfrei als innergemeinschaftliche Lieferung. · § 3 Abs. 6 S. 1, § 4 Nr. 1 Buchst. b UStG · Beide in Dresden"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Nur eine ist bewegt · Die Warenbewegung gehört nur zu einer Lieferung. · § 3 Abs. 6a S. 1 UStG · Arnes Lieferung ist ruhend: keine Steuerbefreiung, deutsche Umsatzsteuer. · § 6a Abs. 1 UStG · Nur eine!"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Bewegt: Lucía an Mira (steuerfrei) · Ruhend: Arne an Lucía (Dresden, steuerpflichtig) · Transport klären, · Händler dazwischen? · IdNr. entscheidet, · ruhend: Beginn/Ende. · Speichern für Klausur 1 · Richtig zugeordnet? · Weiterwischen: § 3 UStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "§ 3 UStG (Auszug) · Vermutung · IdNr. Abgangsstaat · dann bewegt · Ort: Beginn · Randnotiz: Abschn. 3.14 UStAE · Dort die Zuordnung mit vielen Beispielen"
+    }
+  ]
+}

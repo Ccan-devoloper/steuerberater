@@ -1,0 +1,49 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-12",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Rechnung:",
+    "Pflichtangaben"
+  ],
+  "punkte": [
+    [
+      "Namen, Anschrift, Steuernummer",
+      "ok",
+      null
+    ],
+    [
+      "Datum, Nummer, Leistung",
+      "ok",
+      null
+    ],
+    [
+      "Entgelt, Steuersatz, Steuer",
+      "ok",
+      "§ 14 Abs. 4 S. 1 Nr. 1–8 UStG"
+    ]
+  ],
+  "icon": "tabler:file-invoice",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Klausurtipp",
+    "Rechnung:",
+    "Pflichtangaben",
+    "Namen, Anschrift, Steuernummer",
+    "Datum, Nummer, Leistung",
+    "Entgelt, Steuersatz, Steuer",
+    "§ 14 Abs. 4 S. 1 Nr. 1–8 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

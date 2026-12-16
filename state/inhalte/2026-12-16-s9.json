@@ -1,0 +1,63 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "gewst",
+  "klausur": 2,
+  "fachLabel": "Gewerbesteuer",
+  "themaId": "gewst-aufb-gewst-ks-10",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "§ 35 EStG:",
+    "wie viel?"
+  ],
+  "zeilen": [
+    [
+      [
+        "4 × ",
+        null
+      ],
+      [
+        "Messbetrag",
+        "a"
+      ]
+    ],
+    [
+      [
+        "max. ",
+        null
+      ],
+      [
+        "gezahlte GewSt",
+        "b"
+      ]
+    ],
+    [
+      [
+        "und ",
+        null
+      ],
+      [
+        "Höchstbetrag",
+        "c"
+      ]
+    ]
+  ],
+  "norm": "§ 35 Abs. 1 S. 1, 5 EStG",
+  "sichtbareTexte": [
+    "Gewerbesteuer",
+    "Merksatz",
+    "§ 35 EStG:",
+    "wie viel?",
+    "4 × Messbetrag",
+    "max. gezahlte GewSt",
+    "und Höchstbetrag",
+    "§ 35 Abs. 1 S. 1, 5 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

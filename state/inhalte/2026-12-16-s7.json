@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Zeitplan",
+    "nach Punkten"
+  ],
+  "punkte": [
+    [
+      "Punkte je Teil notieren.",
+      "ok",
+      null
+    ],
+    [
+      "Minuten danach verteilen.",
+      "ok",
+      null
+    ],
+    [
+      "Zeit um? Sofort weiter.",
+      "warn",
+      null
+    ]
+  ],
+  "icon": "tabler:hourglass",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Zeitplan",
+    "nach Punkten",
+    "Punkte je Teil notieren.",
+    "Minuten danach verteilen.",
+    "Zeit um? Sofort weiter."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

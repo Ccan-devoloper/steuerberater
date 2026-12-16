@@ -1,0 +1,43 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-25",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Geld neben",
+    "neuen Anteilen?"
+  ],
+  "norm": "§ 20 Abs. 2 S. 2 Nr. 4 UmwStG",
+  "punkte": [
+    [
+      "Unschädlich bis 25 % des Buchwerts oder 500.000 €, höchstens Buchwert.",
+      "ok",
+      null
+    ],
+    [
+      "Darüber: stille Reserven werden anteilig aufgedeckt.",
+      "warn",
+      "§ 20 Abs. 2 S. 4 UmwStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Umwandlungssteuerrecht",
+    "Norm des Tages",
+    "Geld neben",
+    "neuen Anteilen?",
+    "§ 20 Abs. 2 S. 2 Nr. 4 UmwStG",
+    "Unschädlich bis 25 % des Buchwerts oder 500.000 €, höchstens Buchwert.",
+    "Darüber: stille Reserven werden anteilig aufgedeckt.",
+    "§ 20 Abs. 2 S. 4 UmwStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
