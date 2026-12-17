@@ -1,0 +1,725 @@
+{
+  "datum": "2026-12-31",
+  "status": "vorproduziert",
+  "freigabeBetreiber": true,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "live-freigegeben",
+  "layoutQuelle": "open-peeps-variante-c",
+  "semantikQuelle": "examenscampus",
+  "liveVorrangAktiv": true,
+  "normalbetriebGesperrt": true,
+  "bildStatus": "open-peeps-render",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "bildgenerierungErlaubt": false,
+    "reelStimme": "elevenlabs-abo"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:30",
+        "format": "anlass",
+        "themaId": "anlass-jahreswechsel-2027",
+        "themaTitel": "Was sich zum 01.01.2027 ändert",
+        "fach": null,
+        "klausur": 0
+      },
+      {
+        "slot": "b2",
+        "zeit": "13:30",
+        "format": "schema",
+        "themaId": "erbst-modul-erbst-529",
+        "themaTitel": "§ 12 BewG vertieft: Fälligkeits-/Tilgungsdarlehen und hoch bzw. niedrig verzinsliche Forderungen",
+        "fach": "erbst",
+        "klausur": 1
+      },
+      {
+        "slot": "b3",
+        "zeit": "19:00",
+        "format": "reel",
+        "themaId": "istr-aufb-istr-gh-4-44",
+        "themaTitel": "Wie viel Auslandssteuer lässt § 34c Abs. 1 EStG anrechnen?",
+        "fach": "istr",
+        "klausur": 2
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:07",
+        "art": "frage",
+        "themaId": "kst-quiz-kst-6"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:09",
+        "art": "antwort",
+        "themaId": "kst-quiz-kst-6"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:30",
+        "art": "teaser",
+        "beitragSlot": "b1"
+      },
+      {
+        "slot": "s6",
+        "zeit": "12:14",
+        "art": "norm",
+        "themaId": "bilanz-karte-k3-21"
+      },
+      {
+        "slot": "s2",
+        "zeit": "13:30",
+        "art": "teaser",
+        "beitragSlot": "b2"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:40",
+        "art": "anlass"
+      },
+      {
+        "slot": "s8",
+        "zeit": "17:04",
+        "art": "tipp",
+        "themaId": "ust-karte-ust-4"
+      },
+      {
+        "slot": "s3",
+        "zeit": "19:00",
+        "art": "teaser",
+        "beitragSlot": "b3"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:12",
+        "art": "merksatz",
+        "themaId": "est-aufb-est-ks2-wl-02"
+      }
+    ]
+  },
+  "inhalte": {
+    "b1": {
+      "format": "anlass",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Steuerberaterexamen",
+      "themaId": "anlass-jahreswechsel-2027",
+      "caption": "Was sich zum 01.01.2027 ändert – und was für die Steuerberaterprüfung 2027 zählt. Für alle, die 2027 schreiben, den zweiten Anlauf planen oder im Frühjahr in die mündliche Prüfung gehen.\n\n1. E-Rechnung: Für Umsätze ab 01.01.2027 darf nur noch Papier oder ein sonstiges Format verwenden, wer im Vorjahr höchstens 800.000 € Gesamtumsatz hatte, und das nur bis 31.12.2027 (§ 27 Abs. 38 Nr. 1, 2 UStG). Sonst gilt im Inland zwischen Unternehmern die E-Rechnung (§ 14 Abs. 2 S. 2 Nr. 1 UStG).\n2. Mindestlohn 14,60 € ab 01.01.2027 (Fünfte Mindestlohnanpassungsverordnung, BGBl. 2025 I Nr. 268). Geringfügigkeitsgrenze: Mindestlohn × 130 : 3, aufgerundet = 633 € (§ 8 Abs. 1a SGB IV). Pauschsteuer für Minijobs nach geltendem Recht 2 % (§ 40a Abs. 2 EStG); 5 % stehen erst im Entwurf (s. u.).\n3. Seit 2026 geltendes Recht: Entfernungspauschale 0,38 € ab dem ersten Kilometer (§ 9 Abs. 1 S. 3 Nr. 4 S. 2 EStG), 7 % auf Restaurant- und Verpflegungsdienstleistungen ohne Getränke (§ 12 Abs. 2 Nr. 15 UStG), eigenbetrieblich genutzte Grundstücksteile bis 30 m² oder 40.000 € (§ 8 EStDV, Siebte Verordnung zur Änderung steuerlicher Verordnungen, BGBl. 2025 I Nr. 372).\n4. Bereits Gesetz: degressive AfA bis 30 % und 75 % Sonder-AfA für E-Fahrzeuge nur bei Anschaffung bis 31.12.2027 (§ 7 Abs. 2, 2a EStG); KSt-Satz 15 % bis VZ 2027, dann 14 % (2028) bis 10 % (ab 2032) (§ 23 Abs. 1 KStG).\n5. Prüfung 2027: schriftlich 05. bis 07.10.2027 (Termin der Steuerberaterkammern). Nach geltendem Recht zwei Wiederholungen (§ 35 Abs. 4 StBerG). Der Referentenentwurf des BMF vom 13.08.2026 will die Grenze streichen, und zwar schon für die Prüfung 2027 (Übergangsregel § 157f StBerG-E); beschlossen ist das noch nicht (Stand 03.10.2026).\n\nEntwurf, nicht beschlossen (Stand 03.10.2026): Regierungsentwurf eines Einkommensteuerreformgesetzes 2027 (BT-Drs. 21/8235 vom 28.09.2026) mit Grundfreibetrag 12.564 €, Kindergeld 267 €, Arbeitnehmer-Pauschbetrag 1.430 €, Minijob-Pauschsteuer 5 %. Prüfungsrelevant erst nach Verkündung im Bundesgesetzblatt.\n\nZum Schluss: § 14 Abs. 2 S. 2 Nr. 1, § 27 Abs. 38 UStG zum Markieren. Speichern für 2027 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#jahreswechsel"
+      ],
+      "quellen": [
+        "§ 27 Abs. 38 Nr. 1, 2 UStG",
+        "§ 14 Abs. 2 S. 2 Nr. 1 UStG",
+        "MiLoV5, BGBl. 2025 I Nr. 268",
+        "§ 8 Abs. 1a SGB IV",
+        "§ 40a Abs. 2 EStG",
+        "§ 9 Abs. 1 S. 3 Nr. 4 S. 2 EStG",
+        "§ 12 Abs. 2 Nr. 15 UStG",
+        "§ 8 EStDV (BGBl. 2025 I Nr. 372)",
+        "§ 7 Abs. 2, 2a EStG",
+        "§ 23 Abs. 1 KStG",
+        "§ 35 Abs. 4 StBerG",
+        "BMF, Referentenentwurf vom 13.08.2026 (Gesetz zur Reform der Steuerberaterprüfung, § 157f StBerG-E)",
+        "BT-Drs. 21/8235 vom 28.09.2026 (Regierungsentwurf)"
+      ],
+      "slug": "2026-12-31-b1",
+      "kurztitel": "Was sich zum 01.01.2027 ändert",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Jahreswechsel",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Jahreswechsel",
+          "text": "Jahreswechsel · Was 2027 · anders ist · Dein Update · + Markier-Guide §§ 14, 27 UStG · JANUAR · 1 · Fr · 2027",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Steuerberaterexamen",
+          "text": "Dein Update in 5 Punkten · E-Rechnung wird Pflicht · § 27 Abs. 38 UStG · Mindestlohn und Minijob · § 8 Abs. 1a SGB IV · Seit 2026 neu im Stoff · StÄndG 2025, § 8 EStDV · Steht schon im Gesetz · § 7 Abs. 2 EStG, § 23 KStG · Prüfung 2027 und Entwürfe · § 35 Abs. 4 StBerG · Am Ende: §§ 14, 27 UStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Steuerberaterexamen",
+          "text": "1 · E-Rechnung wird Pflicht · Bis Ende 2026 ging noch Papier, mit Zustimmung auch ein PDF. · § 27 Abs. 38 Nr. 1 UStG · Ab 01.01.2027: über 800.000 € Vorjahresumsatz nur noch E-Rechnung an Unternehmer im Inland. · § 14 Abs. 2 S. 2 Nr. 1 UStG · Alle anderen: Übergang bis Ende 2027. · § 27 Abs. 38 Nr. 2 UStG · Ab morgen!"
+        },
+        {
+          "art": "text",
+          "titel": "Steuerberaterexamen",
+          "text": "2 · Mindestlohn und Minijob · Mindestlohn ab 01.01.2027: 14,60 € je Stunde. · MiLoV5, BGBl. 2025 I Nr. 268 · 633 € im Monat: Die Minijob-Grenze folgt automatisch. · § 8 Abs. 1a SGB IV · 2 % Pauschsteuer für Minijobs: geltendes Recht, 5 % nur im Entwurf. · § 40a Abs. 2 EStG · 14,60 mal 130 durch 3"
+        },
+        {
+          "art": "text",
+          "titel": "Steuerberaterexamen",
+          "text": "3 · Seit 2026 neu im Stoff · Entfernungspauschale: 0,38 € ab dem ersten Kilometer. · § 9 Abs. 1 S. 3 Nr. 4 S. 2 EStG · Restaurant: 7 % auf Speisen, 19 % auf Getränke. · § 12 Abs. 2 Nr. 15 UStG · Kleine eigenbetriebliche Grundstücksteile: bis 30 m² oder 40.000 €. · § 8 EStDV · Das sitzt hoffentlich."
+        },
+        {
+          "art": "text",
+          "titel": "Steuerberaterexamen",
+          "text": "4 · Steht schon im Gesetz · Degressive AfA bis 30 %: Zugänge bis Ende 2027. · § 7 Abs. 2 S. 1, 2 EStG · E-Autos: 75 % im Anschaffungsjahr, Kauf bis Ende 2027. · § 7 Abs. 2a S. 1 EStG · Körperschaftsteuer 2027 noch 15 %, ab 2028 schrittweise bis 10 %. · § 23 Abs. 1 KStG · Schon beschlossen!"
+        },
+        {
+          "art": "text",
+          "titel": "Steuerberaterexamen",
+          "text": "5 · Prüfung 2027 · Schriftlich vom 05. bis 07.10.2027. · Geltendes Recht: höchstens zwei Wiederholungen. · § 35 Abs. 4 StBerG · Entwurf: unbeschränkt, schon ab der Prüfung 2027. Noch nicht beschlossen. · BMF, Referentenentwurf vom 13.08.2026 · Zweiter Anlauf? Geht."
+        },
+        {
+          "art": "text",
+          "titel": "Steuerberaterexamen",
+          "text": "Entwurf: ESt-Reform 2027 · Regierungsentwurf: Grundfreibetrag 12.564 €, Kindergeld 267 €. · BT-Drs. 21/8235 · Dazu Arbeitnehmer-Pauschbetrag 1.430 €, Minijob-Pauschsteuer 5 %. · BT-Drs. 21/8235 · Stand 03.10.2026 nicht beschlossen: Prüfungsstoff erst nach Verkündung. · Mündliche: Entwurf und geltendes Recht trennen · Abwarten!"
+        },
+        {
+          "art": "text",
+          "titel": "Steuerberaterexamen",
+          "text": "01.01.2027: E-Rechnung ab 800.000 €, Minijob 633 € · Prüfung 2027: 05. bis 07.10. · E-Rechnung ist Pflicht, · 633 € Minijob, · 2026 sitzen lassen, · Entwürfe beobachten. · Speichern für 2027 · Was ändert sich für dich? · Weiterwischen: §§ 14, 27 UStG markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Steuerberaterexamen",
+          "text": "§§ 14, 27 UStG (Auszug) · E-Rechnung Pflicht · beide im Inland · vorbei · letzte Frist · Grenze · Ab 01.01.2027: über 800.000 € · nur noch E-Rechnung"
+        }
+      ]
+    },
+    "b2": {
+      "format": "schema",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": "erbst-modul-erbst-529",
+      "caption": "Darlehensforderung geerbt: Mit welchem Wert? Das Prüfschema zu § 12 BewG für Klausur 1.\n\n1. Uneinbringliche Forderungen bleiben außer Ansatz (§ 12 Abs. 2 BewG).\n2. Grundsatz: Nennwert, wenn nicht besondere Umstände einen höheren oder geringeren Wert begründen (§ 12 Abs. 1 S. 1 BewG).\n3. Unverzinslich, Laufzeit mehr als ein Jahr, Fälligkeit zu einem bestimmten Zeitpunkt: Abzinsung mit 5,5 % unter Berücksichtigung von Zinseszinsen (§ 12 Abs. 3 BewG). Bei Fälligkeit in einem Betrag: Nennwert mal Vervielfältiger (Tabelle 1), bei Tilgung in Raten: Jahresrate mal Vervielfältiger (Tabelle 2) der gleich lautenden Ländererlasse vom 10.10.2010 (BStBl I 2010 S. 810).\n4. Hohe oder niedrige Verzinsung als besonderer Umstand: nach den Ländererlassen bei unter 3 % oder über 9 %, wenn die Kündbarkeit für mindestens vier Jahre ausgeschlossen ist; Bewertung mit dem Mittelwert aus vor- und nachschüssiger Zahlungsweise (§ 12 Abs. 1 S. 2 BewG).\n\nBeispiel: 50.000 €, zinslos, fällig in vier Jahren → 50.000 € × 0,807 (= 1 : 1,055 hoch 4) = 40.350 €. Fällig in zwei Jahren → × 0,898 = 44.900 €. Fällig in zehn Monaten → Nennwert.\n\nZum Schluss: § 12 BewG und die Ländererlasse vom 10.10.2010 zum Markieren. Speichern für Klausur 1 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#erbschaftsteuer"
+      ],
+      "quellen": [
+        "§ 12 Abs. 1, 2, 3 BewG",
+        "Gleich lautende Ländererlasse vom 10.10.2010, BStBl I 2010 S. 810"
+      ],
+      "slug": "2026-12-31-b2",
+      "kurztitel": "§ 12 BewG vertieft: Fälligkeits-/Tilgungsdarlehen und hoch bzw. niedrig verzinsliche Forderungen",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "coverBadge": "Prüfschema",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Prüfschema",
+          "text": "Prüfschema · Darlehen · geerbt · § 12 BewG · in 4 Schritten · + Markier-Guide § 12 + Erlass · zinslos, 4 Jahre · 50.000 € · Wert?",
+          "bild": "op-cover"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Forderung bewerten: 4 Schritte · Einbringlich? · § 12 Abs. 2 BewG · sonst außer Ansatz · Nennwert als Start · § 12 Abs. 1 S. 1 BewG · der Regelfall · Zinslos, über ein Jahr? · § 12 Abs. 3 BewG · mit 5,5 % abzinsen · Zins auffällig? · § 12 Abs. 1 S. 2 BewG · Wert anpassen · Am Ende: § 12 BewG + Erlass markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Der Fall · Lotte erbt von ihrer Tante eine Darlehensforderung: 50.000 €, zinslos, fällig in genau vier Jahren. · Dazu 20.000 € gegen einen früheren Mieter, der vermögenslos ist und nie zahlen wird. · Was setzt Lotte an? · Ich bin Lotte."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "1 und 2 · Einbringlich, Nennwert · Uneinbringliche Forderungen bleiben außer Ansatz: Die 20.000 € fallen weg. · § 12 Abs. 2 BewG · Sonst gilt der Nennwert, wenn keine besonderen Umstände vorliegen. · § 12 Abs. 1 S. 1 BewG · Besonderer Umstand: vier Jahre ohne Zinsen. · Nur was kommt, zählt."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "3 · Abzinsen · § 12 Abs. 3 BewG · Ländererlasse vom 10.10.2010 · Nennwert · 50.000 € · Laufzeit · 4 Jahre · Faktor 1 : 1,055 hoch 4 (Tab. 1) · 0,807 · Ansatz · 40.350 € · In Raten: Jahresrate mal Faktor aus Tabelle 2"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "4 · Hoch oder niedrig verzinst · Ein auffälliger Zins verschiebt den Wert. · § 12 Abs. 1 S. 1 BewG · Verwaltung: unter 3 % oder über 9 %, Kündigung mindestens vier Jahre ausgeschlossen. · Ländererlasse vom 10.10.2010 · Rechnung: Mittel aus vor- und nachschüssiger Zahlung. · § 12 Abs. 1 S. 2 BewG · Selten – aber prüfen."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Jetzt du · Variante 1: Das zinslose Darlehen ist in zwei Jahren fällig, Faktor 0,898. · Variante 2: Es ist schon in zehn Monaten fällig. · Welcher Wert jeweils? · Kurz rechnen."
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "Lösung · Zwei Jahre: 50.000 € mal 0,898 = 44.900 €. · § 12 Abs. 3 BewG · Zehn Monate: Laufzeit nicht über ein Jahr, also Nennwert 50.000 €. · § 12 Abs. 1 S. 1 BewG · Die Ein-Jahres-Grenze zuerst prüfen · Kein Abschlag!"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "4 Jahre zinslos: 50.000 € mal 0,807 = 40.350 € · Bis ein Jahr: Nennwert · Uneinbringlich: null, · Nennwert als Start, · zinslos: 5,5 % ab, · Raten: Jahresrate. · Speichern für Klausur 1 · Jahresgrenze geprüft? · Weiterwischen: § 12 + Erlass markiert"
+        },
+        {
+          "art": "text",
+          "titel": "Erbschaftsteuer",
+          "text": "§ 12 BewG (Auszug) · Regel · null · Voraussetzungen · Zinssatz · Ländererlasse vom 10.10.2010 (Auszug) · 3 % | 9 % · 4 Jahre fest · 0,807 · In Raten: Jahreswert mal Tabelle 2 · Ländererlasse vom 10.10.2010, Tz. 1.2.1"
+        }
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Int. Steuerrecht",
+      "themaId": "istr-aufb-istr-gh-4-44",
+      "caption": "Wie viel Auslandssteuer rechnet Deutschland an? 🌍\n\n▸ Bei unbeschränkt Steuerpflichtigen wird die festgesetzte, gezahlte und um Ermäßigungsansprüche gekürzte ausländische Steuer angerechnet, aber nur auf die deutsche Einkommensteuer, die auf die Einkünfte aus diesem Staat entfällt (§ 34c Abs. 1 S. 1 EStG).\n▸ Diese deutsche Steuer: durchschnittlicher Steuersatz aus der Veranlagung (einschließlich der ausländischen Einkünfte) mal ausländische Einkünfte (§ 34c Abs. 1 S. 2 EStG).\n▸ Bei Einkünften aus mehreren Staaten wird der Höchstbetrag für jeden Staat gesondert berechnet (§ 68a S. 2 EStDV).\n\nBeispiel: 100.000 € zu versteuerndes Einkommen, 30.000 € deutsche Einkommensteuer, Durchschnittssatz 30 %. Auslandseinkünfte 20.000 € → Höchstbetrag 6.000 €. Gezahlte Auslandssteuer 8.000 € → angerechnet 6.000 €, 2.000 € bleiben ohne Anrechnung.\n\nSpeichern für Klausur 2 📌",
+      "hashtags": [
+        "#steuerberaterexamen",
+        "#steuerberaterprüfung",
+        "#examensvorbereitung",
+        "#internationalessteuerrecht"
+      ],
+      "quellen": [
+        "§ 34c Abs. 1 S. 1, 2 EStG",
+        "§ 68a S. 2 EStDV"
+      ],
+      "slug": "2026-12-31-b3",
+      "kurztitel": "Wie viel Auslandssteuer lässt § 34c Abs. 1 EStG anrechnen?",
+      "regelGeprueft": true,
+      "manuellGeprueft": false,
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "open-peeps-render",
+      "renderer": "open-peeps-v4",
+      "liveVorrangAktiv": true,
+      "bild": "op-cover",
+      "reelTyp": "quizfrage",
+      "hookStil": "split",
+      "coverBadge": "Reel",
+      "szenen": [
+        {
+          "art": "hook",
+          "titel": "Auslandssteuer: Wie viel zählt?"
+        },
+        {
+          "art": "schritt",
+          "titel": "Durchschnittssatz"
+        },
+        {
+          "art": "schritt",
+          "titel": "Höchstbetrag"
+        },
+        {
+          "art": "schritt",
+          "titel": "Je Staat"
+        }
+      ],
+      "sprecher": [
+        "Zwanzigtausend Euro Auslandseinkünfte, achttausend Euro Steuer im Ausland gezahlt. Wie viel rechnet Deutschland an?",
+        "Erst der Durchschnittssatz: dreißigtausend Euro deutsche Steuer auf hunderttausend Einkommen, also dreißig Prozent.",
+        "Diesen Satz auf die Auslandseinkünfte: dreißig Prozent von zwanzigtausend sind sechstausend. Das ist der Höchstbetrag.",
+        "Angerechnet werden also sechstausend, und zwar für jeden Staat getrennt.",
+        "Merke: Angerechnet wird höchstens die deutsche Steuer auf diese Einkünfte."
+      ],
+      "dauerS": 34.972,
+      "tempo": 1.0
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-6",
+      "beitragSlot": null,
+      "quellen": null,
+      "frage": [
+        "Streubesitz-Dividende:",
+        "welche Grenze?"
+      ],
+      "optionen": [
+        "Unter 10 % zu Jahresbeginn",
+        "Unter 25 % zum Jahresende",
+        "Unter 1 % im Jahresmittel"
+      ],
+      "pairId": "kst-quiz-kst-6",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Prüfungsfrage",
+        "Streubesitz-Dividende:",
+        "welche Grenze?",
+        "Unter 10 % zu Jahresbeginn",
+        "Unter 25 % zum Jahresende",
+        "Unter 1 % im Jahresmittel",
+        "Auflösung in der nächsten Story"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "kst",
+      "klausur": 2,
+      "fachLabel": "Körperschaftsteuer",
+      "themaId": "kst-quiz-kst-6",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "A: unter 10 %",
+        "zu Jahresbeginn"
+      ],
+      "optionen": [
+        "Unter 10 % zu Jahresbeginn",
+        "Unter 25 % zum Jahresende",
+        "Unter 1 % im Jahresmittel"
+      ],
+      "richtig": 0,
+      "text": "Dann ist die Dividende steuerpflichtig. Ein Zukauf von mindestens 10 % gilt als zu Jahresbeginn erfolgt.",
+      "norm": "§ 8b Abs. 4 S. 1, 6 KStG",
+      "pairId": "kst-quiz-kst-6",
+      "sichtbareTexte": [
+        "Körperschaftsteuer",
+        "Auflösung",
+        "A: unter 10 %",
+        "zu Jahresbeginn",
+        "Unter 10 % zu Jahresbeginn",
+        "Unter 25 % zum Jahresende",
+        "Unter 1 % im Jahresmittel",
+        "Dann ist die Dividende steuerpflichtig. Ein Zukauf von mindestens 10 % gilt als zu Jahresbeginn erfolgt.",
+        "§ 8b Abs. 4 S. 1, 6 KStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s1": {
+      "slot": "s1",
+      "art": "teaser",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Steuerberaterexamen",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "quellen": null,
+      "titel": [
+        "Was 2027 anders ist"
+      ],
+      "unter": "Jahreswechsel + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Steuerberaterexamen",
+        "Neu im Feed",
+        "Was 2027 anders ist",
+        "Jahreswechsel + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "bilanz",
+      "klausur": 3,
+      "fachLabel": "Bilanzsteuerrecht",
+      "themaId": "bilanz-karte-k3-21",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "vGA:",
+        "wo korrigieren?"
+      ],
+      "norm": "§ 8 Abs. 3 S. 2 KStG",
+      "punkte": [
+        [
+          "Bilanz bleibt, Hinzurechnung außerhalb der Bilanz.",
+          "ok",
+          "§ 8 Abs. 3 S. 2 KStG"
+        ],
+        [
+          "Beim Gesellschafter: Kapitalertrag.",
+          "ok",
+          "§ 20 Abs. 1 Nr. 1 S. 2 EStG"
+        ]
+      ],
+      "sichtbareTexte": [
+        "Bilanzsteuerrecht",
+        "Norm des Tages",
+        "vGA:",
+        "wo korrigieren?",
+        "§ 8 Abs. 3 S. 2 KStG",
+        "Bilanz bleibt, Hinzurechnung außerhalb der Bilanz.",
+        "§ 8 Abs. 3 S. 2 KStG",
+        "Beim Gesellschafter: Kapitalertrag.",
+        "§ 20 Abs. 1 Nr. 1 S. 2 EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s2": {
+      "slot": "s2",
+      "art": "teaser",
+      "fach": "erbst",
+      "klausur": 1,
+      "fachLabel": "Erbschaftsteuer",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "quellen": null,
+      "titel": [
+        "Darlehen geerbt"
+      ],
+      "unter": "Prüfschema + Markier-Guide · im Profil",
+      "sichtbareTexte": [
+        "Erbschaftsteuer",
+        "Neu im Feed",
+        "Darlehen geerbt",
+        "Prüfschema + Markier-Guide · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "anlass",
+      "fach": null,
+      "klausur": 0,
+      "fachLabel": "Steuerberaterexamen",
+      "themaId": null,
+      "beitragSlot": null,
+      "quellen": null,
+      "ueberzeile": "Jahreswechsel",
+      "titel": [
+        "Rechtsstand",
+        "2027"
+      ],
+      "text": "Ab morgen: E-Rechnung über 800.000 € Umsatz, Minijob bis 633 €.",
+      "punkte": [
+        [
+          "Gesetzestexte aktualisieren",
+          "ok"
+        ],
+        [
+          "Entwürfe nur beobachten",
+          "warn"
+        ]
+      ],
+      "sichtbareTexte": [
+        "Steuerberaterexamen",
+        "Jahreswechsel",
+        "Rechtsstand",
+        "2027",
+        "Ab morgen: E-Rechnung über 800.000 € Umsatz, Minijob bis 633 €.",
+        "Gesetzestexte aktualisieren",
+        "Entwürfe nur beobachten"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "tipp",
+      "fach": "ust",
+      "klausur": 1,
+      "fachLabel": "Umsatzsteuer",
+      "themaId": "ust-karte-ust-4",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Unentgeltliche",
+        "Wertabgaben"
+      ],
+      "punkte": [
+        [
+          "Gegenstand entnommen: nur steuerbar nach Vorsteuerabzug.",
+          "ok",
+          "§ 3 Abs. 1b S. 2 UStG"
+        ],
+        [
+          "Privatnutzung: sonstige Leistung.",
+          "ok",
+          "§ 3 Abs. 9a Nr. 1 UStG"
+        ],
+        [
+          "Bemessung: Einkaufspreis oder Ausgaben.",
+          "warn",
+          "§ 10 Abs. 4 S. 1 Nr. 1, 2 UStG"
+        ]
+      ],
+      "icon": "tabler:shopping-bag",
+      "iconFarbe": "GELB",
+      "sichtbareTexte": [
+        "Umsatzsteuer",
+        "Klausurtipp",
+        "Unentgeltliche",
+        "Wertabgaben",
+        "Gegenstand entnommen: nur steuerbar nach Vorsteuerabzug.",
+        "§ 3 Abs. 1b S. 2 UStG",
+        "Privatnutzung: sonstige Leistung.",
+        "§ 3 Abs. 9a Nr. 1 UStG",
+        "Bemessung: Einkaufspreis oder Ausgaben.",
+        "§ 10 Abs. 4 S. 1 Nr. 1, 2 UStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s3": {
+      "slot": "s3",
+      "art": "teaser",
+      "fach": "istr",
+      "klausur": 2,
+      "fachLabel": "Int. Steuerrecht",
+      "themaId": null,
+      "beitragSlot": "b3",
+      "quellen": null,
+      "titel": [
+        "Auslandssteuer: Wie viel zählt?"
+      ],
+      "unter": "Neues Reel · im Profil",
+      "sichtbareTexte": [
+        "Int. Steuerrecht",
+        "Neu im Feed",
+        "Auslandssteuer: Wie viel zählt?",
+        "Neues Reel · im Profil"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "merksatz",
+      "fach": "est",
+      "klausur": 2,
+      "fachLabel": "Einkommensteuer",
+      "themaId": "est-aufb-est-ks2-wl-02",
+      "beitragSlot": null,
+      "quellen": null,
+      "titel": [
+        "Versorgungsleistungen",
+        "abziehbar?"
+      ],
+      "zeilen": [
+        [
+          [
+            "Begünstigtes ",
+            null
+          ],
+          [
+            "Vermögen",
+            "a"
+          ],
+          [
+            ",",
+            null
+          ]
+        ],
+        [
+          [
+            "lebenslang",
+            "b"
+          ],
+          [
+            " gezahlt,",
+            null
+          ]
+        ],
+        [
+          [
+            "Empfänger",
+            "c"
+          ],
+          [
+            " unbeschränkt",
+            null
+          ]
+        ],
+        [
+          [
+            "steuerpflichtig.",
+            null
+          ]
+        ]
+      ],
+      "norm": "§ 10 Abs. 1a Nr. 2 EStG",
+      "sichtbareTexte": [
+        "Einkommensteuer",
+        "Merksatz",
+        "Versorgungsleistungen",
+        "abziehbar?",
+        "Begünstigtes Vermögen,",
+        "lebenslang gezahlt,",
+        "Empfänger unbeschränkt",
+        "steuerpflichtig.",
+        "§ 10 Abs. 1a Nr. 2 EStG"
+      ],
+      "renderer": "open-peeps-v4",
+      "bildStatus": "open-peeps-render",
+      "freigabeBetreiber": true,
+      "vorproduktionStatus": "live-freigegeben",
+      "liveVorrangAktiv": true,
+      "regelGeprueft": true
+    }
+  },
+  "renderVorschau": {
+    "status": "fertig",
+    "erzeugtAm": "2026-12-17T07:23:25Z",
+    "pfad": "vorproduktion/2026-12-31/fertig",
+    "providerKostenUsd": 0,
+    "coverbilder": false,
+    "coverIcons": false,
+    "renderer": "open-peeps-v4",
+    "layoutQuelle": "open-peeps-variante-c",
+    "reelStimme": "elevenlabs-laura",
+    "sfx": "freesound-cc0",
+    "freigabeBetreiber": true,
+    "liveVorrangAktiv": true,
+    "normalbetriebGesperrt": true,
+    "wartetLive": []
+  }
+}
