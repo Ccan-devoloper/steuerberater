@@ -62,3 +62,4 @@ bleiben. Die Medien sind in der Git-Historie vollständig erhalten:
 | 2026-12-10–2026-12-10 | `d498893c64490b88d75120bf6e8314beea03da50` | `git checkout d498893c64490b88d75120bf6e8314beea03da50 -- vorproduktion/<datum>` |
 | 2026-12-11–2026-12-11 | `d6087561593920a93974ca15e5fa654f47b153f4` | `git checkout d6087561593920a93974ca15e5fa654f47b153f4 -- vorproduktion/<datum>` |
 | 2026-12-12–2026-12-12 | `5f1f463017ee6a8a8f0a48d8e8d303dbb62466af` | `git checkout 5f1f463017ee6a8a8f0a48d8e8d303dbb62466af -- vorproduktion/<datum>` |
+| 2026-12-13–2026-12-13 | `fb6c3d005af46d68e00a0b03836be434c916ae95` | `git checkout fb6c3d005af46d68e00a0b03836be434c916ae95 -- vorproduktion/<datum>` |
