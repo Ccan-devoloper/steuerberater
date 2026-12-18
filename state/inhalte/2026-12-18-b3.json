@@ -1,0 +1,60 @@
+{
+  "format": "reel",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-2",
+  "caption": "Kommissionsgeschäft: eine Lieferung oder zwei? 🪑\n\n▸ Lieferung heißt: Verschaffung der Verfügungsmacht an einem Gegenstand (§ 3 Abs. 1 UStG).\n▸ Beim Kommissionsgeschäft liegt zwischen Kommittent und Kommissionär eine Lieferung vor; verkauft der Kommissionär für den Kommittenten, wird er umsatzsteuerlich wie ein Käufer behandelt (§ 3 Abs. 3 UStG).\n▸ Beispiel: Das Einrichtungshaus verkauft den Tisch der Schreinerin Jola im eigenen Namen für 1.000 € netto, USt 190 €. Jolas Lieferung an das Haus: Erlös abzüglich 10 % Provision = 900 €, USt 171 €.\n\nSpeichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umsatzsteuer"
+  ],
+  "quellen": [
+    "§ 3 Abs. 1 UStG",
+    "§ 3 Abs. 3 UStG"
+  ],
+  "slug": "2026-12-18-b3",
+  "kurztitel": "Lieferung (§ 3 Abs. 1 UStG)",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "rechnung",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Kommission: eine Lieferung?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die Kommission"
+    },
+    {
+      "art": "schritt",
+      "titel": "An den Kunden"
+    },
+    {
+      "art": "schritt",
+      "titel": "An das Haus"
+    }
+  ],
+  "sprecher": [
+    "Tisch über ein Einrichtungshaus verkauft: eine Lieferung? Nein, zwei!",
+    "Schreinerin Jola gibt einen Tisch in Kommission. Das Haus verkauft ihn im eigenen Namen für tausend Euro netto.",
+    "Das Haus liefert an den Kunden: tausend Euro, darauf hundertneunzig Euro Umsatzsteuer.",
+    "Und Jola liefert an das Haus. Entgelt ist der Erlös abzüglich zehn Prozent Provision: neunhundert Euro, Steuer hunderteinundsiebzig.",
+    "Merke: Kommission heißt zwei Lieferungen, der Kommissionär gilt als Abnehmer."
+  ],
+  "dauerS": 37.443,
+  "tempo": 1
+}

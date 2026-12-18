@@ -1,0 +1,82 @@
+{
+  "format": "kurzvortrag",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-32",
+  "caption": "Kurzvortrag für die mündliche Prüfung: Wie weit lässt sich eine Einbringung zurückbeziehen? So füllst du 10 Minuten.\n\nGliederung: Einstieg (1 Min.), Fristen (3 Min.), Folgen (3 Min.), Beispiel (2 Min.), Fazit (1 Min.).\n\nKernaussagen:\n▸ Verschmelzung, Auf- und Abspaltung, Ausgliederung: Stichtag der Schlussbilanz, höchstens acht Monate vor der Anmeldung zum Handelsregister (§ 20 Abs. 6 S. 1, 2 UmwStG).\n▸ Andere Sacheinlagen (Einzelrechtsnachfolge): höchstens acht Monate vor Abschluss des Einbringungsvertrags und vor Übergang des Betriebsvermögens (§ 20 Abs. 6 S. 3 UmwStG).\n▸ Auf Antrag werden Einkommen und Vermögen so ermittelt, als sei das Betriebsvermögen mit Ablauf des Stichtags übergegangen (§ 20 Abs. 5 S. 1 UmwStG).\n▸ Entnahmen und Einlagen nach dem Stichtag werden für Einkommen und Gewerbeertrag nicht zurückbezogen; sie mindern oder erhöhen die Anschaffungskosten der Anteile (§ 20 Abs. 5 S. 2, 3 UmwStG).\n▸ Verlustnutzung im Rückwirkungszeitraum ist begrenzt (§ 20 Abs. 6 S. 4 i. V. m. § 2 Abs. 4 UmwStG).\n\nBeispiel: Vertrag 20.08.2026, Übergang 15.09.2026: Grenzen 20.12.2025 und 15.01.2026; frühester Stichtag 15.01.2026, der 31.12.2025 ist zu früh.\n\nTypische Nachfragen:\n▸ Formwechsel KG in GmbH: §§ 20 bis 23 gelten entsprechend, Rückbezug bis acht Monate vor Anmeldung (§ 25 S. 1, 2 i. V. m. § 9 S. 3 UmwStG).\n▸ Entnahmen im Rückwirkungszeitraum: siehe § 20 Abs. 5 S. 2, 3 UmwStG.\n▸ Widerruf: Nach Auffassung der Verwaltung ist der Antrag unwiderruflich (BMF vom 02.01.2025, UmwStE, Rn. 20.14).\n\nZum Schluss: § 20 Abs. 5, 6 UmwStG zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umwandlungssteuerrecht"
+  ],
+  "quellen": [
+    "§ 20 Abs. 5 S. 1, 2, 3 UmwStG",
+    "§ 20 Abs. 6 S. 1–4 UmwStG",
+    "§ 2 Abs. 4 UmwStG",
+    "§ 25 S. 1, 2 UmwStG",
+    "§ 9 S. 3 UmwStG",
+    "BMF vom 02.01.2025 (UmwStE), Rn. 20.14"
+  ],
+  "slug": "2026-12-18-b2",
+  "kurztitel": "Wie weit lässt sich eine Einbringung steuerlich zurückbeziehen?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Kurzvortrag",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Kurzvortrag",
+      "text": "Kurzvortrag · Einbringung · zurückbeziehen · § 20 Abs. 5, 6 UmwStG · in 10 Minuten · + Markier-Guide § 20 UmwStG · HÖCHSTENS · 8 · Monate zurück",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Gliederung: 10 Minuten · Einstieg · 1 Min. · Warum zurückbeziehen? · Fristen · 3 Min. · § 20 Abs. 6 UmwStG · Folgen · 3 Min. · § 20 Abs. 5 UmwStG · Beispiel · 2 Min. · ein Datum, ein Ergebnis · Fazit · 1 Min. · Kernsatz wiederholen · Am Ende: § 20 UmwStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Einstieg · Ein Einzelunternehmen soll ab Jahresbeginn als GmbH laufen, der Vertrag kommt erst im August. · Die Rückbeziehung macht die GmbH steuerlich schon ab dem Stichtag zur Trägerin des Betriebs. · Das ist die Frage"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Zwei Wege, zwei Fristen · Umwandlungsgesetz · Verschmelzung, Ausgliederung · Bilanzstichtag höchstens 8 Monate vor Anmeldung · § 20 Abs. 6 S. 1, 2 UmwStG · Einzelrechtsnachfolge · Sacheinlage per Vertrag · Höchstens 8 Monate vor Vertrag und Übergang · § 20 Abs. 6 S. 3 UmwStG · Welcher Weg?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Folgen · Einkommen und Vermögen beider Seiten: als wäre der Betrieb am Stichtag übergegangen. · § 20 Abs. 5 S. 1 UmwStG · Nur auf Antrag. · § 20 Abs. 5 S. 1 UmwStG · Entnahmen und Einlagen danach wirken nicht zurück, sie ändern die Anschaffungskosten der Anteile. · § 20 Abs. 5 S. 2, 3 UmwStG · Auf Antrag!"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Beispiel: Vertrag im August · § 20 Abs. 6 S. 3 UmwStG · Vertrag · 20.08.2026 · Übergang des Betriebs · 15.09.2026 · Grenze aus Vertrag · 20.12.2025 · Grenze aus Übergang · 15.01.2026 · Wunsch 31.12.2025 · zu früh · Frühester Stichtag: 15.01.2026"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Typische Nachfragen · Gilt das auch beim Formwechsel einer KG in eine GmbH? · Was passiert mit Entnahmen im Rückwirkungszeitraum? · Kann der Antrag später widerrufen werden? · Antworten in der Beschreibung · Noch Fragen?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Kern: höchstens 8 Monate zurück, auf Antrag · Umwandlung: ab Anmeldung, sonst ab Vertrag und Übergang · Acht Monate max., · Antrag stellen, · Entnahmen gesondert, · beide Grenzen prüfen. · Speichern für Klausur 3 · Bekommst du 10 Minuten voll? · Weiterwischen: § 20 UmwStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "§ 20 UmwStG (Auszug) · Antrag! · Grenze 1 · Grenze 2 · Formwechsel: § 25 S. 2 i. V. m. § 9 S. 3 UmwStG · 8 Monate vor Anmeldung zum Register"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-14",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: Werk-",
+    "lieferung"
+  ],
+  "optionen": [
+    "Werkleistung",
+    "Werklieferung",
+    "Nicht steuerbar"
+  ],
+  "richtig": 1,
+  "text": "Selbst beschaffter Hauptstoff macht die Arbeit zur Lieferung, auch fest eingebaut.",
+  "norm": "§ 3 Abs. 4 UStG",
+  "pairId": "ust-quiz-ust-14",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Auflösung",
+    "B: Werk-",
+    "lieferung",
+    "Werkleistung",
+    "Werklieferung",
+    "Nicht steuerbar",
+    "Selbst beschaffter Hauptstoff macht die Arbeit zur Lieferung, auch fest eingebaut.",
+    "§ 3 Abs. 4 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

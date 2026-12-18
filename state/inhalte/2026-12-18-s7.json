@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Normen",
+    "genau zitieren"
+  ],
+  "punkte": [
+    [
+      "Mit Absatz, Satz, Nummer.",
+      "ok",
+      null
+    ],
+    [
+      "Paragraf allein reicht selten.",
+      "warn",
+      null
+    ],
+    [
+      "Genau zitiert bringt Punkte.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:book",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Normen",
+    "genau zitieren",
+    "Mit Absatz, Satz, Nummer.",
+    "Paragraf allein reicht selten.",
+    "Genau zitiert bringt Punkte."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

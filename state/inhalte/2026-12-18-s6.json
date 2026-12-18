@@ -1,0 +1,42 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Einkommensteuer",
+  "themaId": "est-aufb-est-ks2-17-05",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "§ 17-Verlust:",
+    "wann gesperrt?"
+  ],
+  "norm": "§ 17 Abs. 2 S. 6 EStG",
+  "punkte": [
+    [
+      "Geschenkt: nur, wenn der Schenker ihn hätte nutzen können.",
+      "warn",
+      null
+    ],
+    [
+      "Gekauft: grundsätzlich fünf Jahre relevant beteiligt.",
+      "warn",
+      null
+    ]
+  ],
+  "sichtbareTexte": [
+    "Einkommensteuer",
+    "Norm des Tages",
+    "§ 17-Verlust:",
+    "wann gesperrt?",
+    "§ 17 Abs. 2 S. 6 EStG",
+    "Geschenkt: nur, wenn der Schenker ihn hätte nutzen können.",
+    "Gekauft: grundsätzlich fünf Jahre relevant beteiligt."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
