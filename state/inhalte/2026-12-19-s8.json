@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-3",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Sonstige",
+    "Leistung"
+  ],
+  "punkte": [
+    [
+      "Alles, was keine Lieferung ist.",
+      "ok",
+      "§ 3 Abs. 9 S. 1 UStG"
+    ],
+    [
+      "Auch Dulden oder Unterlassen.",
+      "ok",
+      "§ 3 Abs. 9 S. 2 UStG"
+    ]
+  ],
+  "icon": "tabler:hand-stop",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Klausurtipp",
+    "Sonstige",
+    "Leistung",
+    "Alles, was keine Lieferung ist.",
+    "§ 3 Abs. 9 S. 1 UStG",
+    "Auch Dulden oder Unterlassen.",
+    "§ 3 Abs. 9 S. 2 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

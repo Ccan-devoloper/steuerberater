@@ -1,0 +1,42 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-45",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Einbringungs-",
+    "gewinn I"
+  ],
+  "norm": "§ 22 Abs. 1 S. 3 UmwStG",
+  "punkte": [
+    [
+      "Gemeiner Wert am Stichtag minus Kosten minus Wertansatz der GmbH.",
+      "ok",
+      null
+    ],
+    [
+      "Je abgelaufenes Zeitjahr ein Siebtel weniger.",
+      "warn",
+      null
+    ]
+  ],
+  "sichtbareTexte": [
+    "Umwandlungssteuerrecht",
+    "Norm des Tages",
+    "Einbringungs-",
+    "gewinn I",
+    "§ 22 Abs. 1 S. 3 UmwStG",
+    "Gemeiner Wert am Stichtag minus Kosten minus Wertansatz der GmbH.",
+    "Je abgelaufenes Zeitjahr ein Siebtel weniger."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

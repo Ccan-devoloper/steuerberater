@@ -1,0 +1,61 @@
+{
+  "format": "reel",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-karte-kst-4",
+  "caption": "§ 8b KStG: Dividende an die GmbH – 95 % frei oder voll steuerpflichtig? 💶\n\n▸ Bezüge aus Beteiligungen bleiben bei der Einkommensermittlung außer Ansatz (§ 8b Abs. 1 S. 1 KStG); 5 % gelten als nicht abziehbare Betriebsausgaben (§ 8b Abs. 5 S. 1 KStG).\n▸ Streubesitz: Betrug die Beteiligung zu Beginn des Kalenderjahres unmittelbar weniger als 10 %, ist die Dividende voll zu berücksichtigen (§ 8b Abs. 4 S. 1 KStG).\n▸ Der Erwerb einer Beteiligung von mindestens 10 % gilt als zu Beginn des Kalenderjahres erfolgt (§ 8b Abs. 4 S. 6 KStG).\n\nSpeichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#körperschaftsteuer"
+  ],
+  "quellen": [
+    "§ 8b Abs. 1 S. 1 KStG",
+    "§ 8b Abs. 4 S. 1, 6 KStG",
+    "§ 8b Abs. 5 S. 1 KStG"
+  ],
+  "slug": "2026-12-19-b3",
+  "kurztitel": "§ 8b Dividende",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "gegensatz",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Dividende an GmbH: immer 95 % frei?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Ab 10 %"
+    },
+    {
+      "art": "schritt",
+      "titel": "Streubesitz"
+    },
+    {
+      "art": "schritt",
+      "titel": "Zukauf im Jahr"
+    }
+  ],
+  "sprecher": [
+    "Dividende an die GmbH ist immer zu fünfundneunzig Prozent steuerfrei? Nicht bei Streubesitz.",
+    "Ab zehn Prozent zu Jahresbeginn bleibt die Dividende außer Ansatz. Fünf Prozent gelten als nicht abziehbar.",
+    "Unter zehn Prozent ist Streubesitz: Die Dividende ist voll steuerpflichtig.",
+    "Achtung: Kauft die GmbH im Jahr auf einen Schlag mindestens zehn Prozent, gilt das als Erwerb zu Jahresbeginn.",
+    "Merke: Ab zehn Prozent zu Jahresbeginn fünfundneunzig Prozent frei, darunter voll."
+  ],
+  "dauerS": 36.221,
+  "tempo": 1
+}

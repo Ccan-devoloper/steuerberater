@@ -1,0 +1,74 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-karte-kst-6",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Einlagekonto:",
+    "wann verwendet?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Erst ",
+        null
+      ],
+      [
+        "ausschüttbarer",
+        "a"
+      ]
+    ],
+    [
+      [
+        "Gewinn",
+        "a"
+      ],
+      [
+        ", dann",
+        null
+      ]
+    ],
+    [
+      [
+        "Einlagekonto",
+        "b"
+      ],
+      [
+        ",",
+        null
+      ]
+    ],
+    [
+      [
+        "nie ",
+        null
+      ],
+      [
+        "negativ",
+        "c"
+      ]
+    ]
+  ],
+  "norm": "§ 27 Abs. 1 S. 3, 4 KStG",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Merksatz",
+    "Einlagekonto:",
+    "wann verwendet?",
+    "Erst ausschüttbarer",
+    "Gewinn, dann",
+    "Einlagekonto,",
+    "nie negativ",
+    "§ 27 Abs. 1 S. 3, 4 KStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

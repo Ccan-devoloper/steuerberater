@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Unklarer",
+    "Sachverhalt?"
+  ],
+  "punkte": [
+    [
+      "Annahme kurz offenlegen.",
+      "ok",
+      null
+    ],
+    [
+      "Dann konsequent weiterlösen.",
+      "ok",
+      null
+    ],
+    [
+      "Nie den Fall umdeuten.",
+      "warn",
+      null
+    ]
+  ],
+  "icon": "tabler:help-circle",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Unklarer",
+    "Sachverhalt?",
+    "Annahme kurz offenlegen.",
+    "Dann konsequent weiterlösen.",
+    "Nie den Fall umdeuten."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

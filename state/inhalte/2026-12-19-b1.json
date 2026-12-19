@@ -1,0 +1,78 @@
+{
+  "format": "klausurtechnik",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "klausurtechnik-k3-2026-51",
+  "caption": "Klausurtechnik für die Bilanzklausur: so sicherst du Punkte, Textziffer für Textziffer.\n\n1. Erst Aufgaben und Punkteverteilung aller Teile lesen, dann den Sachverhalt.\n2. Zeit planen: Bearbeitungszeit durch Gesamtpunkte ergibt die Minuten pro Punkt. Die Bearbeitungszeit beträgt höchstens sechs Stunden (§ 18 Abs. 1 S. 3 DVStB).\n3. Jede Textziffer einzeln lösen; hakt eine, Annahme notieren und weiter.\n4. Festes Raster in jeder Textziffer: Ansatz, Bewertung, Folgen (Bilanzposten, Buchungssatz, Gewinnauswirkung). Bewertungsmaßstäbe stehen in § 6 Abs. 1 Nr. 1 und 2 EStG.\n5. Die letzten Minuten: offene Textziffern mit Ergebnis und Norm anreißen, keine neue Großbaustelle.\n\nTypische Punktverluste: Ergebnis ohne Norm, Handels- und Steuerbilanz vermischt, Gewinnauswirkung vergessen.\n\nIn der schriftlichen Prüfung sind Markierungen im Gesetzestext zulässig, Anmerkungen nicht.\n\nZum Schluss: § 6 Abs. 1 EStG zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§ 18 Abs. 1 S. 3 DVStB",
+    "§ 6 Abs. 1 Nr. 1, 2 EStG"
+  ],
+  "slug": "2026-12-19-b1",
+  "kurztitel": "Bilanzklausur: Punkte sichern, Textziffer für Textziffer",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Klausurtechnik",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Klausurtechnik",
+      "text": "Klausurtechnik · Bilanzklausur: · Punkte sichern · in 5 Schritten · + Markier-Guide § 6 EStG",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Strategie in 5 Schritten · Punkte je Teil notieren · Zeit nach Punkten planen · Jede Textziffer einzeln · Festes Lösungsraster · Rest kurz anreißen · Am Ende: § 6 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "1 + 2 · Punkte und Zeit · Erst Aufgaben und Punkte aller Teile lesen, dann den Sachverhalt. · Bearbeitungszeit durch Gesamtpunkte: Minuten pro Punkt. · Beispiel: 360 Minuten, 100 Punkte, gut 3,5 Minuten pro Punkt. · Uhr im Blick"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "3 · Textziffer für Textziffer · Jede Textziffer ist ein eigener kleiner Fall mit eigenen Punkten. · Eine hakt? Annahme notieren und weiter. · Ein sauberer Weg bringt auch bei falscher Zahl oft Teilpunkte. · Nicht festbeißen"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "4 · Festes Raster · Ansatz: Wirtschaftsgut, Zurechnung, Betriebsvermögen? · Bewertung: Maßstab, Anschaffungs- oder Herstellungskosten, AfA, Teilwert. · Folgen: Bilanzposten, Buchungssatz, Gewinnauswirkung. · Immer gleich"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Hier gehen Punkte verloren · Ergebnis ohne Norm. · Handelsbilanz und Steuerbilanz vermischt. · Gewinnauswirkung vergessen. · Kenn ich!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "5 · Die letzten 20 Minuten · Offene Textziffern kurz anreißen: Ergebnis und Norm. · Keine neue Großbaustelle beginnen. · Gewinnauswirkungen zusammenfassen, wenn verlangt. · Abgabe sicher"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Faustregel: Zeit durch Punkte = Minuten pro Punkt · Jede Textziffer: Ansatz, Bewertung, Folgen · Punkte zuerst lesen, · Zeit je Punkt planen, · Raster durchziehen, · Rest anreißen. · Speichern für Klausur 3 · Wie planst du die Zeit? · Weiterwischen: § 6 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "§ 6 Abs. 1 EStG (Auszug) · abnutzbares AV · AfA abziehen · nur bei Dauer · Boden, Vorräte · Markieren ist in der Klausur erlaubt · Anmerkungen im Gesetzestext nicht"
+    }
+  ]
+}
