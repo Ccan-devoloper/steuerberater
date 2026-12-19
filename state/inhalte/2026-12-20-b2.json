@@ -1,0 +1,87 @@
+{
+  "format": "pruefungsfrage",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-modul-kst-14",
+  "caption": "Prüfungsfrage KSt: zinsloses Darlehen zwischen GmbH und Gesellschafter – welche Folgen?\n\nFall: Die Kobalt GmbH leiht ihrem Alleingesellschafter Jannik am 01.01.2026 zinslos 200.000 €; fremdüblich wären 5 %.\n\nLösung:\n▸ GmbH: Der Zinsverzicht ist eine verhinderte Vermögensmehrung, die durch das Gesellschaftsverhältnis veranlasst ist (R 8.5 Abs. 1 KStR). Die vGA von 10.000 € mindert das Einkommen nicht und wird außerbilanziell hinzugerechnet (§ 8 Abs. 3 S. 2 KStG).\n▸ Jannik: Verdeckte Gewinnausschüttungen gehören zu den Einnahmen aus Kapitalvermögen (§ 20 Abs. 1 Nr. 1 S. 2 EStG).\n▸ Ist Gesellschafterin eine Kapitalgesellschaft mit mindestens 10 % zu Beginn des Kalenderjahres, bleibt der Bezug außer Ansatz, 5 % gelten als nicht abziehbar (§ 8b Abs. 1, 4, 5 KStG).\n\nKlausurfalle: Gewährt der Gesellschafter der GmbH ein zinsloses Darlehen, liegt keine verdeckte Einlage vor; Nutzungsvorteile sind nicht einlagefähig (H 8.9 KStH „Nutzungsvorteile“; BFH vom 26.10.1987, GrS 2/86, BStBl II 1988, 348).\n\nZum Schluss: § 8 Abs. 3 KStG, § 20 Abs. 1 Nr. 1 EStG, R 8.5 KStR und H 8.9 KStH zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#körperschaftsteuer"
+  ],
+  "quellen": [
+    "§ 8 Abs. 3 S. 2, 3 KStG",
+    "R 8.5 Abs. 1 KStR",
+    "H 8.9 KStH (Nutzungsvorteile)",
+    "BFH vom 26.10.1987, GrS 2/86, BStBl II 1988, 348",
+    "§ 20 Abs. 1 Nr. 1 S. 2 EStG",
+    "§ 8b Abs. 1, 4, 5 KStG"
+  ],
+  "slug": "2026-12-20-b2",
+  "kurztitel": "Gesellschafterdarlehen und Zinsvorteile",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfungsfrage",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfungsfrage",
+      "text": "Prüfungsfrage · Zinsloses · Darlehen · § 8 Abs. 3 S. 2 KStG · Klausurfrage · + Markier-Guide § 8 + R 8.5 · Darlehen · 200.000 € · 0 % Zins",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Der Fall · Die Kobalt GmbH leiht ihrem Alleingesellschafter Jannik am 01.01.2026 zinslos 200.000 €. · Unter Fremden wären 5 % Zinsen üblich. · Zinslos, super!"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Die Klausurfrage · Welche Folgen hat der Zinsverzicht 2026 für die GmbH und für Jannik? · Erst lösen, dann weiterwischen · Wo ist das Problem?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Lösung: die GmbH · Verzicht auf Zinsen: verhinderte Vermögensmehrung, veranlasst durch das Gesellschaftsverhältnis. · R 8.5 Abs. 1 KStR · vGA außerhalb der Bilanz hinzurechnen. · § 8 Abs. 3 S. 2 KStG · Wie viel?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "vGA rechnen · § 8 Abs. 3 S. 2 KStG · Darlehen · 200.000 € · Fremdüblicher Zins · 5 % · Vereinbarter Zins · 0 % · vGA 2026 · 10.000 € · Erhöht das Einkommen der GmbH"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Lösung: Jannik · Der Zinsvorteil ist eine verdeckte Gewinnausschüttung, also Kapitalertrag. · § 20 Abs. 1 Nr. 1 S. 2 EStG · Wäre eine Mutter-GmbH Gesellschafterin: ab 10 % zu 95 % frei. · § 8b Abs. 1, 4, 5 KStG · Also Einnahme"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Umgekehrt: keine Einlage · Leiht Jannik der GmbH zinslos Geld, liegt keine verdeckte Einlage vor. · H 8.9 KStH · Nutzungsvorteile sind nicht einlagefähig; der Gewinn der GmbH bleibt einfach höher. · Nicht spiegelbildlich?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Antwort: vGA 10.000 €, bei Jannik Kapitalertrag · Umgekehrt: keine verdeckte Einlage · GmbH verzichtet: vGA, · Gesellschafter verzichtet: · keine Einlage. · Speichern für Klausur 2 · Beide Richtungen parat? · Weiterwischen: § 8 + R 8.5 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "§ 8 KStG, § 20 EStG (Auszug) · Zinsverzicht der GmbH · außerbilanziell · Nutzung: keine · beim Gesellschafter · Gesellschafterin eine GmbH ab 10 %? · § 8b KStG: im Ergebnis 95 % steuerfrei"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "R 8.5 KStR, H 8.9 KStH (Auszug) · Zinsverzicht · Gesellschafter! · keine vE · zinslos an die GmbH · BFH vom 26.10.1987, GrS 2/86 · BStBl 1988 II S. 348"
+    }
+  ]
+}

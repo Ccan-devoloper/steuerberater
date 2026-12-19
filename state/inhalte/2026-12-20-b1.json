@@ -1,0 +1,74 @@
+{
+  "format": "wochenrueckblick",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Alle Klausuren",
+  "themaId": "wochenrueckblick-alle-2026-51",
+  "caption": "Wochenrückblick KW 51: je Klausur die Themen der Woche.\n\nKlausur 1 (AO, USt, ErbSt)\n1. Wird ein Grundlagenbescheid geändert, ist der Folgebescheid anzupassen (§ 175 Abs. 1 S. 1 Nr. 1 AO); für diesen Teil läuft die Festsetzungsfrist frühestens zwei Jahre nach Bekanntgabe des Grundlagenbescheids ab (§ 171 Abs. 10 S. 1 AO).\n2. Ein Änderungsbescheid kann nur angegriffen werden, soweit die Änderung reicht (§ 351 Abs. 1 AO); Einwände gegen den Grundlagenbescheid gehören in dessen Anfechtung (§ 351 Abs. 2 AO).\n\nKlausur 2 (Ertragsteuern)\n3. Gewerbesteuer-Zerlegung nach dem Verhältnis der Arbeitslöhne (§ 29 Abs. 1 Nr. 1 GewStG); betreibt keine juristische Person das Unternehmen, zählen für die tätigen Unternehmer insgesamt 25.000 € (§ 31 Abs. 5 GewStG).\n4. Veranlagte beschränkt Steuerpflichtige: Für die Tarifberechnung wird das zu versteuernde Einkommen um den Grundfreibetrag erhöht, bei Einkünften aus nichtselbständiger Arbeit nur um den Teil, der diese Einkünfte übersteigt (§ 50 Abs. 1 S. 2 EStG).\n\nKlausur 3 (Buchführung und Bilanzwesen)\n5. Gewinn der Mitunternehmerschaft: Anteil am Bilanzgewinn der Gesellschaft, dazu Ergebnisse aus Ergänzungs- und Sonderbilanzen mit den Sondervergütungen (§ 15 Abs. 1 S. 1 Nr. 2 EStG).\n6. Rückbeziehung einer Einbringung durch Einzelrechtsnachfolge: höchstens acht Monate vor Abschluss des Einbringungsvertrags und vor Übergang des Betriebsvermögens (§ 20 Abs. 6 S. 3 UmwStG); bei Umwandlungen nach dem UmwG acht Monate vor der Anmeldung (§ 20 Abs. 6 S. 1, 2 UmwStG).\n\nZum Schluss: § 351 Abs. 1, 2 AO zum Markieren. Speichern für alle drei Klausuren 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#steuerrecht"
+  ],
+  "quellen": [
+    "§ 175 Abs. 1 S. 1 Nr. 1 AO",
+    "§ 171 Abs. 10 S. 1 AO",
+    "§ 351 Abs. 1, 2 AO",
+    "§ 29 Abs. 1 Nr. 1 GewStG",
+    "§ 31 Abs. 5 GewStG",
+    "§ 50 Abs. 1 S. 2 EStG",
+    "§ 15 Abs. 1 S. 1 Nr. 2 EStG",
+    "§ 20 Abs. 6 S. 1–3 UmwStG"
+  ],
+  "slug": "2026-12-20-b1",
+  "kurztitel": "Alle Klausuren: sechs Themen der Woche 51",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Wochenrückblick",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Wochenrückblick",
+      "text": "Wochenrückblick · Alle 3 · Klausuren · 6 Themen · + Markier-Guide § 351 AO · Woche 51 · 3 · Klausuren",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in 3 Klausuren · Klausur 1 · Abgabenordnung · §§ 171, 175, 351 AO · Folgebescheid und Änderungsbescheid · Klausur 2 · GewSt und IStR · §§ 29, 31 GewStG · § 50 EStG · Zerlegung und Gebietsfremde · Klausur 3 · PersG und UmwSt · § 15 EStG · § 20 UmwStG · Sonderbereich und Rückwirkung · Am Ende: § 351 AO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 1 · Abgabenordnung · Geänderter Grundlagenbescheid: Folgebescheid ändern, Frist mindestens zwei Jahre nach Bekanntgabe. · § 175 Abs. 1 S. 1 Nr. 1, § 171 Abs. 10 S. 1 AO · Änderungsbescheid nur anfechtbar, soweit die Änderung reicht. · § 351 Abs. 1 AO · Einwände gegen den Grundlagenbescheid nur dort. · § 351 Abs. 2 AO · Welcher Bescheid?"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 2 · GewSt und IStR · Zerlegung nach Arbeitslöhnen; ohne juristische Person 25.000 € Unternehmerlohn ansetzen. · § 29 Abs. 1 Nr. 1, § 31 Abs. 5 GewStG · Gebietsfremde: Tarif auf Einkommen plus Grundfreibetrag, bei Arbeitslohn nur eingeschränkt. · § 50 Abs. 1 S. 2 EStG · Wer bekommt was?"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 3 · PersG und UmwSt · Gewinn der KG plus Sondervergütungen plus Ergänzungsbilanzen. · § 15 Abs. 1 S. 1 Nr. 2 EStG · Einbringung durch Einzelrechtsnachfolge: höchstens acht Monate zurück, ab Vertrag und Übergang. · § 20 Abs. 6 S. 3 UmwStG · Acht Monate!"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in allen 3 Klausuren · Verfahren · Ertragsteuern · Bilanz · Folgebescheid zieht nach, · Änderung ist der Rahmen, · Löhne zerlegen, · acht Monate zurück. · Speichern für alle 3 Klausuren · Welche Klausur wackelt noch? · Weiterwischen: § 351 AO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "§ 351 AO (Auszug) · Änderung · Rahmen · Grundlage anfechten! · Einwände gegen den Gewinnanteil? · Einspruch gegen den Feststellungsbescheid"
+    }
+  ]
+}

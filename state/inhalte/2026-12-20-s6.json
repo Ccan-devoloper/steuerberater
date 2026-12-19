@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-aufb-erbst-v-27",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Wer bekommt",
+    "wie viel frei?"
+  ],
+  "norm": "§ 16 Abs. 1 ErbStG",
+  "punkte": [
+    [
+      "Ehegatte 500.000 €, Kind 400.000 €, Enkel 200.000 €.",
+      "ok",
+      "§ 16 Abs. 1 Nr. 1–3 ErbStG"
+    ],
+    [
+      "Geschwister, Nichten, Neffen: nur 20.000 €.",
+      "warn",
+      "§ 15 Abs. 1, § 16 Abs. 1 Nr. 5 ErbStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Erbschaftsteuer",
+    "Norm des Tages",
+    "Wer bekommt",
+    "wie viel frei?",
+    "§ 16 Abs. 1 ErbStG",
+    "Ehegatte 500.000 €, Kind 400.000 €, Enkel 200.000 €.",
+    "§ 16 Abs. 1 Nr. 1–3 ErbStG",
+    "Geschwister, Nichten, Neffen: nur 20.000 €.",
+    "§ 15 Abs. 1, § 16 Abs. 1 Nr. 5 ErbStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

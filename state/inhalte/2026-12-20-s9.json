@@ -1,0 +1,59 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-karte-k3-13",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Anzahlung",
+    "erhalten?"
+  ],
+  "zeilen": [
+    [
+      [
+        "USt mit ",
+        null
+      ],
+      [
+        "Vereinnahmung",
+        "a"
+      ]
+    ],
+    [
+      [
+        "Anzahlung ",
+        null
+      ],
+      [
+        "netto",
+        "b"
+      ]
+    ],
+    [
+      [
+        "passivieren",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 13 Abs. 1 Nr. 1 Buchst. a S. 4 UStG",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Merksatz",
+    "Anzahlung",
+    "erhalten?",
+    "USt mit Vereinnahmung",
+    "Anzahlung netto",
+    "passivieren",
+    "§ 13 Abs. 1 Nr. 1 Buchst. a S. 4 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

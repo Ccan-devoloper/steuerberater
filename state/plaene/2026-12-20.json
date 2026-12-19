@@ -1,0 +1,102 @@
+{
+  "datum": "2026-12-20",
+  "erzeugt": "2026-12-19T23:29:39.412Z",
+  "quelle": "vorproduktion",
+  "providerKostenUsd": 0,
+  "beitraege": [
+    {
+      "slot": "b1",
+      "zeit": "08:30",
+      "format": "wochenrueckblick",
+      "themaId": "wochenrueckblick-alle-2026-51",
+      "themaTitel": "Alle Klausuren: sechs Themen der Woche 51",
+      "fach": null,
+      "klausur": 0,
+      "status": "geplant"
+    },
+    {
+      "slot": "b2",
+      "zeit": "13:30",
+      "format": "pruefungsfrage",
+      "themaId": "kst-modul-kst-14",
+      "themaTitel": "Gesellschafterdarlehen und Zinsvorteile",
+      "fach": "kst",
+      "klausur": 2,
+      "status": "geplant"
+    },
+    {
+      "slot": "b3",
+      "zeit": "19:00",
+      "format": "reel",
+      "themaId": "umwst-aufb-umw-2-48",
+      "themaTitel": "Welche Vorgänge stehen einer schädlichen Anteilsveräußerung gleich?",
+      "fach": "umwst",
+      "klausur": 3,
+      "status": "geplant"
+    }
+  ],
+  "stories": [
+    {
+      "slot": "s4",
+      "zeit": "07:07",
+      "art": "frage",
+      "themaId": "persg-quiz-k3-32",
+      "status": "geplant"
+    },
+    {
+      "slot": "s5",
+      "zeit": "07:09",
+      "art": "antwort",
+      "themaId": "persg-quiz-k3-32",
+      "status": "geplant"
+    },
+    {
+      "slot": "s1",
+      "zeit": "08:30",
+      "art": "teaser",
+      "beitragSlot": "b1",
+      "status": "geplant"
+    },
+    {
+      "slot": "s6",
+      "zeit": "12:14",
+      "art": "norm",
+      "themaId": "erbst-aufb-erbst-v-27",
+      "status": "geplant"
+    },
+    {
+      "slot": "s2",
+      "zeit": "13:30",
+      "art": "teaser",
+      "beitragSlot": "b2",
+      "status": "geplant"
+    },
+    {
+      "slot": "s7",
+      "zeit": "14:40",
+      "art": "tipp",
+      "status": "geplant"
+    },
+    {
+      "slot": "s8",
+      "zeit": "17:04",
+      "art": "tipp",
+      "themaId": "gewst-aufb-gewst-ks-02",
+      "status": "geplant"
+    },
+    {
+      "slot": "s3",
+      "zeit": "19:00",
+      "art": "teaser",
+      "beitragSlot": "b3",
+      "status": "geplant"
+    },
+    {
+      "slot": "s9",
+      "zeit": "19:12",
+      "art": "merksatz",
+      "themaId": "bilanz-karte-k3-13",
+      "status": "geplant"
+    }
+  ]
+}

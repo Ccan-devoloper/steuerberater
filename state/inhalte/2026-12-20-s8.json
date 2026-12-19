@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "gewst",
+  "klausur": 2,
+  "fachLabel": "Gewerbesteuer",
+  "themaId": "gewst-aufb-gewst-ks-02",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "GewSt-Pflicht:",
+    "ab wann?"
+  ],
+  "punkte": [
+    [
+      "Einzelunternehmen, OHG, KG: ab werbender Tätigkeit.",
+      "ok",
+      "R 2.5 Abs. 1 GewStR"
+    ],
+    [
+      "GmbH: spätestens ab Eintragung.",
+      "ok",
+      "R 2.5 Abs. 2 GewStR"
+    ]
+  ],
+  "icon": "tabler:calendar-event",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Gewerbesteuer",
+    "Klausurtipp",
+    "GewSt-Pflicht:",
+    "ab wann?",
+    "Einzelunternehmen, OHG, KG: ab werbender Tätigkeit.",
+    "R 2.5 Abs. 1 GewStR",
+    "GmbH: spätestens ab Eintragung.",
+    "R 2.5 Abs. 2 GewStR"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

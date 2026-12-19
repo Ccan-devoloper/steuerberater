@@ -1,0 +1,60 @@
+{
+  "format": "reel",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-48",
+  "caption": "Sperrfrist nach Einbringung: Was steht einer Veräußerung gleich? 🛑\n\n▸ Veräußert der Einbringende die erhaltenen Anteile innerhalb von sieben Jahren, wird rückwirkend der Einbringungsgewinn I besteuert (§ 22 Abs. 1 S. 1 UmwStG).\n▸ Wie ein Verkauf zählt auch, wenn die Anteile ohne Gegenleistung in eine Kapitalgesellschaft oder Genossenschaft wandern – etwa als verdeckte Einlage in die Holding (§ 22 Abs. 1 S. 6 Nr. 1 UmwStG).\n▸ Ebenso: Auflösung und Abwicklung, Kapitalherabsetzung mit Rückzahlung, Ausschüttung oder Rückzahlung aus dem steuerlichen Einlagekonto (§ 22 Abs. 1 S. 6 Nr. 3 UmwStG).\n▸ Unschädlich: unentgeltliche Rechtsnachfolge, etwa die Schenkung an eine natürliche Person; der Rechtsnachfolger gilt als Einbringender (§ 22 Abs. 6 UmwStG).\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umwandlungssteuerrecht"
+  ],
+  "quellen": [
+    "§ 22 Abs. 1 S. 1, 6 Nr. 1, 3 UmwStG",
+    "§ 22 Abs. 6 UmwStG"
+  ],
+  "slug": "2026-12-20-b3",
+  "kurztitel": "Welche Vorgänge stehen einer schädlichen Anteilsveräußerung gleich?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "merksatz",
+  "hookStil": "knall",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Anteile in die Holding?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Gratis an eine GmbH"
+    },
+    {
+      "art": "schritt",
+      "titel": "Ebenso schädlich"
+    },
+    {
+      "art": "schritt",
+      "titel": "Unschädlich"
+    }
+  ],
+  "sprecher": [
+    "Sperrfrist läuft, und die Anteile kommen einfach in die Holding-GmbH? Stopp! Das ist schädlich.",
+    "Wer die erhaltenen Anteile unentgeltlich auf eine Kapitalgesellschaft überträgt, löst den Einbringungsgewinn eins aus.",
+    "Ebenso schädlich: Auflösung der Gesellschaft, Kapitalrückzahlung oder Ausschüttungen aus dem Einlagekonto.",
+    "Unschädlich ist die Schenkung an eine natürliche Person. Der Beschenkte übernimmt die Sperrfrist.",
+    "Merke: An eine GmbH verschenkt ist schädlich, an Menschen verschenkt nicht."
+  ],
+  "dauerS": 37.463,
+  "tempo": 1
+}
