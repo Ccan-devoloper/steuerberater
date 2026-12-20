@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-15",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: beim",
+    "Empfänger"
+  ],
+  "optionen": [
+    "Am Sitz des Beraters",
+    "Wo der Empfänger sein Unternehmen betreibt",
+    "Immer im Inland"
+  ],
+  "richtig": 1,
+  "text": "B2B-Grundregel. Sonderorte wie beim Grundstück gehen vor.",
+  "norm": "§ 3a Abs. 2 S. 1 UStG",
+  "pairId": "ust-quiz-ust-15",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Auflösung",
+    "B: beim",
+    "Empfänger",
+    "Am Sitz des Beraters",
+    "Wo der Empfänger sein Unternehmen betreibt",
+    "Immer im Inland",
+    "B2B-Grundregel. Sonderorte wie beim Grundstück gehen vor.",
+    "§ 3a Abs. 2 S. 1 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-15",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Beratung an",
+    "Unternehmer: Ort?"
+  ],
+  "optionen": [
+    "Am Sitz des Beraters",
+    "Wo der Empfänger sein Unternehmen betreibt",
+    "Immer im Inland"
+  ],
+  "pairId": "ust-quiz-ust-15",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Prüfungsfrage",
+    "Beratung an",
+    "Unternehmer: Ort?",
+    "Am Sitz des Beraters",
+    "Wo der Empfänger sein Unternehmen betreibt",
+    "Immer im Inland",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

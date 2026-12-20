@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-4-10",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Doppelwohnsitz:",
+    "wer ist ansässig?"
+  ],
+  "norm": "Art. 4 Abs. 2 OECD-MA",
+  "punkte": [
+    [
+      "Erst ständige Wohnstätte, dann Lebensmittelpunkt.",
+      "ok",
+      "Art. 4 Abs. 2 Buchst. a OECD-MA"
+    ],
+    [
+      "Unbeschränkt steuerpflichtig bleibt man trotzdem.",
+      "warn",
+      "§ 1 Abs. 1 EStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Internationales Steuerrecht",
+    "Norm des Tages",
+    "Doppelwohnsitz:",
+    "wer ist ansässig?",
+    "Art. 4 Abs. 2 OECD-MA",
+    "Erst ständige Wohnstätte, dann Lebensmittelpunkt.",
+    "Art. 4 Abs. 2 Buchst. a OECD-MA",
+    "Unbeschränkt steuerpflichtig bleibt man trotzdem.",
+    "§ 1 Abs. 1 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

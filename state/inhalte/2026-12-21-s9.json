@@ -1,0 +1,68 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-aufb-ao-jacobs-8-5",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Einspruchsfrist",
+    "sicher zählen"
+  ],
+  "zeilen": [
+    [
+      [
+        "Tag 4",
+        "a"
+      ],
+      [
+        " nach Aufgabe,",
+        null
+      ]
+    ],
+    [
+      [
+        "dann ",
+        null
+      ],
+      [
+        "ein Monat",
+        "b"
+      ],
+      [
+        ",",
+        null
+      ]
+    ],
+    [
+      [
+        "Wochenende",
+        "c"
+      ],
+      [
+        " schiebt.",
+        null
+      ]
+    ]
+  ],
+  "norm": "§§ 108, 122, 355 AO",
+  "groesse": 78,
+  "sichtbareTexte": [
+    "Abgabenordnung",
+    "Merksatz",
+    "Einspruchsfrist",
+    "sicher zählen",
+    "Tag 4 nach Aufgabe,",
+    "dann ein Monat,",
+    "Wochenende schiebt.",
+    "§§ 108, 122, 355 AO"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

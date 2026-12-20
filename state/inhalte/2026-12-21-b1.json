@@ -1,0 +1,85 @@
+{
+  "format": "pruefungsfrage",
+  "fach": "gewst",
+  "klausur": 2,
+  "fachLabel": "Gewerbesteuer",
+  "themaId": "gewst-aufb-gewst-ks-06",
+  "caption": "Gewerbeverlust nach Gesellschafterwechsel: Wie viel darf die OHG noch abziehen? Eine echte Prüfungsfrage für Klausur 2.\n\n▸ Träger des Verlustabzugs ist bei der Mitunternehmerschaft jeder einzelne Mitunternehmer (Unternehmeridentität, R 10a.3 Abs. 3 S. 1 GewStR); zusätzlich muss derselbe Betrieb fortgeführt werden (Unternehmensidentität, R 10a.2 GewStR).\n▸ Der Fehlbetrag wird nach dem allgemeinen Gewinnverteilungsschlüssel ohne Vorabgewinnanteile auf die Mitunternehmer verteilt (§ 10a S. 4 GewStG).\n▸ Scheidet ein Gesellschafter aus, entfällt sein Verlustanteil; der Erwerber seines Anteils übernimmt ihn nicht (R 10a.3 Abs. 3 GewStR).\n▸ Der verbleibende Anteil wird nur mit dem Gewerbeertrag verrechnet, der nach dem Gewinnverteilungsschlüssel des Abzugsjahres auf diesen Mitunternehmer entfällt (§ 10a S. 5 GewStG).\n▸ Sockel 1 Mio. €, darüber 60 % (§ 10a S. 1, 2 GewStG) – nicht 70 % wie bei der Einkommensteuer (§ 10d Abs. 2 S. 1 EStG). Der Rest wird gesondert festgestellt (§ 10a S. 6 GewStG).\n\nLösung: 300.000 € × 50 % = 150.000 €, Abzug 120.000 €, Gewerbeertrag 180.000 €. Variante: 100.000 € Abzug, 20.000 € Fehlbetrag festzustellen.\n\nZum Schluss: § 10a GewStG und R 10a.3 Abs. 3 GewStR zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#gewerbesteuer"
+  ],
+  "quellen": [
+    "§ 10a S. 1, 2, 4, 5, 6 GewStG",
+    "R 10a.2 GewStR",
+    "R 10a.3 Abs. 3 GewStR",
+    "§ 10d Abs. 2 S. 1 EStG"
+  ],
+  "slug": "2026-12-21-b1",
+  "kurztitel": "Gewerbeverlust: Wer darf ihn wann und wie weit nutzen?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfungsfrage",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfungsfrage",
+      "text": "Prüfungsfrage · Verlust nach · Wechsel? · § 10a GewStG · Die Frage · + Markier-Guide § 10a + R 10a.3 · Fehlbetrag · 240.000 € · Wie viel bleibt?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Die Klausurfrage · Ida und Tarek sind je zur Hälfte an einer OHG beteiligt. Fehlbetrag zum 31.12.2025: 240.000 €. · Tarek verkauft seinen Anteil zum 31.12.2025 an Nuri. · Gewerbeertrag 2026: 300.000 €. Wie viel Verlust geht ab? · Ich bin Ida."
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Wem gehört der Verlust? · Nicht der OHG, sondern jedem Mitunternehmer selbst. · R 10a.3 Abs. 3 S. 1 GewStR · Verteilt wird nach dem allgemeinen Gewinnschlüssel, Vorabgewinne zählen nicht. · § 10a S. 4 GewStG · Und: Es muss derselbe Betrieb bleiben. · R 10a.2 GewStR · Ich bin Nuri, der Neue."
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Tarek geht, sein Verlust auch · Tareks Hälfte, 120.000 €, fällt mit seinem Ausscheiden weg. · R 10a.3 Abs. 3 GewStR · Nuri hat diesen Verlust nicht selbst erlitten. Der Kaufvertrag ändert daran nichts. · Nichts für mich?"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Idas Hälfte bleibt · Ihre 120.000 € gehen nur gegen ihren Anteil am Gewerbeertrag 2026. · § 10a S. 5 GewStG · Anteil nach dem Gewinnschlüssel des Abzugsjahres: 50 %. · Über 1 Mio. €: 60 %, nicht 70 % wie § 10d · § 10a S. 2 GewStG · Nur mein Anteil."
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Lösung · § 10a S. 1, 5 GewStG · Gewerbeertrag 2026 · 300.000 € · davon Ida (50 %) · 150.000 € · Abzug Idas Fehlbetrag · – 120.000 € · Gewerbeertrag nach Abzug · 180.000 € · Tareks 120.000 € sind verloren"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Jetzt du · Variante: Der Gewerbeertrag 2026 beträgt nur 200.000 €. · Wie viel wird abgezogen, und was stellt das Finanzamt zum 31.12.2026 fest? · Rechnest du mit?"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Lösung Variante · § 10a S. 5, 6 GewStG · davon Ida (50 %) · 100.000 € · Abzug Idas Fehlbetrag · – 100.000 € · Fehlbetrag 31.12.2026 · 20.000 € · Rest bleibt Ida."
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "Abziehbar: 120.000 €, nicht 240.000 € · Ausgeschiedener Anteil weg, Rest nur gegen eigenen Anteil · Verlust folgt Person, · Abgang: Anteil weg, · Rest nur gegen · eigenen Ertrag. · Speichern für Klausur 2 · 240.000 € abgezogen? · Weiterwischen: § 10a + R 10a.3 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Gewerbesteuer",
+      "text": "§ 10a GewStG Gewerbeverlust (Auszug) · Sockel · Verlust je Kopf · ohne Vorab · Ertrag je Kopf · R 10a.3 Abs. 3 GewStR (Auszug) · je Person · Tarek: weg · Nuri: nichts · Unternehmensidentität: R 10a.2 GewStR · Derselbe Betrieb muss weiterlaufen"
+    }
+  ]
+}

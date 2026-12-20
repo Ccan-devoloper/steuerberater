@@ -1,0 +1,60 @@
+{
+  "format": "reel",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-aufb-erbst-v-28",
+  "caption": "Erbschaftsteuer knapp über der Wertgrenze: So rechnest du den Härteausgleich. 🧮\n\n▸ Stufentarif: Ein Steuersatz gilt für den gesamten Erwerb; in Steuerklasse I bis 75.000 € 7 %, bis 300.000 € 11 %, bis 600.000 € 15 % (§ 19 Abs. 1 ErbStG).\n▸ Härteausgleich: Der Unterschied zur Steuer an der letzten Wertgrenze wird nur erhoben, soweit er bei Sätzen bis 30 % aus der Hälfte, bei Sätzen über 30 % aus drei Vierteln des übersteigenden Betrags gedeckt werden kann (§ 19 Abs. 3 Buchst. a, b ErbStG).\n▸ Beispiel Steuerklasse I, steuerpflichtiger Erwerb nach Freibetrag 310.000 €: regulär 15 % = 46.500 €. Vergleich: 300.000 € × 11 % = 33.000 € + 50 % von 10.000 € = 5.000 €, also 38.000 €.\n\nSpeichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#erbschaftsteuer"
+  ],
+  "quellen": [
+    "§ 19 Abs. 1 ErbStG",
+    "§ 19 Abs. 3 Buchst. a, b ErbStG"
+  ],
+  "slug": "2026-12-21-b3",
+  "kurztitel": "Steuersatz und Härteausgleich nach § 19 ErbStG anwenden",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "rechnung",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "310.000 € zu versteuern"
+    },
+    {
+      "art": "schritt",
+      "titel": "Stufentarif"
+    },
+    {
+      "art": "schritt",
+      "titel": "Vergleichsrechnung"
+    },
+    {
+      "art": "schritt",
+      "titel": "Ergebnis"
+    }
+  ],
+  "sprecher": [
+    "Amira versteuert dreihundertzehntausend Euro. Fünfzehn Prozent wären sechsundvierzigtausendfünfhundert. Mit Härteausgleich: achtunddreißigtausend.",
+    "Stufentarif: Ein Satz gilt für den ganzen Erwerb. Über dreihunderttausend springt er von elf auf fünfzehn Prozent.",
+    "Vergleich: elf Prozent auf die Grenze, also dreiunddreißigtausend. Plus die Hälfte des Überhangs: fünftausend.",
+    "Zusammen achtunddreißigtausend. Liegt der Satz über dreißig Prozent, gilt drei Viertel statt der Hälfte.",
+    "Knapp über der Grenze? Härteausgleich rechnen."
+  ],
+  "dauerS": 38.61,
+  "tempo": 1
+}

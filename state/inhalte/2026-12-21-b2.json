@@ -1,0 +1,86 @@
+{
+  "format": "schema",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-aufb-persg-melzer-1-4",
+  "caption": "Sonderbetriebsvermögen II erkennen: das Prüfschema für die Bilanzklausur.\n\n1. Sonderbetriebsvermögen sind Wirtschaftsgüter im Eigentum eines oder mehrerer Mitunternehmer (R 4.2 Abs. 2 S. 1 EStR).\n2. Dient das Wirtschaftsgut unmittelbar dem Betrieb der Gesellschaft, ist es SBV I, etwa ein an die KG vermietetes Grundstück; die Miete ist Sondervergütung (R 4.2 Abs. 2 S. 2 EStR; § 15 Abs. 1 S. 1 Nr. 2 EStG).\n3. Wird es unmittelbar zur Begründung oder Stärkung der Beteiligung eingesetzt, ist es notwendiges SBV II (R 4.2 Abs. 2 S. 2 EStR). Beispiele: Darlehen zur Finanzierung der Einlage (Zinsen als Sonderbetriebsausgaben, § 4 Abs. 4 EStG) und die Beteiligung des Kommanditisten an der Komplementär-GmbH, außer diese hat ein eigenes Geschäft von mehr als untergeordnetem Gewicht (H 4.2 (2) EStH „Anteile an Kapitalgesellschaften“).\n4. Sonst gewillkürtes SBV, wenn objektiv geeignet und subjektiv bestimmt (R 4.2 Abs. 2 S. 3 EStR).\n\nFolge: Ausschüttungen auf Anteile im SBV II sind gewerbliche Einkünfte (§ 20 Abs. 8 S. 1 EStG), sonst Kapitalerträge (§ 20 Abs. 1 Nr. 1 EStG).\nKlausurfalle: Eine Minderheitsbeteiligung an der Komplementär-GmbH, die den Einfluss in der KG nicht stärkt, ist kein notwendiges SBV II (H 4.2 (2) EStH).\n\nZum Schluss: § 15 EStG und R 4.2 Abs. 2 EStR zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#personengesellschaften"
+  ],
+  "quellen": [
+    "R 4.2 Abs. 2 S. 1–3 EStR",
+    "H 4.2 (2) EStH",
+    "§ 15 Abs. 1 S. 1 Nr. 2 EStG",
+    "§ 4 Abs. 4 EStG",
+    "§ 20 Abs. 1 Nr. 1, Abs. 8 S. 1 EStG"
+  ],
+  "slug": "2026-12-21-b2",
+  "kurztitel": "Was macht ein Wirtschaftsgut zu Sonderbetriebsvermögen II?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · SBV II · erkennen · R 4.2 Abs. 2 S. 2 EStR · in 4 Schritten · + Markier-Guide § 15 + R 4.2 · GmbH-Anteil · 100 % · SBV II?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "SBV II in 4 Schritten · Wem gehört es? · R 4.2 Abs. 2 S. 1 EStR · einem Gesellschafter · Dient es dem Betrieb? · R 4.2 Abs. 2 S. 2 EStR · dann SBV I, geht vor · Dient es der Beteiligung? · R 4.2 Abs. 2 S. 2 EStR · dann SBV II · Sonst gewillkürt? · R 4.2 Abs. 2 S. 3 EStR · Am Ende: § 15 EStG + R 4.2 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "1 · Wem gehört es? · Gehört es der Gesellschaft, ist es Gesellschaftsvermögen und kein Sonderbetriebsvermögen. · SBV heißt: Eigentum eines, mehrerer oder aller Gesellschafter. · R 4.2 Abs. 2 S. 1 EStR · Ich bin Frida, Kommanditistin."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "2 · SBV I geht vor · Grundstück an die KG vermietet: Es dient dem Betrieb, also SBV I. · R 4.2 Abs. 2 S. 2 EStR · Die Miete ist Sondervergütung. · § 15 Abs. 1 S. 1 Nr. 2 EStG · SBV II erst prüfen, wenn SBV I ausscheidet. · Ich bin Kemal. Und wann II?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "3 · Dient es der Beteiligung? · Kredit für die eigene Einlage: negatives SBV II, Zinsen sind Sonderbetriebsausgaben. · § 4 Abs. 4 EStG · Anteil an der Komplementär-GmbH ohne eigenes Geschäft von Gewicht: SBV II. · H 4.2 (2) EStH · Stärkt meinen Einfluss!"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Beispiel · Frida hält 100 % an der Komplementär-GmbH. Die GmbH führt nur die Geschäfte der KG. · Ergebnis: notwendiges SBV II. Ausschüttungen sind gewerbliche Sonderbetriebseinnahmen. · § 20 Abs. 8 S. 1 EStG · Klarer Fall."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Jetzt du · Variante: Die GmbH betreibt zusätzlich einen eigenen Onlinehandel mit erheblichem Umsatz. · Bleiben Fridas GmbH-Anteile SBV II? · Was meinst du?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Lösung · Eigenes Geschäft mit mehr als untergeordnetem Gewicht: kein notwendiges SBV II. · H 4.2 (2) EStH · Ausschüttungen sind dann Einkünfte aus Kapitalvermögen. · § 20 Abs. 1 Nr. 1 EStG · Falle: 5 % an der GmbH sind kein SBV II · H 4.2 (2) EStH · Andere Einkunftsart!"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Rangfolge: SBV I vor SBV II · Frage immer: Betrieb oder Beteiligung? · Betrieb: SBV I, · Beteiligung: SBV II, · Einfluss muss steigen. · Speichern für Klausur 3 · Wo hast du SBV II schon übersehen? · Weiterwischen: § 15 + R 4.2 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "§ 15 EStG (Auszug) · Anteil · Wer? · Vergütung · SBV I · R 4.2 Abs. 2 EStR (Auszug) · Eigentum · SBV I · SBV II · gewillkürt · Komplementär-GmbH: H 4.2 (2) EStH · Eigenes Geschäft von Gewicht: kein SBV II"
+    }
+  ]
+}

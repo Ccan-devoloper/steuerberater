@@ -1,0 +1,49 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Zweiter Anlauf",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "ueberzeile": "Lernstrategie",
+  "titel": [
+    "Zweiter Anlauf:",
+    "Feiertage planen"
+  ],
+  "punkte": [
+    [
+      "Zwei ganz freie Tage fest eintragen.",
+      "ok",
+      null
+    ],
+    [
+      "An den übrigen Tagen kurze Einheiten: ein Thema, eine Übungsaufgabe.",
+      "ok",
+      null
+    ],
+    [
+      "Erholung gehört zum Plan.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:calendar-heart",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Zweiter Anlauf",
+    "Lernstrategie",
+    "Zweiter Anlauf:",
+    "Feiertage planen",
+    "Zwei ganz freie Tage fest eintragen.",
+    "An den übrigen Tagen kurze Einheiten: ein Thema, eine Übungsaufgabe.",
+    "Erholung gehört zum Plan."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
