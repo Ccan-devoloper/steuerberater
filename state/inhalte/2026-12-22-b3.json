@@ -1,0 +1,63 @@
+{
+  "format": "reel",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-4-11",
+  "caption": "Acht Monate Baustelle im Ausland: Betriebsstätte oder nicht? Kommt drauf an, nach welchem Recht. 🏗️\n\n▸ National: Betriebsstätte ist jede feste Geschäftseinrichtung oder Anlage, die der Tätigkeit des Unternehmens dient; Bauausführungen und Montagen ab mehr als sechs Monaten, Warenlager stets (§ 12 S. 1, S. 2 Nr. 5, 8 AO). Maßgeblich etwa für die beschränkte Steuerpflicht (§ 49 Abs. 1 Nr. 2 Buchst. a EStG) und die Gewerbesteuer (§ 2 Abs. 1 S. 3 GewStG).\n▸ Abkommen: Bauausführungen und Montagen sind nur Betriebsstätte, wenn sie länger als zwölf Monate dauern (Art. 5 Abs. 3 OECD-MA). Lager, Auslieferung und andere Tätigkeiten vorbereitender Art oder Hilfstätigkeiten sind ausgenommen (Art. 5 Abs. 4 OECD-MA).\n▸ Nur mit einer Betriebsstätte im Abkommenssinn darf der andere Staat Unternehmensgewinne besteuern (Art. 7 Abs. 1 OECD-MA). Immer das konkrete DBA prüfen.\n\nSpeichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "§ 12 AO",
+    "§ 49 Abs. 1 Nr. 2 Buchst. a EStG",
+    "§ 2 Abs. 1 S. 3 GewStG",
+    "Art. 5 Abs. 3, 4 OECD-MA",
+    "Art. 7 Abs. 1 OECD-MA"
+  ],
+  "slug": "2026-12-22-b3",
+  "kurztitel": "Betriebsstätte: Der DBA-Begriff ist enger als § 12 AO",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "gegensatz",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "8 Monate Baustelle: DBA-Betriebsstätte"
+    },
+    {
+      "art": "schritt",
+      "titel": "§ 12 AO"
+    },
+    {
+      "art": "schritt",
+      "titel": "Abkommen"
+    },
+    {
+      "art": "schritt",
+      "titel": "Auch beim Lager"
+    }
+  ],
+  "sprecher": [
+    "Acht Monate Baustelle im Ausland. Betriebsstätte? Nach deutschem Recht ja. Im Abkommen erst über zwölf Monate.",
+    "Die Abgabenordnung zählt Bauausführungen ab mehr als sechs Monaten. Wichtig für beschränkte Steuerpflicht und Gewerbesteuer.",
+    "Das Musterabkommen verlangt bei Baustellen mehr als zwölf Monate. Erst dann darf der andere Staat den Gewinn besteuern.",
+    "Gleiches beim Warenlager: national eine Betriebsstätte, im Abkommen oft nur Hilfstätigkeit.",
+    "Merke: Paragraf zwölf fürs nationale Recht, Artikel fünf für die Verteilung."
+  ],
+  "dauerS": 38.461,
+  "tempo": 1
+}

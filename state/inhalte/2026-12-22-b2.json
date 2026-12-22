@@ -1,0 +1,86 @@
+{
+  "format": "kurzvortrag",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-aufb-erbst-v-3",
+  "caption": "Kurzvortrag für die mündliche Prüfung: Betriebsvermögen verschonen, 85 % oder 100 %? So baust du 10 Minuten auf.\n\n1. Einstieg (1 Min.): Problem und die zwei Wege (§ 13a Abs. 1, 10 ErbStG).\n2. Begünstigtes Vermögen (3 Min.): Land- und Forstwirtschaft, Betriebsvermögen, Anteile an Kapitalgesellschaften mit mehr als 25 % (§ 13b Abs. 1 Nr. 1–3 ErbStG). Verwaltungsvermögen herausrechnen, bis 10 % unschädlich (§ 13b Abs. 2, 7 ErbStG). Ab 90 % Verwaltungsvermögen ist nichts begünstigt (§ 13b Abs. 2 S. 2 ErbStG).\n3. Regel oder Option (3 Min.): 85 % Verschonungsabschlag, Mindestlohnsumme 400 % in 5 Jahren, Behaltensfrist 5 Jahre (§ 13a Abs. 1 S. 1, Abs. 3 S. 1, Abs. 6 ErbStG); Abzugsbetrag bis 150.000 €, der um 50 % des übersteigenden Betrags sinkt (§ 13a Abs. 2 ErbStG). Option: 100 %, 700 % in 7 Jahren, Behaltensfrist 7 Jahre, unwiderruflich, nur bei höchstens 20 % Verwaltungsvermögen (§ 13a Abs. 10 ErbStG).\n4. Großerwerb und Fazit (3 Min.): über 26 Mio. € auf Antrag Abschmelzung um einen Prozentpunkt je volle 750.000 € (§ 13c Abs. 1 ErbStG) oder Verschonungsbedarfsprüfung (§ 28a Abs. 1 ErbStG). Mit einer Empfehlung enden.\n\nIn der Prüfung: drei Themen zur Wahl, eine halbe Stunde vor Beginn (§ 26 Abs. 6 DVStB).\n\nZum Schluss: § 13a Abs. 1, 10 ErbStG zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#erbschaftsteuer"
+  ],
+  "quellen": [
+    "§ 13a Abs. 1, 2, 3, 6, 10 ErbStG",
+    "§ 13b Abs. 1, 2, 7 ErbStG",
+    "§ 13c Abs. 1 ErbStG",
+    "§ 28a Abs. 1 ErbStG",
+    "§ 26 Abs. 6 DVStB"
+  ],
+  "slug": "2026-12-22-b2",
+  "kurztitel": "Betriebsvermögen verschonen: Regelverschonung oder 100 %?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Kurzvortrag",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Kurzvortrag",
+      "text": "Kurzvortrag · Verschonung · in 10 Minuten · §§ 13a, 13b ErbStG · Mündliche · + Markier-Guide § 13a ErbStG",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Der Fahrplan · Einstieg · 1 Min. · § 13a ErbStG · Problem und zwei Wege · Was ist begünstigt? · 3 Min. · § 13b ErbStG · 85 oder 100 %? · 3 Min. · § 13a Abs. 1, 10 ErbStG · Großerwerb, Fazit · 3 Min. · §§ 13c, 28a ErbStG · Am Ende: § 13a ErbStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Einstieg: 1 Minute · Problem: Ein Betrieb soll nicht an der Steuer zerbrechen. · Zwei Wege nennen: 85 % oder auf Antrag 100 % steuerfrei. · § 13a Abs. 1, 10 ErbStG · Dann den Fahrplan in einem Satz. · Ich bin Merle, ich trage vor."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Was ist begünstigt? · Betriebe, Land- und Forstwirtschaft, Anteile an Kapitalgesellschaften über 25 %. · § 13b Abs. 1 Nr. 1–3 ErbStG · Verwaltungsvermögen abziehen; 10 % davon bleiben unschädlich. · § 13b Abs. 2, 7 ErbStG · Ab 90 % Verwaltungsvermögen: gar nichts begünstigt. · § 13b Abs. 2 S. 2 ErbStG · Erst das Vermögen."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "85 oder 100 %? · Regelverschonung · 85 % frei · § 13a Abs. 1 S. 1 ErbStG · Lohnsumme 400 % in 5 Jahren · § 13a Abs. 3 S. 1 ErbStG · Behalten 5 Jahre · § 13a Abs. 6 ErbStG · Option · 100 % frei, unwiderruflich · § 13a Abs. 10 S. 1 ErbStG · Lohnsumme 700 % in 7 Jahren · Verwaltungsvermögen höchstens 20 % · § 13a Abs. 10 S. 2 ErbStG · Ich bin Jannik."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Abzugsbetrag nicht vergessen · Auf die restlichen 15 % wirkt ein Abzugsbetrag bis 150.000 €. · § 13a Abs. 2 S. 1 ErbStG · Er sinkt um die Hälfte des Betrags über 150.000 €. Ab 450.000 € Rest ist er weg. · § 13a Abs. 2 S. 2 ErbStG · Ich prüfe: ab wann null?"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Über 26 Mio. € · Abschmelzen: je volle 750.000 € darüber ein Prozentpunkt weniger. · § 13c Abs. 1 S. 1 ErbStG · Oder Erlass, soweit das verfügbare Vermögen die Steuer nicht deckt. · § 28a Abs. 1 S. 1 ErbStG · Beides nur auf Antrag. · Zwei Sonderwege."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Fazit: 3 Minuten mit Ziel · Mit einer Empfehlung schließen: Wann lohnt die Option? · Zahlen und Paragrafen sauber nennen, nicht vorlesen. · Richtlinien gibt es in der Mündlichen nicht: alles aus dem Gesetz. · Klare Linie."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "10 Minuten: 1 + 3 + 3 + 3 · Einstieg, Vermögen, Wahl, Großerwerb mit Fazit · Vermögen zuerst, · 85 oder 100 abwägen, · 26 Mio. im Blick. · Speichern für Klausur 1 · Wie lange brauchst du für den Einstieg? · Weiterwischen: § 13a ErbStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "§ 13a ErbStG (Auszug) · Regel · Grenze · kein Zurück · Option · max. 20 % · Im Vortrag: erst 85, dann 100 % · und die 20-%-Grenze nennen"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "format": "rechenweg",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-49",
+  "caption": "Nachweis nach § 22 Abs. 3 UmwStG vergessen: So rechnest du den Einbringungsgewinn I.\n\n▸ Sieben Jahre lang jährlich bis 31.05. nachweisen, wem die erhaltenen Anteile am Stichtag zuzurechnen sind (§ 22 Abs. 3 S. 1 UmwStG); z. B. per Gesellschafterliste (BMF vom 02.01.2025, UmwStE Rn. 22.30).\n▸ Ohne Nachweis gelten die Anteile als veräußert (§ 22 Abs. 3 S. 2 UmwStG), und zwar zu Beginn des jeweiligen jährlichen Überwachungszeitraums (BMF vom 02.01.2025, Rn. 22.28).\n▸ Einbringungsgewinn I = gemeiner Wert im Einbringungszeitpunkt abzüglich Kosten und Ansatz bei der GmbH, vermindert um 1/7 je abgelaufenem Zeitjahr (§ 22 Abs. 1 S. 3 UmwStG).\n▸ Versteuerung rückwirkend im Wirtschaftsjahr der Einbringung als Gewinn nach § 16 EStG, ohne § 16 Abs. 4 und § 34 EStG (§ 22 Abs. 1 S. 1, 2 UmwStG); der Betrag gilt als nachträgliche Anschaffungskosten der Anteile (§ 22 Abs. 1 S. 4 UmwStG).\n▸ Daneben ist der Gewinn aus der fiktiven Veräußerung der Anteile selbst zu prüfen (BMF vom 02.01.2025, Rn. 22.32).\n▸ Die Frist ist nicht verlängerbar; ein verspäteter Nachweis zählt nur, solange die Bescheide verfahrensrechtlich änderbar sind (BMF vom 02.01.2025, Rn. 22.33).\n\nBeispiel: 1.050.000 € – 350.000 € – 1/7 = 600.000 €. Variante: 700.000 € – 3/7 = 400.000 €.\n\nZum Schluss: § 22 UmwStG und UmwStE Rn. 22.28, 22.33 zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umwandlungssteuerrecht"
+  ],
+  "quellen": [
+    "§ 22 Abs. 1 S. 1–4, Abs. 3 UmwStG",
+    "§ 16 Abs. 4 EStG",
+    "§ 34 EStG",
+    "BMF vom 02.01.2025 (UmwStE), Rn. 22.28, 22.30, 22.32, 22.33"
+  ],
+  "slug": "2026-12-22-b1",
+  "kurztitel": "Was muss der Einbringende jedes Jahr bis zum 31. Mai nachweisen?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Rechenweg",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Rechenweg",
+      "text": "Rechenweg · Nachweis · vergessen · § 22 Abs. 3 UmwStG · mit Zahlen · + Markier-Guide § 22 + UmwStE · MAI · 31 · jedes Jahr",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Der Fall · Wiebke bringt ihr Einzelunternehmen zum 01.01.2024 zu Buchwerten in eine GmbH ein. · Buchwert 350.000 €, gemeiner Wert 1.050.000 €. · Nachweis zum 01.01.2025 liegt vor, der zum 01.01.2026 fehlt am 31.05.2026. · Ich bin Wiebke."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Was jedes Jahr fällig ist · Bis 31.05. belegen, wem die Anteile am Stichtag gehören, sieben Jahre lang. · § 22 Abs. 3 S. 1 UmwStG · Es reicht z. B. die Gesellschafterliste. · BMF vom 02.01.2025, Rn. 22.30 · Verlängern lässt sich die Frist nicht. · BMF vom 02.01.2025, Rn. 22.33 · Ich bin Okan, ihr Berater."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Kein Verkauf, trotzdem Steuer · Ohne Nachweis gelten die Anteile als veräußert. · § 22 Abs. 3 S. 2 UmwStG · Zeitpunkt: Beginn des Überwachungsjahres, hier der 02.01.2025. · BMF vom 02.01.2025, Rn. 22.28 · Ich habe nichts verkauft!"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Einbringungsgewinn I · § 22 Abs. 1 S. 3 UmwStG · Gemeiner Wert · 1.050.000 € · Ansatz bei der GmbH · – 350.000 € · 1/7 für 1 volles Zeitjahr · – 100.000 € · Einbringungsgewinn I · 600.000 € · Ein Siebtel fällt weg."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Wohin mit den 600.000 €? · Rückwirkend für 2024 als Gewinn nach § 16 EStG versteuern. · § 22 Abs. 1 S. 1, 2 UmwStG · Ohne Freibetrag und ohne Tarifermäßigung. · § 22 Abs. 1 S. 1 UmwStG · Die Anschaffungskosten der Anteile steigen um 600.000 €. · § 22 Abs. 1 S. 4 UmwStG · Das tut weh."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Jetzt du · Variante: Alle Nachweise bis 2027 liegen vor. Erst der zum 01.01.2028 fehlt am 31.05.2028. · Wie hoch ist der Einbringungsgewinn I nun? · Rechnest du mit?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Lösung · § 22 Abs. 1 S. 3, Abs. 3 S. 2 UmwStG · Gilt als veräußert am · 02.01.2027 · Gemeiner Wert – Ansatz · 700.000 € · 3/7 für 3 volle Zeitjahre · – 300.000 € · Einbringungsgewinn I · 400.000 € · Drei Siebtel weniger."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Kein Nachweis heißt fiktive Veräußerung · Hier: 600.000 € Einbringungsgewinn I, rückwirkend 2024 · 31.05. jedes Jahr, · Lücke gilt als Verkauf, · je Zeitjahr ein Siebtel weg. · Speichern für Klausur 3 · Steht der 31.05. in deinem Kalender? · Weiterwischen: § 22 + UmwStE markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "§ 22 UmwStG (Auszug) · Frist · Stichtag · Fiktion! · Siebtel · UmwStE 2025 (Auszug) · hier: 02.01.2025 · Frist fix! · Rettung · Nachweis z. B. per Gesellschafterliste · BMF vom 02.01.2025, Rn. 22.30"
+    }
+  ]
+}

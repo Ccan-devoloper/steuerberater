@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-3",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: außerhalb",
+    "der Bilanz"
+  ],
+  "optionen": [
+    "Buchung stornieren",
+    "Außerhalb der Bilanz hinzurechnen",
+    "Einlagekonto erhöhen"
+  ],
+  "richtig": 1,
+  "text": "Die Buchung bleibt stehen. Das Einkommen darf durch die vGA nicht sinken.",
+  "norm": "§ 8 Abs. 3 S. 2 KStG",
+  "pairId": "kst-quiz-kst-3",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Auflösung",
+    "B: außerhalb",
+    "der Bilanz",
+    "Buchung stornieren",
+    "Außerhalb der Bilanz hinzurechnen",
+    "Einlagekonto erhöhen",
+    "Die Buchung bleibt stehen. Das Einkommen darf durch die vGA nicht sinken.",
+    "§ 8 Abs. 3 S. 2 KStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

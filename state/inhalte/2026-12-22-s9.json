@@ -1,0 +1,64 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Einkommensteuer",
+  "themaId": "est-aufb-est-ks2-17-06",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Anteil verdeckt",
+    "eingelegt?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Gilt als ",
+        null
+      ],
+      [
+        "Verkauf",
+        "a"
+      ],
+      [
+        ",",
+        null
+      ]
+    ],
+    [
+      [
+        "Preis ist der",
+        null
+      ]
+    ],
+    [
+      [
+        "gemeine Wert",
+        "b"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 17 Abs. 1 S. 2, Abs. 2 S. 2 EStG",
+  "groesse": 78,
+  "sichtbareTexte": [
+    "Einkommensteuer",
+    "Merksatz",
+    "Anteil verdeckt",
+    "eingelegt?",
+    "Gilt als Verkauf,",
+    "Preis ist der",
+    "gemeine Wert.",
+    "§ 17 Abs. 1 S. 2, Abs. 2 S. 2 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

@@ -1,0 +1,43 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-2-70",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Einbringungsgewinn I:",
+    "GmbH stockt auf"
+  ],
+  "norm": "§ 23 Abs. 2 UmwStG",
+  "punkte": [
+    [
+      "Auf Antrag, wenn die Steuer bezahlt und bescheinigt ist.",
+      "ok",
+      "§ 23 Abs. 2 S. 1 UmwStG"
+    ],
+    [
+      "Erst im Jahr der Veräußerung, gewinnneutral.",
+      "warn",
+      null
+    ]
+  ],
+  "sichtbareTexte": [
+    "Umwandlungssteuerrecht",
+    "Norm des Tages",
+    "Einbringungsgewinn I:",
+    "GmbH stockt auf",
+    "§ 23 Abs. 2 UmwStG",
+    "Auf Antrag, wenn die Steuer bezahlt und bescheinigt ist.",
+    "§ 23 Abs. 2 S. 1 UmwStG",
+    "Erst im Jahr der Veräußerung, gewinnneutral."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

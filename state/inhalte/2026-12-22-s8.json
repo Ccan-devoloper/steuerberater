@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-5",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Ruhende Lieferung:",
+    "wo ist der Ort?"
+  ],
+  "punkte": [
+    [
+      "Ohne Transport: wo die Ware bei Übergabe liegt.",
+      "ok",
+      "§ 3 Abs. 7 S. 1 UStG"
+    ],
+    [
+      "Reihengeschäft: davor Abgangsort, danach Ankunftsort.",
+      "ok",
+      "§ 3 Abs. 7 S. 2 UStG"
+    ]
+  ],
+  "icon": "tabler:package",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Klausurtipp",
+    "Ruhende Lieferung:",
+    "wo ist der Ort?",
+    "Ohne Transport: wo die Ware bei Übergabe liegt.",
+    "§ 3 Abs. 7 S. 1 UStG",
+    "Reihengeschäft: davor Abgangsort, danach Ankunftsort.",
+    "§ 3 Abs. 7 S. 2 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
