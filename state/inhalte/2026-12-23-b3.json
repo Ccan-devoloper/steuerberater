@@ -1,0 +1,61 @@
+{
+  "format": "reel",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-formel-anschaffungsnah",
+  "caption": "Sanierung nach dem Kauf: anschaffungsnaher Herstellungsaufwand oder sofort abziehbar? Die Falle steckt in der Umsatzsteuer. 🏠\n\n▸ Instandsetzungs- und Modernisierungsaufwand innerhalb von drei Jahren nach Anschaffung gehört zu den Herstellungskosten des Gebäudes, wenn er ohne die Umsatzsteuer 15 % der Anschaffungskosten des Gebäudes übersteigt (§ 6 Abs. 1 Nr. 1a S. 1 EStG; für Vermietungseinkünfte über § 9 Abs. 5 S. 2 EStG).\n▸ Nicht mit: Erweiterungen im Sinne des § 255 Abs. 2 S. 1 HGB und jährlich üblicherweise anfallende Erhaltungsarbeiten (§ 6 Abs. 1 Nr. 1a S. 2 EStG).\n▸ Beispiel: Gebäude 300.000 €, Grenze 45.000 €. Sanierung 47.600 € brutto = 40.000 € netto: Grenze nicht überschritten, Erhaltungsaufwand.\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§ 6 Abs. 1 Nr. 1a EStG",
+    "§ 9 Abs. 5 S. 2 EStG",
+    "§ 255 Abs. 2 S. 1 HGB"
+  ],
+  "slug": "2026-12-23-b3",
+  "kurztitel": "Anschaffungsnaher Herstellungsaufwand",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "klausurfalle",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Sanierung: anschaffungsnah?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die Grenze"
+    },
+    {
+      "art": "schritt",
+      "titel": "Netto rechnen"
+    },
+    {
+      "art": "schritt",
+      "titel": "Darüber"
+    }
+  ],
+  "sprecher": [
+    "Levin kauft ein Gebäude für dreihunderttausend, saniert für siebenundvierzigtausendsechshundert brutto. Über der Grenze? Netto sind es vierzigtausend.",
+    "Die Grenze: fünfzehn Prozent der Gebäudekosten, hier fünfundvierzigtausend. Es zählt, was in drei Jahren nach dem Kauf anfällt.",
+    "Gerechnet ohne Umsatzsteuer. Vierzigtausend liegt darunter, also sofort abziehbarer Erhaltungsaufwand.",
+    "Liegt es darüber, wird alles zu Herstellungskosten. Jährlich übliche Wartung zählt nie mit.",
+    "Merke: fünfzehn Prozent, drei Jahre, immer netto."
+  ],
+  "dauerS": 39.337,
+  "tempo": 1
+}

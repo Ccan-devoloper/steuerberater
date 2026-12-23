@@ -1,0 +1,43 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-aufb-erbst-v-5",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "90-%-Test:",
+    "alles oder nichts"
+  ],
+  "norm": "§ 13b Abs. 2 S. 2 ErbStG",
+  "punkte": [
+    [
+      "Verwaltungsvermögen ab 90 %: gar keine Verschonung.",
+      "nein",
+      "§ 13b Abs. 2 S. 2 ErbStG"
+    ],
+    [
+      "Gerechnet vor Schuldenabzug.",
+      "warn",
+      null
+    ]
+  ],
+  "sichtbareTexte": [
+    "Erbschaftsteuer",
+    "Norm des Tages",
+    "90-%-Test:",
+    "alles oder nichts",
+    "§ 13b Abs. 2 S. 2 ErbStG",
+    "Verwaltungsvermögen ab 90 %: gar keine Verschonung.",
+    "§ 13b Abs. 2 S. 2 ErbStG",
+    "Gerechnet vor Schuldenabzug."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

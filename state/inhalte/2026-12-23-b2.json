@@ -1,0 +1,85 @@
+{
+  "format": "schema",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-4-14",
+  "caption": "Wirtschaftsgut in die ausländische Betriebsstätte: das Prüfschema zur Entstrickung für Klausur 2.\n\n1. Zuordnung: Wird ein bisher der inländischen Betriebsstätte zuzuordnendes Wirtschaftsgut einer ausländischen Betriebsstätte zugeordnet, ist das der Regelfall (§ 4 Abs. 1 S. 4 EStG).\n2. Besteuerungsrecht: Ausschluss (DBA-Freistellung) oder Beschränkung (Anrechnung) steht einer Entnahme gleich (§ 4 Abs. 1 S. 3 EStG).\n3. Bewertung mit dem gemeinen Wert (§ 6 Abs. 1 Nr. 4 S. 1 Hs. 2 EStG). Beispiel: 90.000 € – 40.000 € Buchwert = 50.000 €.\n4. Auf Antrag Ausgleichsposten je Wirtschaftsgut, nur bei Beschränkung zugunsten eines EU- oder EWR-Staats; Auflösung zu je einem Fünftel im Jahr der Bildung und in den vier folgenden Wirtschaftsjahren (§ 4g Abs. 1, 2 EStG; § 36 Abs. 5 S. 1 EStG).\n\nVariante Schweiz: kein EU- oder EWR-Staat, daher kein Ausgleichsposten, 50.000 € sofort.\n\nZum Schluss: § 4 Abs. 1 und § 4g EStG zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "§ 4 Abs. 1 S. 3, 4 EStG",
+    "§ 6 Abs. 1 Nr. 4 S. 1 EStG",
+    "§ 4g Abs. 1, 2 EStG",
+    "§ 36 Abs. 5 S. 1 EStG"
+  ],
+  "slug": "2026-12-23-b2",
+  "kurztitel": "Wirtschaftsgut in die Auslandsbetriebsstätte: Entstrickung prüfen",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · Ab ins · Ausland · § 4 Abs. 1 S. 3 EStG · in 4 Schritten · + Markier-Guide §§ 4, 4g EStG · Fräsmaschine · 50.000 € · stille Reserven",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Entstrickung prüfen · Zuordnung wechselt? · § 4 Abs. 1 S. 4 EStG · zur ausländischen Betriebsstätte · Recht beschränkt? · § 4 Abs. 1 S. 3 EStG · Freistellung oder Anrechnung · Gemeiner Wert · § 6 Abs. 1 Nr. 4 S. 1 EStG · Auf 5 Jahre verteilen? · § 4g EStG · nur EU und EWR · Am Ende: §§ 4, 4g EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "1 · Zuordnung wechselt · Carlotta schickt eine Fräsmaschine dauerhaft in ihre Betriebsstätte im EU-Ausland. · Die Maschine gehört jetzt dorthin: Das ist der Regelfall der Entstrickung. · § 4 Abs. 1 S. 4 EStG · Ich bin Carlotta."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "2 · Recht beschränkt? · DBA mit Freistellung: Deutschland verliert das Besteuerungsrecht ganz. · DBA mit Anrechnung: Es wird beschränkt. Auch das genügt. · § 4 Abs. 1 S. 3 EStG · Folge: Es wird wie eine Entnahme behandelt. · Ich bin Yusuf. Auch bei Anrechnung?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "3 · Gemeiner Wert · § 6 Abs. 1 Nr. 4 S. 1 Hs. 2 EStG · Gemeiner Wert · 90.000 € · Buchwert · – 40.000 € · Entstrickungsgewinn · 50.000 € · Ohne Verkauf?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "4 · Auf 5 Jahre verteilen · Auf Antrag ein Ausgleichsposten, je Wirtschaftsgut getrennt. · § 4g Abs. 1 S. 1, 2 EStG · Auflösung zu je einem Fünftel: 10.000 € im Jahr der Bildung und in den vier Folgejahren. · § 4g Abs. 2 S. 1 EStG · Nur bei EU- oder EWR-Staaten. · § 4g Abs. 1 S. 1 EStG · Fünf gleiche Raten."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Jetzt du · Variante: Die Betriebsstätte liegt in der Schweiz, das DBA stellt frei. · Wie viel Gewinn entsteht im Jahr der Überführung? · Was meinst du?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Lösung · Die Schweiz ist weder EU- noch EWR-Staat: kein Ausgleichsposten. · § 4g Abs. 1 S. 1 EStG · Die vollen 50.000 € sind sofort Gewinn. · § 4 Abs. 1 S. 3 EStG · Alles auf einmal!"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Überführung ins Ausland = Entnahme · Gemeiner Wert; in der EU auf 5 Jahre verteilbar · Zuordnung weg, · Recht beschränkt, · gemeiner Wert, · EU: fünf Jahre. · Speichern für Klausur 2 · Hättest du an die Anrechnung gedacht? · Weiterwischen: §§ 4, 4g EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "§§ 4, 4g EStG (Auszug) · Auslöser · Regelfall · Antrag · nur EU und EWR · 10.000 € je Jahr · Schweiz: weder EU noch EWR · 50.000 € sofort Gewinn"
+    }
+  ]
+}

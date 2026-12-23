@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-quiz-k3-10",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Pauschalwert-",
+    "berichtigung: Basis?"
+  ],
+  "optionen": [
+    "Alle Forderungen brutto",
+    "Netto, ohne einzeln berichtigte",
+    "Nur überfällige Forderungen"
+  ],
+  "pairId": "bilanz-quiz-k3-10",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Prüfungsfrage",
+    "Pauschalwert-",
+    "berichtigung: Basis?",
+    "Alle Forderungen brutto",
+    "Netto, ohne einzeln berichtigte",
+    "Nur überfällige Forderungen",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

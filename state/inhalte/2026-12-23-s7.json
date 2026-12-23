@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Zeitnot?",
+    "So rettest du Punkte"
+  ],
+  "punkte": [
+    [
+      "Ergebnis plus Norm statt langer Herleitung.",
+      "ok",
+      null
+    ],
+    [
+      "Keinen Teil leer lassen.",
+      "ok",
+      null
+    ],
+    [
+      "Folgefehler: mit dem eigenen Wert weiterrechnen.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:clock-exclamation",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Zeitnot?",
+    "So rettest du Punkte",
+    "Ergebnis plus Norm statt langer Herleitung.",
+    "Keinen Teil leer lassen.",
+    "Folgefehler: mit dem eigenen Wert weiterrechnen."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

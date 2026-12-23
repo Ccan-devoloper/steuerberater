@@ -1,0 +1,68 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-karte-k3-14",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Dividenden im",
+    "Betriebsvermögen?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Im ",
+        null
+      ],
+      [
+        "Betrieb",
+        "a"
+      ],
+      [
+        " keine",
+        null
+      ]
+    ],
+    [
+      [
+        "Abgeltung",
+        "b"
+      ],
+      [
+        ", sondern",
+        null
+      ]
+    ],
+    [
+      [
+        "Teileinkünfte",
+        "c"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 43 Abs. 5 S. 2, § 3 Nr. 40 EStG",
+  "groesse": 76,
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Merksatz",
+    "Dividenden im",
+    "Betriebsvermögen?",
+    "Im Betrieb keine",
+    "Abgeltung, sondern",
+    "Teileinkünfte.",
+    "§ 43 Abs. 5 S. 2, § 3 Nr. 40 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

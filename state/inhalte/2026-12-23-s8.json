@@ -1,0 +1,45 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-karte-kst-7",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "§ 8c KStG:",
+    "über 50 % weg"
+  ],
+  "normImTitel": true,
+  "punkte": [
+    [
+      "Mehr als 50 % an einen Erwerber in fünf Jahren: Verluste fallen weg.",
+      "ok",
+      "§ 8c Abs. 1 S. 1 KStG"
+    ],
+    [
+      "Ausnahmen: Konzern, stille Reserven.",
+      "warn",
+      "§ 8c Abs. 1 S. 4, 5 KStG"
+    ]
+  ],
+  "icon": "tabler:chart-arrows",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Klausurtipp",
+    "§ 8c KStG:",
+    "über 50 % weg",
+    "Mehr als 50 % an einen Erwerber in fünf Jahren: Verluste fallen weg.",
+    "§ 8c Abs. 1 S. 1 KStG",
+    "Ausnahmen: Konzern, stille Reserven.",
+    "§ 8c Abs. 1 S. 4, 5 KStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

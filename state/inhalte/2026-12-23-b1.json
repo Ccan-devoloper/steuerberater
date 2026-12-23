@@ -1,0 +1,87 @@
+{
+  "format": "fehlerfalle",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-modul-ao-301",
+  "caption": "Schon verjährt? Die Klausurfalle bei der Festsetzungsfrist.\n\n▸ Ablauf: Die Steuer entsteht mit Verwirklichung des Tatbestands, die Einkommensteuer mit Ablauf des Veranlagungszeitraums (§ 38 AO, § 36 Abs. 1 EStG). Die Festsetzungsfrist beträgt vier Jahre (§ 169 Abs. 2 S. 1 Nr. 2 AO).\n▸ Grundfall: Beginn mit Ablauf des Entstehungsjahres (§ 170 Abs. 1 AO).\n▸ Klausurfalle: Besteht eine Erklärungspflicht, beginnt die Frist erst mit Ablauf des Jahres, in dem die Erklärung eingereicht wird, spätestens mit Ablauf des dritten Jahres nach Entstehung (§ 170 Abs. 2 S. 1 Nr. 1 AO). Pflichtveranlagung etwa bei Nebeneinkünften über der Grenze des § 46 Abs. 2 Nr. 1 EStG.\n▸ Beispiel: ESt 2021, Abgabe 2023, Fristende 31.12.2027. Ohne Abgabe: Fristende 31.12.2028.\n▸ Bei der reinen Antragsveranlagung gibt es keine Anlaufhemmung (BFH vom 14.04.2011, VI R 53/10, BStBl 2011 II S. 746).\n▸ Die Frist ist gewahrt, wenn der Bescheid vor ihrem Ablauf den Bereich der Finanzbehörde verlassen hat (§ 169 Abs. 1 S. 3 Nr. 1 Buchst. a AO).\n\nZum Schluss: § 170 AO zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#abgabenordnung"
+  ],
+  "quellen": [
+    "§ 38 AO",
+    "§ 36 Abs. 1 EStG",
+    "§ 169 Abs. 1 S. 3 Nr. 1 Buchst. a, Abs. 2 S. 1 Nr. 2 AO",
+    "§ 170 Abs. 1, 2 S. 1 Nr. 1 AO",
+    "§ 46 Abs. 2 Nr. 1 EStG",
+    "BFH vom 14.04.2011, VI R 53/10, BStBl 2011 II S. 746"
+  ],
+  "slug": "2026-12-23-b1",
+  "kurztitel": "Ablauf des Besteuerungsverfahrens: von der Steuerentstehung bis zur Festsetzungsverjährung",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Klausurfalle",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Klausurfalle",
+      "text": "Klausurfalle · Schon · verjährt? · § 170 Abs. 2 AO · Die Falle · + Markier-Guide § 170 AO · DEZEMBER · 31 · Fristende?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Von der Entstehung zur Verjährung · 31.12. · Steuer entsteht · § 36 Abs. 1 EStG, § 38 AO · Abgabe · Start nach Jahresende · § 170 Abs. 2 S. 1 Nr. 1 AO · + 4 Jahre · Frist läuft ab · § 169 Abs. 2 S. 1 Nr. 2 AO · Ich bin Paulina."
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Der Fall · Paulina hat neben ihrem Gehalt Mieteinkünfte, daher muss sie eine Erklärung abgeben. · § 46 Abs. 2 Nr. 1 EStG · Die Erklärung 2021 reicht sie am 20.06.2023 ein. · Im Oktober 2026 will das Finanzamt ändern. Zu spät? · Ich bin Ansgar vom Finanzamt."
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Die Falle: 2021 plus 4 · Falsch: Frist ab Ablauf 2021, Ende am 31.12.2025. · § 170 Abs. 1 AO · Richtig: Bei Erklärungspflicht beginnt sie erst mit Ablauf des Jahres der Abgabe. · § 170 Abs. 2 S. 1 Nr. 1 AO · Erst ab 2023?"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Lösung · § 169 Abs. 2 S. 1 Nr. 2, § 170 Abs. 2 S. 1 Nr. 1 AO · Erklärung eingereicht · 2023 · Fristbeginn · 01.01.2024 · Dauer · 4 Jahre · Fristende · 31.12.2027 · Änderung 2026 ist zulässig"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Jetzt du · Variante: Paulina reicht die Erklärung 2021 nie ein. · Wann endet die Festsetzungsfrist? · Dann nie?"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Lösung Variante · § 170 Abs. 2 S. 1 Nr. 1 AO · Steuer entstanden · 31.12.2021 · Anlauf höchstens 3 Jahre · 31.12.2024 · Fristende · 31.12.2028 · Spätestens dann startet sie."
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Ohne Pflicht kein Aufschub · Nur Arbeitslohn, Erklärung freiwillig: Die Anlaufhemmung greift nicht. · BFH vom 14.04.2011, VI R 53/10 · Die Frist beginnt dann mit Ablauf des Entstehungsjahres. · § 170 Abs. 1 AO · Gut zu wissen."
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Erklärungspflicht verschiebt den Start · Paulina: Ende 31.12.2027, nicht 31.12.2025 · Pflicht zur Erklärung: · Start nach Abgabejahr, · höchstens 3 Jahre später. · Speichern für Klausur 1 · Hättest du 2025 als Ende genommen? · Weiterwischen: § 170 AO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "§ 170 AO Beginn der Festsetzungsfrist (Auszug) · Grundfall · Pflicht? · Abgabejahr · Deckel · Randnotiz: § 169 Abs. 1 S. 3 Nr. 1 AO · Gewahrt, wenn der Bescheid vor Fristende das Amt verlässt"
+    }
+  ]
+}
