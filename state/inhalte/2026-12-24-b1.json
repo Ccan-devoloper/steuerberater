@@ -1,0 +1,63 @@
+{
+  "format": "spickzettel",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Einkommensteuer",
+  "themaId": "est-aufb-est-ks2-19-03",
+  "caption": "Arbeitszimmer oder Homeoffice-Pauschale? Der Spickzettel für die Feiertage und für Klausur 2.\n\n▸ Häusliches Arbeitszimmer: Abzug nur, wenn es den Mittelpunkt der gesamten betrieblichen und beruflichen Betätigung bildet; dann tatsächliche Kosten oder Jahrespauschale 1.260 €, je vollem Monat ohne Mittelpunkt ein Zwölftel weniger (§ 4 Abs. 5 S. 1 Nr. 6b S. 2–4 EStG).\n▸ Sonst Tagespauschale: 6 € je Kalendertag mit überwiegender Tätigkeit zu Hause, an dem keine erste Tätigkeitsstätte aufgesucht wird; höchstens 1.260 € im Jahr (§ 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG).\n▸ Steht dauerhaft kein anderer Arbeitsplatz zur Verfügung, gibt es die Tagespauschale auch an Tagen mit Tätigkeit auswärts oder an der ersten Tätigkeitsstätte (§ 4 Abs. 5 S. 1 Nr. 6c S. 2 EStG).\n▸ Kein Doppelabzug neben dem Arbeitszimmer (§ 4 Abs. 5 S. 1 Nr. 6c S. 3 EStG). Für Arbeitnehmer gilt das über § 9 Abs. 5 S. 1 EStG.\n\nBeispiel: 230 Tage × 6 € = 1.380 €, abziehbar 1.260 €.\n\nZum Schluss: § 4 Abs. 5 S. 1 Nr. 6b, 6c EStG zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#einkommensteuer"
+  ],
+  "quellen": [
+    "§ 4 Abs. 5 S. 1 Nr. 6b, 6c EStG",
+    "§ 9 Abs. 5 S. 1 EStG"
+  ],
+  "slug": "2026-12-24-b1",
+  "kurztitel": "Arbeitszimmer oder Homeoffice-Pauschale: Was ist abziehbar?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Spickzettel",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Spickzettel",
+      "text": "Spickzettel · Arbeitszimmer · oder Pauschale? · § 4 Abs. 5 S. 1 Nr. 6b, 6c EStG · auf einer Karte · + Markier-Guide § 4 EStG · höchstens · 1.260 € · im Jahr",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Die Karte · Mittelpunkt? · § 4 Abs. 5 S. 1 Nr. 6b S. 2, 3 EStG · Kosten oder 1.260 € · Kein Mittelpunkt? · § 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG · 6 € je Homeoffice-Tag · Deckel · höchstens 1.260 € im Jahr · Nie doppelt · § 4 Abs. 5 S. 1 Nr. 6c S. 3 EStG · Am Ende: § 4 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Zimmer oder Tage? · Mittelpunkt · Tatsächliche Kosten · Nr. 6b S. 2 · oder pauschal 1.260 € · Nr. 6b S. 3 · Monat ohne Mittelpunkt: 1/12 weniger · Nr. 6b S. 4 · Kein Mittelpunkt · 6 € je Tag, höchstens 1.260 € · Nr. 6c S. 1 · Kein eigenes Zimmer nötig · Was passt zu mir?"
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Der Tag mit Büro · Vormittags zu Hause, nachmittags im Büro des Arbeitgebers: keine Tagespauschale. · § 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG · Ausnahme: Es gibt dauerhaft keinen anderen Arbeitsplatz. · § 4 Abs. 5 S. 1 Nr. 6c S. 2 EStG · Ich bin Nele, Lehrerin."
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Beispiel: 230 Homeoffice-Tage × 6 € = 1.380 € · gedeckelt: 1.260 € abziehbar · Mittelpunkt: Zimmer, · sonst 6 € je Tag, · Deckel 1.260 €. · Speichern für Klausur 2 · Wie viele Homeoffice-Tage hattest du 2026? · Weiterwischen: § 4 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "§ 4 Abs. 5 S. 1 EStG (Auszug) · Mittelpunkt? · Jahrespauschale · überwiegend zu Hause · 6 € je Tag · 230 Tage × 6 € = 1.380 € · gedeckelt: 1.260 € abziehbar"
+    }
+  ]
+}

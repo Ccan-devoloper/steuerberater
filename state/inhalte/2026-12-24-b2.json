@@ -1,0 +1,83 @@
+{
+  "format": "schema",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-aufb-bil-melzer-11-02",
+  "caption": "Rücklage für Ersatzbeschaffung: das Prüfschema nach R 6.6 EStR für die Bilanzklausur.\n\n1. Ein Wirtschaftsgut scheidet infolge höherer Gewalt (z. B. Brand, Sturm, Diebstahl) oder infolge oder zur Vermeidung eines behördlichen Eingriffs aus (R 6.6 Abs. 1, 2 EStR).\n2. Es fließt eine Entschädigung, die stille Reserven aufdeckt (R 6.6 Abs. 1 EStR). Beispiel: 30.000 € – 8.000 € Buchwert = 22.000 €.\n3. Ist am Jahresende noch kein Ersatz da, aber ernstlich geplant: steuerfreie Rücklage in Höhe der aufgedeckten Reserven; keine Nachholung in späteren Jahren (R 6.6 Abs. 4 S. 1, 2 EStR).\n4. Frist: bei beweglichen Wirtschaftsgütern Auflösung am Ende des Folgejahres, wenn bis dahin kein Ersatz angeschafft oder hergestellt ist; bei Wirtschaftsgütern im Sinne des § 6b Abs. 1 S. 1 EStG vier Jahre, bei neu hergestellten Gebäuden sechs Jahre; im Einzelfall Verlängerung auf bis zu vier Jahre (R 6.6 Abs. 4 S. 3–5 EStR).\n\nBeispiel: Ersatz für 42.000 € im Februar 2027, Rücklage übertragen, Bemessungsgrundlage 20.000 €. Ersatz erst 2028: Auflösung zum 31.12.2027 mit + 22.000 € Gewinn.\n\nZum Schluss: R 6.6 EStR zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "R 6.6 Abs. 1, 2, 4 S. 1–5 EStR",
+    "§ 6b Abs. 1 S. 1 EStG"
+  ],
+  "slug": "2026-12-24-b2",
+  "kurztitel": "Rücklage für Ersatzbeschaffung: Wann greift R 6.6 EStR?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · Ersatz · beschaffen · R 6.6 EStR · in 4 Schritten · + Markier-Guide R 6.6 EStR · Versicherung · 30.000 € · Gewinn sofort?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Ersatz in 4 Schritten · Unfreiwillig weg? · R 6.6 Abs. 1, 2 EStR · höhere Gewalt oder Behörde · Gegen Entschädigung? · R 6.6 Abs. 1 EStR · etwa von der Versicherung · Ersatz geplant? · R 6.6 Abs. 4 S. 1 EStR · dann Rücklage am Jahresende · Frist beachten · R 6.6 Abs. 4 S. 3, 4 EStR · 1, 4 oder 6 Jahre · Am Ende: R 6.6 EStR markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "1 · Unfreiwillig weg? · Ronjas Lieferwagen wird gestohlen. Diebstahl zählt als höhere Gewalt. · R 6.6 Abs. 2 EStR · Ebenso Brand, Sturm, Überschwemmung oder ein Eingriff der Behörde. · Verkauf aus freien Stücken: Hier nicht anwendbar. · Ich bin Ronja."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "2 · Stille Reserven · R 6.6 Abs. 1 EStR · Zahlung der Versicherung · 30.000 € · Buchwert des Wagens · – 8.000 € · Aufgedeckte Reserven · 22.000 € · Ich bin Piet. Alles Gewinn?"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "3 · Rücklage bilden · Kein Ersatz bis zum 31.12.2026, aber ernstlich geplant: Rücklage 22.000 €. · R 6.6 Abs. 4 S. 1 EStR · Später nachholen geht nicht. · R 6.6 Abs. 4 S. 2 EStR · Neuer Wagen im Februar 2027 für 42.000 €: Rücklage übertragen, Basis 20.000 €. · Kein Gewinn 2026."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "4 · Frist beachten · Bewegliches Wirtschaftsgut: Ersatz bis Ende des Folgejahres. · R 6.6 Abs. 4 S. 3 EStR · Grundstück oder Gebäude: 4 Jahre, neu hergestelltes Gebäude: 6 Jahre. · R 6.6 Abs. 4 S. 4 EStR · Im Einzelfall auf bis zu 4 Jahre verlängerbar. · R 6.6 Abs. 4 S. 5 EStR · Fristen notieren!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Jetzt du · Variante: Der neue Wagen kommt erst im März 2028. Eine Verlängerung gibt es nicht. · Was passiert mit der Rücklage? · Was meinst du?"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Lösung · Zum 31.12.2027 ist kein Ersatz da: Rücklage gewinnerhöhend auflösen. · R 6.6 Abs. 4 S. 3 EStR · Gewinn 2027: + 22.000 €. Der Wagen 2028 bekommt volle Anschaffungskosten. · Zu spät!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Rücklage 22.000 € statt Gewinn 2026 · Ersatz für 42.000 €: Bemessungsgrundlage 20.000 € · Unfreiwillig weg, · Entschädigung da, · Ersatz geplant, · Frist halten. · Speichern für Klausur 3 · Welche Frist gilt bei Gebäuden? · Weiterwischen: R 6.6 EStR markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "R 6.6 Abs. 4 EStR (Auszug) · Höhe · Absicht · Frist! · Grundstück · Hinweis: Richtlinie, kein Gesetz · In der Mündlichen nicht zur Hand"
+    }
+  ]
+}

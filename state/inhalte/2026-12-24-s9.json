@@ -1,0 +1,64 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-modul-ao-305",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Welcher",
+    "Verwaltungsakt?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Steuerbescheid",
+        "a"
+      ],
+      [
+        ": §§ 172 ff.,",
+        null
+      ]
+    ],
+    [
+      [
+        "Feststellung",
+        "b"
+      ],
+      [
+        " ebenso,",
+        null
+      ]
+    ],
+    [
+      [
+        "sonstige",
+        "c"
+      ],
+      [
+        ": §§ 130, 131.",
+        null
+      ]
+    ]
+  ],
+  "norm": "§§ 155, 181 Abs. 1, 184 Abs. 1 AO",
+  "groesse": 66,
+  "sichtbareTexte": [
+    "Abgabenordnung",
+    "Merksatz",
+    "Welcher",
+    "Verwaltungsakt?",
+    "Steuerbescheid: §§ 172 ff.,",
+    "Feststellung ebenso,",
+    "sonstige: §§ 130, 131.",
+    "§§ 155, 181 Abs. 1, 184 Abs. 1 AO"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

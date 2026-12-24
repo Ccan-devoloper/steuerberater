@@ -1,0 +1,42 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-aufb-persg-melzer-1-6",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Wozu eine",
+    "Ergänzungsbilanz?"
+  ],
+  "punkte": [
+    [
+      "Kaufpreis über dem Kapitalkonto: Mehrwert dort aktivieren.",
+      "ok",
+      null
+    ],
+    [
+      "Fortführen wie die Wirtschaftsgüter, etwa mit eigener AfA.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:file-plus",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Klausurtipp",
+    "Wozu eine",
+    "Ergänzungsbilanz?",
+    "Kaufpreis über dem Kapitalkonto: Mehrwert dort aktivieren.",
+    "Fortführen wie die Wirtschaftsgüter, etwa mit eigener AfA."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

@@ -1,0 +1,61 @@
+{
+  "format": "reel",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-modul-ao-304",
+  "caption": "Die Prüfungsanordnung ist mehr als ein Brief: Sie ist ein Verwaltungsakt. 📬\n\n▸ Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme einer Behörde zur Regelung eines Einzelfalls auf dem Gebiet des öffentlichen Rechts mit unmittelbarer Rechtswirkung nach außen (§ 118 S. 1 AO).\n▸ Die Prüfungsanordnung bestimmt den Umfang der Außenprüfung und ist mit Rechtsbehelfsbelehrung zu erteilen (§ 196 AO). Gegen sie ist der Einspruch statthaft (§ 347 Abs. 1 AO).\n▸ Eine unverbindliche Auskunft regelt nichts und ist daher kein Verwaltungsakt.\n\nSpeichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#abgabenordnung"
+  ],
+  "quellen": [
+    "§ 118 S. 1 AO",
+    "§ 196 AO",
+    "§ 347 Abs. 1 AO"
+  ],
+  "slug": "2026-12-24-b3",
+  "kurztitel": "Verwaltungsakt: Liegt überhaupt ein VA vor?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "quizfrage",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Prüfungsanordnung: nur ein Brief"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die Merkmale"
+    },
+    {
+      "art": "schritt",
+      "titel": "Regelung nach außen"
+    },
+    {
+      "art": "schritt",
+      "titel": "Gegenbeispiel"
+    }
+  ],
+  "sprecher": [
+    "Post vom Finanzamt: Anordnung einer Außenprüfung. Nur eine Ankündigung? Falsch. Das ist ein Verwaltungsakt, und du kannst Einspruch einlegen.",
+    "Prüfe die Merkmale: hoheitliche Maßnahme einer Behörde, ein Einzelfall, öffentliches Recht.",
+    "Entscheidend ist die Regelung mit Wirkung nach außen. Die Anordnung legt verbindlich fest, dass und was geprüft wird.",
+    "Gegenbeispiel: eine bloße Auskunft am Telefon. Sie regelt nichts, also kein Verwaltungsakt.",
+    "Merke: Ohne Regelung kein Verwaltungsakt, ohne Verwaltungsakt kein Einspruch."
+  ],
+  "dauerS": 40.896,
+  "tempo": 1
+}

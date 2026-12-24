@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-2",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: 12.500 €",
+    "im Jahr"
+  ],
+  "optionen": [
+    "10.000 €",
+    "12.500 €",
+    "25.000 €"
+  ],
+  "richtig": 1,
+  "text": "Vorjahr nicht überschritten und im laufenden Jahr voraussichtlich auch nicht.",
+  "norm": "§ 1a Abs. 3 Nr. 2 UStG",
+  "pairId": "ust-quiz-ust-2",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Auflösung",
+    "B: 12.500 €",
+    "im Jahr",
+    "10.000 €",
+    "12.500 €",
+    "25.000 €",
+    "Vorjahr nicht überschritten und im laufenden Jahr voraussichtlich auch nicht.",
+    "§ 1a Abs. 3 Nr. 2 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

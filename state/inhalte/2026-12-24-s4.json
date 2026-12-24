@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-2",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Erwerbsschwelle",
+    "Halbunternehmer?"
+  ],
+  "optionen": [
+    "10.000 €",
+    "12.500 €",
+    "25.000 €"
+  ],
+  "pairId": "ust-quiz-ust-2",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Prüfungsfrage",
+    "Erwerbsschwelle",
+    "Halbunternehmer?",
+    "10.000 €",
+    "12.500 €",
+    "25.000 €",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
