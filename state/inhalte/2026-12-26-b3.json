@@ -1,0 +1,61 @@
+{
+  "format": "reel",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-aufb-persg-melzer-2-1",
+  "caption": "Beteiligung an einer KG in der Bilanz der GmbH: Handelsbilanz und Steuerbilanz gehen getrennte Wege. ⚖️\n\n▸ Handelsbilanz: Die Beteiligung ist ein Vermögensgegenstand, Ansatz höchstens mit den Anschaffungskosten (§ 253 Abs. 1 S. 1 HGB).\n▸ Steuerbilanz: Die Beteiligung an einer Mitunternehmerschaft ist kein eigenständiges Wirtschaftsgut; sie wird spiegelbildlich zum Kapitalkonto bei der Personengesellschaft ausgewiesen (Spiegelbildmethode). Der Gewinnanteil fließt über die gesonderte und einheitliche Feststellung ein (§ 15 Abs. 1 S. 1 Nr. 2 EStG; § 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO).\n▸ Folge: keine Teilwertabschreibung auf die Beteiligung; Verluste wirken über den Verlustanteil.\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#personengesellschaften"
+  ],
+  "quellen": [
+    "§ 253 Abs. 1 S. 1 HGB",
+    "§ 15 Abs. 1 S. 1 Nr. 2 EStG",
+    "§ 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO"
+  ],
+  "slug": "2026-12-26-b3",
+  "kurztitel": "Wie bilanziert man eine Beteiligung an einer Personengesellschaft?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "gegensatz",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Beteiligung an der KG"
+    },
+    {
+      "art": "schritt",
+      "titel": "Handelsbilanz"
+    },
+    {
+      "art": "schritt",
+      "titel": "Steuerbilanz"
+    },
+    {
+      "art": "schritt",
+      "titel": "Kein Teilwert"
+    }
+  ],
+  "sprecher": [
+    "Eine GmbH kauft sich für hunderttausend Euro in eine KG ein. Handelsbilanz: hunderttausend. Steuerbilanz: so viel wie das Kapitalkonto.",
+    "Im Handelsrecht ist die Beteiligung ein Vermögensgegenstand, angesetzt mit den Anschaffungskosten.",
+    "Steuerlich ist sie kein eigenes Wirtschaftsgut. Sie spiegelt das Kapital bei der KG, Gewinnanteile kommen über die Feststellung.",
+    "Eine Teilwertabschreibung gibt es darauf nicht. Verluste wirken nur über den Verlustanteil.",
+    "Merke: Handelsrecht Anschaffungskosten, Steuerrecht Spiegelbild."
+  ],
+  "dauerS": 38.174,
+  "tempo": 1
+}

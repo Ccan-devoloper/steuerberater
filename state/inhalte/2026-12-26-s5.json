@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-quiz-persg-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "A: Initiative",
+    "und Risiko"
+  ],
+  "optionen": [
+    "Initiative und Risiko",
+    "Kapital und Haftung",
+    "Geschäftsführung und Gehalt"
+  ],
+  "richtig": 0,
+  "text": "Beides muss da sein. Ist eines schwach, muss das andere stark sein.",
+  "norm": "H 15.8 (1) EStH",
+  "pairId": "persg-quiz-persg-0",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Auflösung",
+    "A: Initiative",
+    "und Risiko",
+    "Initiative und Risiko",
+    "Kapital und Haftung",
+    "Geschäftsführung und Gehalt",
+    "Beides muss da sein. Ist eines schwach, muss das andere stark sein.",
+    "H 15.8 (1) EStH"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

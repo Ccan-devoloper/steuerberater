@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-karte-kst-8",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Organschaft:",
+    "die Zeiten"
+  ],
+  "punkte": [
+    [
+      "Mehrheit der Stimmrechte ab Beginn des Wirtschaftsjahres.",
+      "ok",
+      "§ 14 Abs. 1 S. 1 Nr. 1 KStG"
+    ],
+    [
+      "Vertrag mindestens fünf Jahre, durchgehend gelebt.",
+      "ok",
+      "§ 14 Abs. 1 S. 1 Nr. 3 KStG"
+    ]
+  ],
+  "icon": "tabler:hourglass",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Klausurtipp",
+    "Organschaft:",
+    "die Zeiten",
+    "Mehrheit der Stimmrechte ab Beginn des Wirtschaftsjahres.",
+    "§ 14 Abs. 1 S. 1 Nr. 1 KStG",
+    "Vertrag mindestens fünf Jahre, durchgehend gelebt.",
+    "§ 14 Abs. 1 S. 1 Nr. 3 KStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

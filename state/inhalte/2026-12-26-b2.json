@@ -1,0 +1,83 @@
+{
+  "format": "rechenweg",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-modul-kst-3",
+  "caption": "Spenden und nichtabziehbare Aufwendungen der GmbH: der Rechenweg für Klausur 2.\n\n▸ Nicht abziehbar: Steuern vom Einkommen samt Soli (§ 10 Nr. 2 KStG) und die Hälfte der Aufsichtsratsvergütungen (§ 10 Nr. 4 KStG).\n▸ Spenden für steuerbegünstigte Zwecke sind abziehbar bis 20 % des Einkommens oder 4 ‰ der Summe aus Umsätzen und Löhnen (§ 9 Abs. 1 Nr. 2 S. 1 KStG).\n▸ Maßgeblich ist das Einkommen vor Spendenabzug und vor Verlustabzug (§ 9 Abs. 2 S. 1 KStG).\n▸ Was den Höchstbetrag übersteigt, wird in Folgejahren abgezogen und gesondert festgestellt (§ 9 Abs. 1 Nr. 2 S. 9, 10 KStG).\n\nRechnung: 150.000 € + 30.000 € + 10.000 € + 25.000 € = 215.000 €; Höchstbetrag 43.000 €; Einkommen 190.000 €. Variante mit 50.000 € Spenden: 240.000 € – 48.000 € = 192.000 €, Vortrag 2.000 €.\n\nZum Schluss: §§ 9, 10 KStG zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#körperschaftsteuer"
+  ],
+  "quellen": [
+    "§ 9 Abs. 1 Nr. 2, Abs. 2 S. 1 KStG",
+    "§ 10 Nr. 2, 4 KStG"
+  ],
+  "slug": "2026-12-26-b2",
+  "kurztitel": "Nichtabziehbare Aufwendungen und Spenden",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Rechenweg",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Rechenweg",
+      "text": "Rechenweg · Spenden · der GmbH · § 9 Abs. 1 Nr. 2 KStG · mit Zahlen · + Markier-Guide §§ 9, 10 KStG · Höchstbetrag · 20 % · vom Einkommen",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Der Fall · Jahresüberschuss der GmbH: 150.000 €. · Als Aufwand gebucht: Körperschaftsteuer und Soli 30.000 €, Aufsichtsratsvergütung 20.000 €, Spenden an einen gemeinnützigen Verein 25.000 €. · Wie hoch ist das Einkommen? · Ich bin Ilka, Geschäftsführerin."
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Was zurück muss · Körperschaftsteuer und Soli: nicht abziehbar. · § 10 Nr. 2 KStG · Aufsichtsratsvergütung: zur Hälfte nicht abziehbar. · § 10 Nr. 4 KStG · Spenden erst voll hinzurechnen, dann mit Höchstbetrag abziehen. · § 9 Abs. 2 S. 1 KStG · Drei Korrekturen."
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Einkommen vor Spenden · § 10 Nr. 2, 4 KStG · Jahresüberschuss · 150.000 € · + Körperschaftsteuer, Soli · 30.000 € · + Hälfte Aufsichtsrat · 10.000 € · + Spenden · 25.000 € · Einkommen vor Spenden · 215.000 €"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Spendenabzug · § 9 Abs. 1 Nr. 2 S. 1 Buchst. a KStG · Höchstbetrag 20 % · 43.000 € · Spenden voll abziehbar · – 25.000 € · Einkommen · 190.000 € · Alles abziehbar."
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Falsche Basis · Die 20 % gelten vom Einkommen vor Spenden und vor Verlustabzug. · § 9 Abs. 2 S. 1 KStG · Nicht vom Jahresüberschuss rechnen: Das verschenkt Abzug. · Alternative Grenze: 4 ‰ von Umsätzen plus Löhnen. · § 9 Abs. 1 Nr. 2 S. 1 Buchst. b KStG · Welche Basis?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Jetzt du · Variante: Die GmbH spendet 50.000 € statt 25.000 €. Alles andere bleibt. · Wie hoch sind Einkommen und Spendenvortrag? · Rechnest du mit?"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Lösung · § 9 Abs. 1 Nr. 2 S. 1, 9, 10 KStG · Einkommen vor Spenden · 240.000 € · Abzug höchstens 20 % · – 48.000 € · Einkommen · 192.000 € · Vortrag ins Folgejahr · 2.000 € · Rest kommt später."
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "Einkommen 190.000 € · Variante: 192.000 € und 2.000 € Vortrag · Steuern zurück, · Aufsichtsrat zur Hälfte, · Spenden bis 20 %. · Speichern für Klausur 2 · Von welcher Basis rechnest du die 20 %? · Weiterwischen: §§ 9, 10 KStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Körperschaftsteuer",
+      "text": "§§ 9, 10 KStG (Auszug) · Was? · Grenze · Basis! · KSt, Soli · Aufsichtsrat · Erst zurückrechnen: 215.000 € · dann 20 % als Höchstbetrag"
+    }
+  ]
+}

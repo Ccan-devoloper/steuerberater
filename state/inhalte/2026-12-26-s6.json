@@ -1,0 +1,43 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-modul-erbst-503",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Schenkung mit",
+    "Gegenleistung"
+  ],
+  "norm": "§ 7 Abs. 1 Nr. 1 ErbStG",
+  "punkte": [
+    [
+      "Bereicherung: Steuerwert minus Gegenleistung oder Auflage.",
+      "ok",
+      "R E 7.4 ErbStR"
+    ],
+    [
+      "Nur der freigebige Teil ist Schenkung.",
+      "warn",
+      null
+    ]
+  ],
+  "sichtbareTexte": [
+    "Erbschaftsteuer",
+    "Norm des Tages",
+    "Schenkung mit",
+    "Gegenleistung",
+    "§ 7 Abs. 1 Nr. 1 ErbStG",
+    "Bereicherung: Steuerwert minus Gegenleistung oder Auflage.",
+    "R E 7.4 ErbStR",
+    "Nur der freigebige Teil ist Schenkung."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

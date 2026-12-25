@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-quiz-persg-0",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Wer ist",
+    "Mitunternehmer?"
+  ],
+  "optionen": [
+    "Initiative und Risiko",
+    "Kapital und Haftung",
+    "Geschäftsführung und Gehalt"
+  ],
+  "pairId": "persg-quiz-persg-0",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Prüfungsfrage",
+    "Wer ist",
+    "Mitunternehmer?",
+    "Initiative und Risiko",
+    "Kapital und Haftung",
+    "Geschäftsführung und Gehalt",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

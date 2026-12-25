@@ -1,0 +1,64 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-karte-k3-15",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Teileinkünfte",
+    "im Betrieb"
+  ],
+  "zeilen": [
+    [
+      [
+        "40 %",
+        "a"
+      ],
+      [
+        " steuerfrei,",
+        null
+      ]
+    ],
+    [
+      [
+        "60 %",
+        "b"
+      ],
+      [
+        " der Kosten",
+        null
+      ]
+    ],
+    [
+      [
+        "abziehbar",
+        "c"
+      ],
+      [
+        ".",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 3 Nr. 40, § 3c Abs. 2 EStG",
+  "groesse": 76,
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Merksatz",
+    "Teileinkünfte",
+    "im Betrieb",
+    "40 % steuerfrei,",
+    "60 % der Kosten",
+    "abziehbar.",
+    "§ 3 Nr. 40, § 3c Abs. 2 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

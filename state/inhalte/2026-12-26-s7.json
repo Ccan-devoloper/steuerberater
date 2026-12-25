@@ -1,0 +1,49 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Nach den Feiertagen:",
+    "Probeklausur"
+  ],
+  "punkte": [
+    [
+      "Volle Zeit am Stück, bis zu sechs Stunden.",
+      "ok",
+      "§ 18 Abs. 1 S. 3 DVStB"
+    ],
+    [
+      "Nur zugelassene Hilfsmittel.",
+      "ok",
+      null
+    ],
+    [
+      "Danach selbst korrigieren.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:pencil",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Nach den Feiertagen:",
+    "Probeklausur",
+    "Volle Zeit am Stück, bis zu sechs Stunden.",
+    "§ 18 Abs. 1 S. 3 DVStB",
+    "Nur zugelassene Hilfsmittel.",
+    "Danach selbst korrigieren."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
