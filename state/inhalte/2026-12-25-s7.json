@@ -1,0 +1,49 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "ueberzeile": "Lerntipp",
+  "titel": [
+    "Feiertage:",
+    "klein, aber täglich"
+  ],
+  "punkte": [
+    [
+      "Zwei Einheiten zu 45 Minuten genügen.",
+      "ok",
+      null
+    ],
+    [
+      "Nur wiederholen, nichts Neues.",
+      "ok",
+      null
+    ],
+    [
+      "Morgens lernen, danach feiern.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:gift",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Lerntipp",
+    "Feiertage:",
+    "klein, aber täglich",
+    "Zwei Einheiten zu 45 Minuten genügen.",
+    "Nur wiederholen, nichts Neues.",
+    "Morgens lernen, danach feiern."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

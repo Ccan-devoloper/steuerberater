@@ -1,0 +1,45 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-8",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "§ 15a UStG:",
+    "die Eckdaten"
+  ],
+  "normImTitel": true,
+  "punkte": [
+    [
+      "Zeitraum 5 Jahre, bei Grundstücken 10 Jahre.",
+      "ok",
+      "§ 15a Abs. 1 UStG"
+    ],
+    [
+      "Keine Berichtigung bis 1.000 € Vorsteuer.",
+      "ok",
+      "§ 44 Abs. 1 UStDV"
+    ]
+  ],
+  "icon": "tabler:calendar-stats",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Klausurtipp",
+    "§ 15a UStG:",
+    "die Eckdaten",
+    "Zeitraum 5 Jahre, bei Grundstücken 10 Jahre.",
+    "§ 15a Abs. 1 UStG",
+    "Keine Berichtigung bis 1.000 € Vorsteuer.",
+    "§ 44 Abs. 1 UStDV"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

@@ -1,0 +1,86 @@
+{
+  "format": "kurzvortrag",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-modul-ust-162",
+  "caption": "Kurzvortrag für die mündliche Prüfung: Was ist Entgelt? So baust du 10 Minuten zur Bemessungsgrundlage auf.\n\n1. Einstieg (1 Min.): Bemessen wird nach dem Entgelt (§ 10 Abs. 1 S. 1 UStG).\n2. Entgelt (3 Min.): alles, was den Wert der Gegenleistung bildet, die der Unternehmer vom Leistungsempfänger oder einem Dritten erhält oder erhalten soll, einschließlich unmittelbar preisbezogener Subventionen, abzüglich der geschuldeten Umsatzsteuer (§ 10 Abs. 1 S. 2 UStG).\n3. Durchlaufende Posten (2 Min.): was der Unternehmer in fremdem Namen und auf fremde Rechnung einnimmt und weiterleitet, ist kein Entgelt (§ 10 Abs. 1 S. 4 UStG).\n4. Tausch und tauschähnlicher Umsatz (2 Min.): Begriffe in § 3 Abs. 12 UStG; der Wert jedes Umsatzes gilt als Entgelt für den anderen, die Umsatzsteuer gehört nicht dazu (§ 10 Abs. 2 S. 2, 3 UStG). Beispiel: Transporter im Wert von 11.900 € als Gegenleistung, Entgelt 10.000 €.\n5. Fazit (2 Min.): ein klarer Schlusssatz, Zeit für Nachfragen. Ausblick: Mindestbemessungsgrundlage (§ 10 Abs. 5 UStG).\n\nIn der Prüfung: drei Themen zur Wahl, eine halbe Stunde vor Beginn (§ 26 Abs. 6 DVStB).\n\nZum Schluss: § 10 UStG zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umsatzsteuer"
+  ],
+  "quellen": [
+    "§ 10 Abs. 1 S. 1, 2, 4 UStG",
+    "§ 10 Abs. 2 S. 2, 3 UStG",
+    "§ 3 Abs. 12 UStG",
+    "§ 10 Abs. 5 UStG",
+    "§ 26 Abs. 6 DVStB"
+  ],
+  "slug": "2026-12-25-b2",
+  "kurztitel": "Bemessungsgrundlage: Entgelt, durchlaufende Posten, Tausch und tauschähnlicher Umsatz",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Kurzvortrag",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Kurzvortrag",
+      "text": "Kurzvortrag · Was ist · Entgelt? · § 10 UStG · 10 Minuten · + Markier-Guide § 10 UStG",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Der Fahrplan · Einstieg · 1 Min. · § 10 Abs. 1 S. 1 UStG · Warum die Frage zählt · Entgelt · 3 Min. · § 10 Abs. 1 S. 2 UStG · Durchlaufende Posten · 2 Min. · § 10 Abs. 1 S. 4 UStG · Tausch, Fazit · 4 Min. · § 10 Abs. 2 S. 2, 3 UStG · Am Ende: § 10 UStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Der Einstieg (1 Min.) · Warum die Frage zählt: Erst die Bemessungsgrundlage macht aus dem Umsatz einen Betrag. · Die Regel nennen: bemessen wird nach dem Entgelt. · § 10 Abs. 1 S. 1 UStG · Dann den Fahrplan in einem Satz. · Ich bin Liv, ich trage vor."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Entgelt: 3 Minuten · Alles, was der Empfänger oder ein Dritter für die Leistung aufwendet. · § 10 Abs. 1 S. 2 UStG · Auch Zuschüsse, die direkt mit dem Preis zusammenhängen. · Die Umsatzsteuer selbst gehört nicht dazu. · Ich bin Bent, ich prüfe."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Durchlaufende Posten: 2 Min. · In fremdem Namen und auf fremde Rechnung eingenommen und ausgegeben: kein Entgelt. · § 10 Abs. 1 S. 4 UStG · Typisch: Gebühren, die im Namen des Kunden an Behörden gehen. · Handelt der Unternehmer im eigenen Namen, zählt der Betrag zum Entgelt. · Wessen Name?"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Tausch: 2 Minuten · Tausch: Lieferung gegen Lieferung. Tauschähnlich: sonstige Leistung gegen Leistung. · § 3 Abs. 12 UStG · Der Wert jeder Leistung ist Entgelt für die andere, ohne Umsatzsteuer. · § 10 Abs. 2 S. 2, 3 UStG · Ein Beispiel bitte."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Beispiel im Vortrag · § 3 Abs. 12 S. 2, § 10 Abs. 2 S. 2, 3 UStG · Agentur bekommt Transporter · 11.900 € · Umsatzsteuer heraus (19 %) · – 1.900 € · Entgelt der Agentur · 10.000 € · Wert gegen Wert."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "Fazit: 2 Minuten · Ein Satz: Maßstab ist, was der Empfänger aufwendet, ohne Umsatzsteuer. · Zeit für Nachfragen lassen. · In der Mündlichen keine Richtlinien: alles mit dem Gesetz begründen. · Gut gegliedert."
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "10 Minuten: 1 + 3 + 2 + 4 · Einstieg, Entgelt, Posten, Tausch mit Fazit · Entgelt ohne Steuer, · Posten bleiben draußen, · Tausch: Wert gegen Wert. · Speichern für Klausur 1 · Welches Beispiel bringst du mit? · Weiterwischen: § 10 UStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umsatzsteuer",
+      "text": "§ 10 UStG (Auszug) · Grundsatz · Gegenleistung · netto · Tausch · Daneben: § 10 Abs. 5 UStG · Mindestbemessungsgrundlage bei Nahestehenden"
+    }
+  ]
+}

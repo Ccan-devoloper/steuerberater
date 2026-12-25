@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-4",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: der Zins-",
+    "vorteil"
+  ],
+  "optionen": [
+    "Grundstück unter Wert an die GmbH",
+    "Zinsloses Darlehen an die GmbH",
+    "Verzicht auf werthaltige Forderung"
+  ],
+  "richtig": 1,
+  "text": "Nutzungsvorteile sind nicht einlagefähig.",
+  "norm": "H 8.9 KStH",
+  "pairId": "kst-quiz-kst-4",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Auflösung",
+    "B: der Zins-",
+    "vorteil",
+    "Grundstück unter Wert an die GmbH",
+    "Zinsloses Darlehen an die GmbH",
+    "Verzicht auf werthaltige Forderung",
+    "Nutzungsvorteile sind nicht einlagefähig.",
+    "H 8.9 KStH"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

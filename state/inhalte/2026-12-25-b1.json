@@ -1,0 +1,83 @@
+{
+  "format": "minifall",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-aufb-persg-melzer-1-7",
+  "caption": "Mini-Fall zum ersten Weihnachtstag: Wie viel Gewinn entfällt auf Bodo? Die zweistufige Gewinnermittlung für die Bilanzklausur.\n\n▸ Stufe 1: Der Gewinn der Gesellschaft (Steuerbilanz, ggf. Ergänzungsbilanzen) wird nach dem Gewinnverteilungsschlüssel verteilt (§ 15 Abs. 1 S. 1 Nr. 2 EStG).\n▸ Stufe 2: Vergütungen für Tätigkeit, Darlehen und Überlassung von Wirtschaftsgütern sind gewerbliche Einkünfte des Gesellschafters; dazu kommen seine Sonderbetriebseinnahmen und -ausgaben (§ 15 Abs. 1 S. 1 Nr. 2 EStG).\n▸ Die Einkünfte werden gesondert und einheitlich festgestellt (§ 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO).\n\nLösung: Bodo 80.000 € + 24.000 € – 8.000 € = 96.000 €. Aurelia 120.000 € + 60.000 € = 180.000 €. Gesamtgewinn 276.000 €.\nKlausurfalle: Das Geschäftsführergehalt ist kein Arbeitslohn, sondern Sondervergütung.\n\nZum Schluss: § 15 EStG zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#personengesellschaften"
+  ],
+  "quellen": [
+    "§ 15 Abs. 1 S. 1 Nr. 2 EStG",
+    "§ 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO"
+  ],
+  "slug": "2026-12-25-b1",
+  "kurztitel": "Wie ermittelt man den Gewinn eines Mitunternehmers?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Mini-Fall",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Mini-Fall",
+      "text": "Mini-Fall · Wie viel · für Bodo? · § 15 Abs. 1 S. 1 Nr. 2 EStG · in 2 Stufen · + Markier-Guide § 15 EStG · KG-Gewinn · 200.000 € · + Sonderbereich?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Der Fall · Aurelia (60 %) und Bodo (40 %) betreiben eine KG. Steuerbilanzgewinn: 200.000 €. · Aurelia bekommt 60.000 € Gehalt als Geschäftsführerin. Die KG mietet von Bodo eine Halle für 24.000 €; seine Kosten dafür: 8.000 €. · Ich bin Bodo."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Die Frage · Gehalt und Miete hat die KG als Aufwand gebucht. · Wie hoch ist Bodos Gewinnanteil, und wie hoch der Gewinn der KG insgesamt? · Ich bin Aurelia."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Zwei Stufen · Gesellschaftsebene · § 15 Abs. 1 S. 1 Nr. 2 EStG · Gewinn nach Schlüssel verteilen · Sonderbereich · § 15 Abs. 1 S. 1 Nr. 2 EStG · Vergütungen, Sonderbetriebsausgaben · Feststellen · § 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO · gesondert und einheitlich · Am Ende: § 15 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Lösung für Bodo · § 15 Abs. 1 S. 1 Nr. 2 EStG · 40 % von 200.000 € · 80.000 € · Miete der Halle · + 24.000 € · Sonderbetriebsausgaben · – 8.000 € · Bodos Gewinn · 96.000 € · Miete zählt mit."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Gehalt ist kein Lohn · Aurelias Gehalt mindert den Gewinn der KG, wird aber bei ihr wieder hinzugerechnet. · Keine Einkünfte aus nichtselbständiger Arbeit, sondern aus Gewerbebetrieb. · § 15 Abs. 1 S. 1 Nr. 2 EStG · Kein Arbeitslohn?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Jetzt du · Wie hoch ist Aurelias Gewinnanteil? · Und wie hoch ist der Gewinn der Mitunternehmerschaft insgesamt? · Rechnest du mit?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Lösung · § 15 Abs. 1 S. 1 Nr. 2 EStG · 60 % von 200.000 € · 120.000 € · Gehalt als Sondervergütung · + 60.000 € · Aurelias Gewinn · 180.000 € · Gewinn KG gesamt · 276.000 € · Mehr als 200.000 €!"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Bodo: 96.000 € · Aurelia: 180.000 € · Gesamtgewinn 276.000 € statt 200.000 € · Stufe 1: Anteil am Gewinn, · Stufe 2: Sonderbereich, · Vergütungen zurück. · Speichern für Klausur 3 · Hättest du nur 200.000 € verteilt? · Weiterwischen: § 15 EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "§ 15 Abs. 1 S. 1 Nr. 2 EStG (Auszug) · Stufe 1 · Stufe 2 · Gehalt · Miete · Verfahren: § 180 Abs. 1 S. 1 Nr. 2 Buchst. a AO · Gewinn gesondert und einheitlich feststellen"
+    }
+  ]
+}

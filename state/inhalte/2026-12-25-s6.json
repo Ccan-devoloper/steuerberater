@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-3-12",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Übernahmegewinn",
+    "der GmbH"
+  ],
+  "norm": "§ 12 Abs. 2 UmwStG",
+  "punkte": [
+    [
+      "Grundsatz: bleibt außer Ansatz.",
+      "ok",
+      "§ 12 Abs. 2 S. 1 UmwStG"
+    ],
+    [
+      "Soweit er der eigenen Beteiligung entspricht: § 8b KStG, also 5 % steuerpflichtig.",
+      "warn",
+      "§ 12 Abs. 2 S. 2 UmwStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Umwandlungssteuerrecht",
+    "Norm des Tages",
+    "Übernahmegewinn",
+    "der GmbH",
+    "§ 12 Abs. 2 UmwStG",
+    "Grundsatz: bleibt außer Ansatz.",
+    "§ 12 Abs. 2 S. 1 UmwStG",
+    "Soweit er der eigenen Beteiligung entspricht: § 8b KStG, also 5 % steuerpflichtig.",
+    "§ 12 Abs. 2 S. 2 UmwStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
