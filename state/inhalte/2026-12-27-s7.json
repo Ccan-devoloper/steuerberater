@@ -1,0 +1,48 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Vor Silvester:",
+    "deine Fehlerliste"
+  ],
+  "punkte": [
+    [
+      "Die drei häufigsten Fehler des Jahres notieren.",
+      "ok",
+      null
+    ],
+    [
+      "Zu jedem die passende Norm markieren.",
+      "ok",
+      null
+    ],
+    [
+      "Im Januar genau diese Fälle üben.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:list-details",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtipp",
+    "Vor Silvester:",
+    "deine Fehlerliste",
+    "Die drei häufigsten Fehler des Jahres notieren.",
+    "Zu jedem die passende Norm markieren.",
+    "Im Januar genau diese Fälle üben."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

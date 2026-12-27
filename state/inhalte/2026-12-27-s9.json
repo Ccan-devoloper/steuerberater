@@ -1,0 +1,64 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-modul-ao-306",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Wann ist ein",
+    "Bescheid nichtig?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Schwer",
+        "a"
+      ],
+      [
+        " und",
+        null
+      ]
+    ],
+    [
+      [
+        "offenkundig",
+        "b"
+      ],
+      [
+        " fehlerhaft:",
+        null
+      ]
+    ],
+    [
+      [
+        "nichtig",
+        "c"
+      ],
+      [
+        ", also unwirksam.",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 125 Abs. 1, § 124 Abs. 3 AO",
+  "groesse": 70,
+  "sichtbareTexte": [
+    "Abgabenordnung",
+    "Merksatz",
+    "Wann ist ein",
+    "Bescheid nichtig?",
+    "Schwer und",
+    "offenkundig fehlerhaft:",
+    "nichtig, also unwirksam.",
+    "§ 125 Abs. 1, § 124 Abs. 3 AO"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

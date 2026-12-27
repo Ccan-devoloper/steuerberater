@@ -1,0 +1,84 @@
+{
+  "format": "pruefungsfrage",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-4-11",
+  "caption": "Aufspaltung zur Trennung von Gesellschafterstämmen: Wann geht der Buchwert verloren? Eine Prüfungsfrage für Klausur 3.\n\n▸ Grundvoraussetzung: Auf jede Übernehmerin geht ein Teilbetrieb über (§ 15 Abs. 1 S. 2 UmwStG); dann ist der Buchwertansatz nach § 11 Abs. 2 UmwStG möglich.\n▸ Trennung von Gesellschafterstämmen: Nach der Aufspaltung sind nicht mehr alle Anteilsinhaber an allen übernehmenden Körperschaften beteiligt (BMF vom 02.01.2025, UmwStE Rn. 15.37).\n▸ Dann müssen die Beteiligungen an der übertragenden Körperschaft mindestens fünf Jahre vor dem steuerlichen Übertragungsstichtag bestanden haben (§ 15 Abs. 2 S. 8 UmwStG); Änderungen der Beteiligungshöhe sind unschädlich (Rn. 15.36). Besteht die übertragende Körperschaft noch keine fünf Jahre, ist eine steuerneutrale Trennung grundsätzlich nicht möglich (Rn. 15.38).\n▸ Fehlt der Vorbesitz, gilt der gemeine Wert (§ 11 Abs. 1 UmwStG).\n▸ Daneben: Die Spaltung darf keine Veräußerung an außenstehende Personen vollziehen oder vorbereiten; werden innerhalb von fünf Jahren Anteile von mehr als 20 % des Werts an Außenstehende veräußert, wird das unwiderlegbar vermutet (§ 15 Abs. 2 S. 2–5 UmwStG).\n\nLösung: Rasmus seit März 2023 beteiligt, also kein Buchwert. Variante seit 2019: Buchwert möglich.\n\nZum Schluss: § 15 UmwStG und UmwStE Rn. 15.36–15.38 zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umwandlungssteuerrecht"
+  ],
+  "quellen": [
+    "§ 15 Abs. 1 S. 1, 2, Abs. 2 S. 2–5, 8 UmwStG",
+    "§ 11 Abs. 1, 2 UmwStG",
+    "BMF vom 02.01.2025 (UmwStE), Rn. 15.36–15.38"
+  ],
+  "slug": "2026-12-27-b2",
+  "kurztitel": "Wann verhindert die Trennung von Gesellschafterstämmen den Buchwert?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfungsfrage",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfungsfrage",
+      "text": "Prüfungsfrage · Getrennte · Wege · § 15 Abs. 2 S. 8 UmwStG · Die Frage · + Markier-Guide § 15 + UmwStE · Vorbesitz · 5 Jahre · erfüllt?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Die Klausurfrage · Wanda und Rasmus halten je 50 % an einer GmbH von 2015 mit zwei Teilbetrieben: Restaurant und Hotel. · Rasmus ist erst seit März 2023 beteiligt. · Aufspaltung zum 31.12.2026, jeder bekommt eine GmbH allein. Buchwerte möglich? · Ich bin Wanda."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Erst die Grundvoraussetzung · Auf jede neue GmbH geht ein Teilbetrieb über. · § 15 Abs. 1 S. 2 UmwStG · Damit ist der Buchwert grundsätzlich möglich. · § 15 Abs. 1 S. 1, § 11 Abs. 2 UmwStG · Aber dann die Sperren in Absatz 2 prüfen. · Ich bin Rasmus."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Trennung von Stämmen · Nicht mehr jeder ist an jeder GmbH beteiligt: Die Stämme werden getrennt. · BMF vom 02.01.2025, Rn. 15.37 · Dann müssen alle Beteiligungen mindestens fünf Jahre vor dem Stichtag bestanden haben. · § 15 Abs. 2 S. 8 UmwStG · Fünf Jahre zurück."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Rasmus ist zu kurz dabei · März 2023 bis 31.12.2026: keine fünf Jahre. · Folge: kein Buchwert, die bisherige GmbH setzt den gemeinen Wert an. · § 11 Abs. 1 UmwStG · Nur wegen mir?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Jetzt du · Variante: Beide sind seit 2019 beteiligt. Ein Verkauf ist nicht geplant. · Ist der Buchwert jetzt möglich? · Was meinst du?"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Lösung · Ja: Teilbetriebe liegen vor, Vorbesitz über fünf Jahre. · § 15 Abs. 1 S. 2, Abs. 2 S. 8 UmwStG · Änderungen der Quote innerhalb der Frist schaden nicht. · BMF vom 02.01.2025, Rn. 15.36 · Danach 5 Jahre kein Verkauf an Fremde · § 15 Abs. 2 S. 2–5 UmwStG · Dann klappt es."
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "Rasmus erst seit 2023: gemeiner Wert · Variante seit 2019: Buchwert möglich · Teilbetrieb zuerst, · Stämme getrennt? · 5 Jahre Vorbesitz. · Speichern für Klausur 3 · Hättest du die Vorbesitzzeit geprüft? · Weiterwischen: § 15 + UmwStE markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "§ 15 UmwStG (Auszug) · Teilbetrieb · Stämme · Vorbesitz · Danach 5 Jahre kein Verkauf an Fremde · § 15 Abs. 2 S. 2–5 UmwStG"
+    },
+    {
+      "art": "text",
+      "titel": "Umwandlungssteuerrecht",
+      "text": "UmwStE 2025 (Auszug) · Vorbesitz · Quote egal · getrennt · junge GmbH: nein · Rasmus seit März 2023 dabei · Fünf Jahre bis 31.12.2026 nicht erfüllt"
+    }
+  ]
+}

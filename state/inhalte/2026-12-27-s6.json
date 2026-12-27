@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-4-22",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "183 Tage:",
+    "Lohn bleibt daheim?"
+  ],
+  "norm": "Art. 15 Abs. 2 OECD-MA",
+  "punkte": [
+    [
+      "Höchstens 183 Tage in zwölf Monaten vor Ort.",
+      "ok",
+      "Art. 15 Abs. 2 Buchst. a OECD-MA"
+    ],
+    [
+      "Arbeitgeber und Betriebsstätte nicht im Tätigkeitsstaat.",
+      "warn",
+      "Art. 15 Abs. 2 Buchst. b, c OECD-MA"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Internationales Steuerrecht",
+    "Norm des Tages",
+    "183 Tage:",
+    "Lohn bleibt daheim?",
+    "Art. 15 Abs. 2 OECD-MA",
+    "Höchstens 183 Tage in zwölf Monaten vor Ort.",
+    "Art. 15 Abs. 2 Buchst. a OECD-MA",
+    "Arbeitgeber und Betriebsstätte nicht im Tätigkeitsstaat.",
+    "Art. 15 Abs. 2 Buchst. b, c OECD-MA"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

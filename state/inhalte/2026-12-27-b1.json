@@ -1,0 +1,79 @@
+{
+  "format": "wochenrueckblick",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Alle Klausuren",
+  "themaId": "wochenrueckblick-alle-2026-52",
+  "caption": "Wochenrückblick KW 52: je Klausur die Themen der Weihnachtswoche.\n\nKlausur 1 (AO, USt, ErbSt)\n1. Besteht eine Erklärungspflicht, beginnt die Festsetzungsfrist erst mit Ablauf des Jahres der Abgabe, spätestens mit Ablauf des dritten Jahres nach Entstehung der Steuer (§ 170 Abs. 2 S. 1 Nr. 1 AO); vier Jahre Dauer (§ 169 Abs. 2 S. 1 Nr. 2 AO).\n2. Die Prüfungsanordnung regelt den Umfang der Außenprüfung und ist ein Verwaltungsakt (§§ 118, 196 AO); gegen sie ist der Einspruch statthaft (§ 347 Abs. 1 AO).\n\nKlausur 2 (Ertragsteuern)\n3. Gewerbeverlust: bis 1 Mio. € voll, darüber nur bis 60 % des Gewerbeertrags abziehbar (§ 10a S. 1, 2 GewStG); bei Mitunternehmerschaften nach dem allgemeinen Gewinnverteilungsschlüssel zugerechnet (§ 10a S. 4 GewStG).\n4. Scheidet ein Mitunternehmer aus, entfällt der auf ihn entfallende Verlustabzug (R 10a.3 Abs. 3 S. 9 GewStR).\n5. Tagespauschale: 6 € je Tag mit überwiegender Tätigkeit zu Hause, höchstens 1.260 € im Jahr (§ 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG).\n\nKlausur 3 (Buchführung und Bilanzwesen)\n6. Sieben Jahre lang muss der Einbringende jährlich bis 31.05. nachweisen, wem die Anteile zuzurechnen sind; sonst gelten sie als veräußert, der Einbringungsgewinn I entsteht (§ 22 Abs. 3 S. 1, 2, Abs. 1 UmwStG).\n7. Instandsetzung und Modernisierung innerhalb von drei Jahren nach Anschaffung, die ohne Umsatzsteuer 15 % der Gebäude-Anschaffungskosten übersteigen, sind Herstellungskosten (§ 6 Abs. 1 Nr. 1a S. 1 EStG).\n\nZum Schluss: § 10a GewStG und R 10a.3 Abs. 3 GewStR zum Markieren. Speichern für alle drei Klausuren 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#steuerrecht"
+  ],
+  "quellen": [
+    "§ 170 Abs. 2 S. 1 Nr. 1 AO",
+    "§ 169 Abs. 2 S. 1 Nr. 2 AO",
+    "§§ 118, 196, 347 Abs. 1 AO",
+    "§ 10a S. 1, 2, 4 GewStG",
+    "R 10a.3 Abs. 3 GewStR",
+    "§ 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG",
+    "§ 22 Abs. 1, 3 UmwStG",
+    "§ 6 Abs. 1 Nr. 1a S. 1 EStG"
+  ],
+  "slug": "2026-12-27-b1",
+  "kurztitel": "Alle Klausuren: sieben Themen der Weihnachtswoche",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Wochenrückblick",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Wochenrückblick",
+      "text": "Wochenrückblick · Alle 3 · Klausuren · 7 Themen · + Markier-Guide § 10a + R 10a.3 · DEZEMBER · 27 · Woche 52",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in 3 Klausuren · Klausur 1 · Abgabenordnung · § 170 Abs. 2, § 196 AO · Anlaufhemmung, Prüfungsanordnung · Klausur 2 · GewSt und ESt · § 10a GewStG · § 4 Abs. 5 EStG · Gewerbeverlust, Homeoffice · Klausur 3 · UmwSt und Bilanz · § 22 Abs. 3 UmwStG · § 6 EStG · Nachweisfrist, Sanierung · Am Ende: § 10a + R 10a.3 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 1 · Abgabenordnung · Erklärungspflicht: Frist beginnt erst mit Ablauf des Abgabejahres, spätestens nach drei Jahren. · § 170 Abs. 2 S. 1 Nr. 1 AO · Prüfungsanordnung ist Verwaltungsakt: Einspruch statthaft. · §§ 118, 196, 347 Abs. 1 AO · Wann abgegeben?"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 2 · GewSt und ESt · Gewerbeverlust: über 1 Mio. € nur zu 60 % abziehbar. · § 10a S. 1, 2 GewStG · Scheidet ein Mitunternehmer aus, geht sein Verlustanteil unter. · R 10a.3 Abs. 3 S. 9 GewStR · Homeoffice: 6 € je Tag, höchstens 1.260 € im Jahr. · § 4 Abs. 5 S. 1 Nr. 6c S. 1 EStG · Nicht 70 %!"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Klausur 3 · UmwSt und Bilanz · Nachweis der Anteilszurechnung bis 31.05. vergessen: Anteile gelten als veräußert. · § 22 Abs. 3 S. 1, 2 UmwStG · Sanierung binnen drei Jahren über 15 % netto: anschaffungsnahe Herstellungskosten. · § 6 Abs. 1 Nr. 1a S. 1 EStG · Frist verpasst?"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "Die Woche in allen 3 Klausuren · Verfahren · Ertragsteuern · Bilanz · Abgabe startet die Frist, · 60 % beim Gewerbeverlust, · 31.05. nachweisen, · 15 % netto prüfen. · Speichern für alle 3 Klausuren · Welche Klausur wackelt noch? · Weiterwischen: § 10a + R 10a.3 markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "§ 10a GewStG (Auszug) · Sockel · nicht 70 %! · je Mitunternehmer · Schlüssel · Einkommensteuer: über 1 Mio. € 70 % · Gewerbesteuer: nur 60 %"
+    },
+    {
+      "art": "text",
+      "titel": "Alle Klausuren",
+      "text": "R 10a.3 Abs. 3 GewStR (Auszug) · je Kopf · Gewinnschlüssel · geht unter · Neuer Gesellschafter: Altverlust nur · gegen den Anteil der Altgesellschafter"
+    }
+  ]
+}

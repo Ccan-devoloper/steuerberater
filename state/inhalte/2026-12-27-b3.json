@@ -1,0 +1,60 @@
+{
+  "format": "reel",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-13",
+  "caption": "Kleinunternehmer seit 2025: nicht mehr \"nicht erhoben\", sondern steuerfrei. 🧾\n\n▸ Umsätze eines im Inland ansässigen Kleinunternehmers sind steuerfrei, wenn der Gesamtumsatz im Vorjahr 25.000 € nicht überschritten hat und im laufenden Jahr 100.000 € nicht überschreitet (§ 19 Abs. 1 S. 1 UStG).\n▸ Wird die 100.000-€-Grenze im laufenden Jahr überschritten, endet die Befreiung schon in diesem Jahr.\n▸ Steuerfreie Umsätze schließen den Vorsteuerabzug aus (§ 15 Abs. 2 S. 1 Nr. 1 UStG).\n▸ Verzicht bis Ende Februar des übernächsten Jahres möglich, bindet mindestens fünf Kalenderjahre (§ 19 Abs. 3 UStG).\n\nSpeichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umsatzsteuer"
+  ],
+  "quellen": [
+    "§ 19 Abs. 1 S. 1, Abs. 3 UStG",
+    "§ 15 Abs. 2 S. 1 Nr. 1 UStG"
+  ],
+  "slug": "2026-12-27-b3",
+  "kurztitel": "Kleinunternehmer seit 2025 (§ 19 UStG n. F.)",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "merksatz",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Kleinunternehmer: nicht erhoben"
+    },
+    {
+      "art": "schritt",
+      "titel": "Vorjahr"
+    },
+    {
+      "art": "schritt",
+      "titel": "Laufendes Jahr"
+    },
+    {
+      "art": "schritt",
+      "titel": "Die Kehrseite"
+    }
+  ],
+  "sprecher": [
+    "Kleinunternehmer: Die Steuer wird nur nicht erhoben? Das war einmal. Seit zweitausendfünfundzwanzig sind die Umsätze steuerfrei.",
+    "Erste Grenze: Gesamtumsatz im Vorjahr höchstens fünfundzwanzigtausend Euro.",
+    "Zweite Grenze: im laufenden Jahr nicht über hunderttausend. Wird sie überschritten, endet die Befreiung sofort, nicht erst im Folgejahr.",
+    "Die Kehrseite: steuerfrei heißt kein Vorsteuerabzug. Verzichten geht, bindet aber fünf Jahre.",
+    "Merke: Vorjahr fünfundzwanzig, laufend hundert, steuerfrei ohne Vorsteuer."
+  ],
+  "dauerS": 39.437,
+  "tempo": 1
+}
