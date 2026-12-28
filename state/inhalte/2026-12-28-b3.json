@@ -1,0 +1,61 @@
+{
+  "format": "reel",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-karte-kst-10",
+  "caption": "Erstes Jahr einer neuen GmbH: Welcher Gewinn ist Ausgangsgröße? 🧮\n\n▸ Vor dem notariellen Gesellschaftsvertrag handelt die Vorgründungsgesellschaft. Sie ist weder mit der Vorgesellschaft noch mit der späteren GmbH identisch und – von Ausnahmen abgesehen – nicht körperschaftsteuerpflichtig. Ihr Ergebnis gehört den Gründern (H 1.1 KStH „Vorgründungsgesellschaft“).\n▸ Ab dem Notartermin besteht die Vorgesellschaft. Die Körperschaftsteuerpflicht erstreckt sich bereits auf sie (§ 1 Abs. 1 Nr. 1 KStG; H 1.1 KStH „Beginn der Steuerpflicht“).\n▸ Ausgangsgröße der Einkommensermittlung ist der Gewinn laut Steuerbilanz (R 7.1 Abs. 1 S. 2 Nr. 1 KStR).\n\nBeispiel: −7.000 € vor dem Notartermin bleiben bei den Gründern. Bei der GmbH zählen −3.000 € bis zur Eintragung und +21.000 € danach: Ausgangsgröße 18.000 €.\n\nSpeichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#körperschaftsteuer"
+  ],
+  "quellen": [
+    "§ 1 Abs. 1 Nr. 1 KStG",
+    "H 1.1 KStH",
+    "R 7.1 Abs. 1 S. 2 Nr. 1 KStR"
+  ],
+  "slug": "2026-12-28-b3",
+  "kurztitel": "CS-GmbH Ausgangsgröße",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "rechnung",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Erstes GmbH-Jahr: Was zählt?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Vorgründung"
+    },
+    {
+      "art": "schritt",
+      "titel": "Vorgesellschaft = GmbH"
+    },
+    {
+      "art": "schritt",
+      "titel": "Ausgangsgröße"
+    }
+  ],
+  "sprecher": [
+    "Erstes GmbH-Jahr: minus siebentausend vor dem Notar, plus achtzehntausend danach. Womit rechnet die GmbH?",
+    "Vor dem Notartermin handeln die Gründer. Diese Vorgründungsgesellschaft ist nicht die GmbH. Ihr Verlust bleibt bei den Gründern.",
+    "Ab dem Notartermin zählt die Vorgesellschaft schon zur GmbH: minus dreitausend bis zur Eintragung, plus einundzwanzigtausend danach.",
+    "Ausgangsgröße ist der Steuerbilanzgewinn ab dem Notar: achtzehntausend Euro.",
+    "Merke: Die GmbH rechnet ab dem Notar, nicht früher."
+  ],
+  "dauerS": 39.55,
+  "tempo": 1
+}

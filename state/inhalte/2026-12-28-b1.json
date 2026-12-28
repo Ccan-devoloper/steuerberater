@@ -1,0 +1,87 @@
+{
+  "format": "pruefungsfrage",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-aufb-bil-melzer-11-03",
+  "caption": "Neubau geplant, das alte Grundstück ist schon weg: Wie viel § 6b-Rücklage ist drin? Eine Prüfungsfrage für die Bilanzklausur.\n\n▸ Gewinn ist der Erlös nach Veräußerungskosten abzüglich des Buchwerts im Verkaufszeitpunkt (§ 6b Abs. 2 S. 1 EStG).\n▸ Voraussetzungen u. a.: Gewinnermittlung nach § 4 Abs. 1 oder § 5 EStG und mindestens sechs Jahre ununterbrochen Anlagevermögen einer inländischen Betriebsstätte (§ 6b Abs. 4 S. 1 Nr. 1, 2 EStG).\n▸ Ohne Reinvestition im Veräußerungsjahr: gewinnmindernde Rücklage (§ 6b Abs. 3 S. 1 EStG), nur steuerlich, daher Aufnahme in das besondere Verzeichnis (§ 5 Abs. 1 S. 2 EStG).\n▸ Gewinn aus Grund und Boden darf auf Grund und Boden und auf Gebäude, Gewinn aus Gebäuden nur auf Gebäude übertragen werden (§ 6b Abs. 1 S. 2 Nr. 1, 3 EStG).\n▸ Reinvestitionsfrist vier Wirtschaftsjahre, bei rechtzeitig begonnenem Neubau sechs (§ 6b Abs. 3 S. 2, 3, 5 EStG).\n▸ Auflösung ohne Übertragung: Gewinnzuschlag 6 % für jedes volle Wirtschaftsjahr (§ 6b Abs. 7 EStG).\n\nBeispiel: Rücklage 200.000 €. Kauf eines unbebauten Grundstücks für 150.000 €: Abzug nur 120.000 € (Bodengewinn), 80.000 € bleiben für ein Gebäude stehen.\n\nZum Schluss: § 6b EStG zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#bilanzsteuerrecht"
+  ],
+  "quellen": [
+    "§ 6b Abs. 1 S. 2 Nr. 1, 3 EStG",
+    "§ 6b Abs. 2 S. 1 EStG",
+    "§ 6b Abs. 3 S. 1–3, 5 EStG",
+    "§ 6b Abs. 4 S. 1 Nr. 1, 2 EStG",
+    "§ 6b Abs. 7 EStG",
+    "§ 5 Abs. 1 S. 2 EStG"
+  ],
+  "slug": "2026-12-28-b1",
+  "kurztitel": "Stille Reserven übertragen: Voraussetzungen der § 6b-Rücklage",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfungsfrage",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfungsfrage",
+      "text": "Prüfungsfrage · Grundstück · verkauft · § 6b Abs. 3 EStG · Die Frage · + Markier-Guide § 6b EStG · Gewinn · 200.000 € · Rücklage?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Der Fall · Ines bilanziert und verkauft am 30.06.2026 ihr Lagergrundstück, seit 2012 im Betrieb. · Gewinn: Grund und Boden 120.000 €, Gebäude 80.000 €. Eine Halle ist geplant. · Wie viel Rücklage, und wofür? · Ich bin Ines."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Erst die Voraussetzungen · Gewinn: Erlös nach Kosten minus Buchwert im Verkaufszeitpunkt. · § 6b Abs. 2 S. 1 EStG · Mindestens sechs Jahre ununterbrochen Anlagevermögen einer inländischen Betriebsstätte. · § 6b Abs. 4 S. 1 Nr. 2 EStG · Gewinn per Bilanz ermittelt: bei Ines erfüllt. · § 6b Abs. 4 S. 1 Nr. 1 EStG · Seit 2012 – passt!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Die Rücklage 2026 · § 6b Abs. 3 S. 1 EStG · Gewinn Grund und Boden · 120.000 € · Gewinn Gebäude · 80.000 € · Rücklage höchstens · 200.000 € · In der Handelsbilanz · keine · Erst mal geparkt."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Welcher Gewinn wohin? · Aus Grund und Boden · auf Grund und Boden · § 6b Abs. 1 S. 2 Nr. 1 EStG · auf Gebäude · § 6b Abs. 1 S. 2 Nr. 3 EStG · Aus dem Gebäude · nur auf Gebäude · § 6b Abs. 1 S. 2 Nr. 3 EStG · nie auf Grund und Boden · Nicht alles passt."
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Die Fristen · 2026 · Rücklage bilden · § 6b Abs. 3 S. 1 EStG · bis 2030 · vier Jahre reinvestieren · § 6b Abs. 3 S. 2 EStG · bis 2032 · nur begonnener Neubau · § 6b Abs. 3 S. 3 EStG · sonst · auflösen + 6 % je Jahr · § 6b Abs. 7 EStG"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Jetzt du · 2027 kauft Ines statt der Halle ein unbebautes Grundstück für 150.000 €. · Wie viel Rücklage darf sie abziehen, und was bleibt stehen? · Alles auf den Boden?"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Lösung · Abzug nur 120.000 € aus dem Bodengewinn. Das Grundstück steht mit 30.000 €. · § 6b Abs. 1 S. 2 Nr. 1 EStG · Die 80.000 € aus dem Gebäude bleiben Rücklage für ein Gebäude. · § 6b Abs. 3 S. 2 EStG · 150.000 € abziehen wäre falsch · Nur die 120.000!"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "Rücklage 200.000 €, Abzug 2027: 120.000 € · Rest 80.000 € für ein Gebäude · Sechs Jahre im Betrieb, · Boden geht auf beides, · Gebäude nur auf Gebäude, · sonst 6 % je Jahr. · Speichern für Klausur 3 · Alles abgezogen? · Weiterwischen: § 6b EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Bilanzsteuerrecht",
+      "text": "§ 6b EStG (Auszug) · Boden auf Boden · Ziel für beides · Zuschlag · Fristen: § 6b Abs. 3 S. 2, 3 EStG · vier Jahre, bei Neubau sechs"
+    }
+  ]
+}

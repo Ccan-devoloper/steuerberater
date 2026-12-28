@@ -1,0 +1,87 @@
+{
+  "format": "schema",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-modul-ao-307",
+  "caption": "Ist der Bescheid wirksam bekannt gegeben? Das Prüfschema in fünf Schritten für Klausur 1.\n\n1. Für wen bestimmt: Bekanntgabe an den Beteiligten, für den der Verwaltungsakt bestimmt ist oder der von ihm betroffen wird (§ 122 Abs. 1 S. 1 AO). Wirksam wird er erst mit der Bekanntgabe und mit deren Inhalt (§ 124 Abs. 1 AO).\n2. An wen: an den Steuerpflichtigen oder den Bevollmächtigten; bei schriftlicher oder elektronisch übermittelter Empfangsvollmacht soll an den Bevollmächtigten bekannt gegeben werden (§ 122 Abs. 1 S. 3, 4 AO). Ehegatten: eine Ausfertigung an die gemeinsame Anschrift genügt (§ 122 Abs. 7 S. 1 AO).\n3. Weg: Post (§ 122 Abs. 2 AO), Bereitstellung zum Datenabruf (§ 122a AO) oder Zustellung (§ 122 Abs. 5 AO).\n4. Zugang: Der Bescheid muss in den Machtbereich gelangt sein; ob er gelesen wird, spielt keine Rolle. Bei unverschuldeter Fristversäumnis: Wiedereinsetzung (§ 110 AO).\n5. Zeitpunkt: vierter Tag nach Aufgabe zur Post bzw. nach Bereitstellung, im Zweifel weist die Behörde den Zugang nach (§ 122 Abs. 2 Nr. 1, § 122a Abs. 4 AO). Einspruchsfrist ein Monat (§ 355 Abs. 1 S. 1 AO).\n\nFall: Bescheid trotz Empfangsvollmacht ohne besonderen Grund an den Steuerpflichtigen: Bekanntgabemangel, geheilt durch Weiterleitung an den Bevollmächtigten; die Frist beginnt mit dem nachweislichen Erhalt dort (AEAO zu § 122 Nr. 1.7.4).\n\nZum Schluss: § 122 AO und AEAO zu § 122 Nr. 1.7.4 zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#abgabenordnung"
+  ],
+  "quellen": [
+    "§ 122 Abs. 1, 2, 5, 7 AO",
+    "§ 122a Abs. 1, 4 AO",
+    "§ 124 Abs. 1 AO",
+    "§ 355 Abs. 1 S. 1 AO",
+    "§ 110 AO",
+    "AEAO zu § 122 Nr. 1.7.3, 1.7.4"
+  ],
+  "slug": "2026-12-28-b2",
+  "kurztitel": "Ordnungsgemäße Bekanntgabe: Zugang im Machtbereich des richtigen Empfängers",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · Bescheid · wirksam? · § 122 AO · in 5 Schritten · + Markier-Guide § 122 + AEAO · JANUAR · 15 · Fr · Tag 4",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Bekanntgabe in 5 Schritten · Für wen bestimmt? · § 122 Abs. 1 S. 1 AO · An wen geschickt? · § 122 Abs. 1 S. 3, 4 AO · Auf welchem Weg? · § 122 Abs. 2, § 122a AO · Zugegangen? · im Briefkasten, Lesen egal · Ab welchem Tag? · § 122 Abs. 2 Nr. 1 AO · Am Ende: § 122 AO + AEAO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "1 · Für wen bestimmt? · An den Beteiligten, für den der Bescheid bestimmt ist oder den er betrifft. · § 122 Abs. 1 S. 1 AO · Wirksam erst mit Bekanntgabe, mit deren Inhalt. · § 124 Abs. 1 AO · Ohne Bekanntgabe keine Einspruchsfrist. · § 355 Abs. 1 S. 1 AO · Erst raus, dann gültig."
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "2 · An wen geschickt? · Möglich: an den Steuerpflichtigen selbst oder an den Bevollmächtigten. · § 122 Abs. 1 S. 3 AO · Liegt eine Empfangsvollmacht vor, soll er an den Bevollmächtigten gehen. · § 122 Abs. 1 S. 4 AO · Ehegatten: eine Ausfertigung an die gemeinsame Anschrift genügt. · § 122 Abs. 7 S. 1 AO · Und meine Beraterin?"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "3 und 4 · Weg und Zugang · Post, Datenabruf oder förmliche Zustellung. · § 122 Abs. 2, 5, § 122a Abs. 1 AO · Zugang: Brief im Briefkasten. Lesen ist egal. · Urlaub hält den Zugang nicht auf. Hilft nur Wiedereinsetzung. · § 110 AO · Ich war verreist!"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "5 · Ab wann? · Mo 11.01. · zur Post · Fr 15.01. · bekannt gegeben · § 122 Abs. 2 Nr. 1 AO · Mo 15.02. · Einspruchsfrist endet · § 355 Abs. 1 S. 1 AO · Zweifel · Amt beweist Zugang · § 122 Abs. 2 AO"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Jetzt du · Joon hat seiner Beraterin schriftlich Empfangsvollmacht erteilt. · Das Finanzamt schickt den Bescheid ohne besonderen Grund nur an Joon. · Wann beginnt die Einspruchsfrist? · Gilt das trotzdem?"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Lösung · Satz 4 ohne Grund missachtet: ein Bekanntgabemangel. · § 122 Abs. 1 S. 4 AO · Geheilt, sobald Joon den Bescheid an die Beraterin weiterleitet. · AEAO zu § 122 Nr. 1.7.4 · Die Frist läuft ab dem nachweisbaren Erhalt bei der Beraterin. · AEAO zu § 122 Nr. 1.7.4 · Also weiterleiten!"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "Post Mo 11.01., bekannt gegeben Fr 15.01. · Einspruch bis Mo 15.02. · Richtiger Empfänger, · richtiger Weg, · Zugang im Briefkasten, · vierter Tag zählt. · Speichern für Klausur 1 · Hättest du an die Vollmacht gedacht? · Weiterwischen: § 122 + AEAO markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Abgabenordnung",
+      "text": "§ 122 AO (Auszug) · Inhaltsadressat · Vollmacht · Tag 4 · Beweislast · AEAO zu § 122 Nr. 1.7.4 · ohne Grund · Heilung · Fristbeginn · Datenabruf: § 122a Abs. 4 AO · auch dort gilt der vierte Tag"
+    }
+  ]
+}

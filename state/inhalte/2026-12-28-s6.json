@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-5-06",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Umwandlung:",
+    "fiktiv ausgeschüttet"
+  ],
+  "norm": "§ 7 UmwStG",
+  "punkte": [
+    [
+      "Eigenkapital laut Steuerbilanz minus Einlagekonto nach § 29 Abs. 1 KStG.",
+      "ok",
+      "§ 7 S. 1 UmwStG"
+    ],
+    [
+      "Jeder Anteilseigner nach Quote: Kapitalertrag, auch ohne Übernahmeergebnis.",
+      "warn",
+      "§ 20 Abs. 1 Nr. 1 EStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Umwandlungssteuerrecht",
+    "Norm des Tages",
+    "Umwandlung:",
+    "fiktiv ausgeschüttet",
+    "§ 7 UmwStG",
+    "Eigenkapital laut Steuerbilanz minus Einlagekonto nach § 29 Abs. 1 KStG.",
+    "§ 7 S. 1 UmwStG",
+    "Jeder Anteilseigner nach Quote: Kapitalertrag, auch ohne Übernahmeergebnis.",
+    "§ 20 Abs. 1 Nr. 1 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

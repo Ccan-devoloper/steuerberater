@@ -1,0 +1,49 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Zweiter Anlauf",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "ueberzeile": "Lernstrategie",
+  "titel": [
+    "Zweiter Anlauf:",
+    "Plan bis Oktober"
+  ],
+  "punkte": [
+    [
+      "Bis März: Lücken schließen.",
+      "ok",
+      null
+    ],
+    [
+      "Ab April: jede Woche eine Klausur, sechs Stunden.",
+      "ok",
+      null
+    ],
+    [
+      "Korrekturen nachrechnen.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:calendar-stats",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Zweiter Anlauf",
+    "Lernstrategie",
+    "Zweiter Anlauf:",
+    "Plan bis Oktober",
+    "Bis März: Lücken schließen.",
+    "Ab April: jede Woche eine Klausur, sechs Stunden.",
+    "Korrekturen nachrechnen."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

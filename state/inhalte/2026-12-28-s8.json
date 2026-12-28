@@ -1,0 +1,52 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-karte-ust-14",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "§ 14c UStG:",
+    "zwei Fälle"
+  ],
+  "normImTitel": true,
+  "punkte": [
+    [
+      "Zu hoch: Mehrbetrag geschuldet.",
+      "ok",
+      "§ 14c Abs. 1 S. 1 UStG"
+    ],
+    [
+      "Unberechtigt: ganzer Betrag geschuldet.",
+      "warn",
+      "§ 14c Abs. 2 S. 1 UStG"
+    ],
+    [
+      "Nur an Nichtunternehmer: kein Mehrbetrag.",
+      "ok",
+      "Abschn. 14c.1 Abs. 1a UStAE"
+    ]
+  ],
+  "icon": "tabler:receipt-tax",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Klausurtipp",
+    "§ 14c UStG:",
+    "zwei Fälle",
+    "Zu hoch: Mehrbetrag geschuldet.",
+    "§ 14c Abs. 1 S. 1 UStG",
+    "Unberechtigt: ganzer Betrag geschuldet.",
+    "§ 14c Abs. 2 S. 1 UStG",
+    "Nur an Nichtunternehmer: kein Mehrbetrag.",
+    "Abschn. 14c.1 Abs. 1a UStAE"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
