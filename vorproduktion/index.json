@@ -2044,12 +2044,12 @@
       "normalbetriebGesperrt": true,
       "bilderStatus": "open-peeps-render",
       "renderStatus": "fertig",
-      "renderErzeugtAm": "2026-12-17T07:23:25Z",
+      "renderErzeugtAm": "2026-12-28T08:10:02Z",
       "coverIcons": false,
       "renderer": "open-peeps-v4"
     }
   ],
-  "stand": "2026-12-17T07:23:25Z",
+  "stand": "2026-12-28T08:10:02Z",
   "layoutQuelle": "herrjurist",
   "semantikQuelle": "examenscampus",
   "kostenPolicy": {
