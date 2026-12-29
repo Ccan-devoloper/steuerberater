@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-modul-erbst-507",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "ErbSt-Tarif:",
+    "knapp drüber?"
+  ],
+  "norm": "§ 19 ErbStG",
+  "punkte": [
+    [
+      "Satz aus Wertstufe und Steuerklasse ablesen.",
+      "ok",
+      "§ 19 Abs. 1 ErbStG"
+    ],
+    [
+      "Knapp über einer Grenze: Härteausgleich rechnen.",
+      "warn",
+      "§ 19 Abs. 3 ErbStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Erbschaftsteuer",
+    "Norm des Tages",
+    "ErbSt-Tarif:",
+    "knapp drüber?",
+    "§ 19 ErbStG",
+    "Satz aus Wertstufe und Steuerklasse ablesen.",
+    "§ 19 Abs. 1 ErbStG",
+    "Knapp über einer Grenze: Härteausgleich rechnen.",
+    "§ 19 Abs. 3 ErbStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

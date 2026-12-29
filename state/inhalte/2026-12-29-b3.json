@@ -1,0 +1,64 @@
+{
+  "format": "reel",
+  "fach": "umwst",
+  "klausur": 3,
+  "fachLabel": "Umwandlungssteuerrecht",
+  "themaId": "umwst-aufb-umw-ks-1-01",
+  "caption": "Buchwert fortgeführt = steuerneutral? Leider nein. 🏭\n\n▸ Geht ein Betrieb auf einen anderen Rechtsträger über, liegt ohne Sondernorm eine Veräußerung oder Aufgabe vor (§ 16 Abs. 1, 3 EStG); bei der Kapitalgesellschaft droht die Liquidationsbesteuerung (§ 11 KStG). Dass die Übernehmerin die Buchwerte fortführt, ändert daran nichts.\n▸ Das UmwStG ist die Ausnahme mit eigenem Anwendungsbereich (§ 1 UmwStG): Regelwert ist der gemeine Wert, Buch- oder Zwischenwert nur auf Antrag und unter Voraussetzungen (z. B. § 3 Abs. 1, 2 UmwStG; § 11 Abs. 1, 2 UmwStG).\n▸ Außerhalb des UmwStG helfen nur Einzelnormen, etwa die unentgeltliche Übertragung eines Betriebs zum Buchwert (§ 6 Abs. 3 S. 1 EStG).\n\nSpeichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#umwandlungssteuerrecht"
+  ],
+  "quellen": [
+    "§ 1 UmwStG",
+    "§ 3 Abs. 1, 2 UmwStG",
+    "§ 11 Abs. 1, 2 UmwStG",
+    "§ 16 Abs. 1, 3 EStG",
+    "§ 11 KStG",
+    "§ 6 Abs. 3 S. 1 EStG"
+  ],
+  "slug": "2026-12-29-b3",
+  "kurztitel": "Warum braucht man für steuerneutrale Umwandlungen das UmwStG?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "gegensatz",
+  "hookStil": "kippen",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Buchwerte weiter = neutral?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Der Grundsatz"
+    },
+    {
+      "art": "schritt",
+      "titel": "Das UmwStG"
+    },
+    {
+      "art": "schritt",
+      "titel": "Außerhalb des UmwStG"
+    }
+  ],
+  "sprecher": [
+    "Die Übernehmerin führt die Buchwerte fort, also steuerneutral? Falsch. Ohne Sondernorm werden die Reserven aufgedeckt.",
+    "Wechselt ein Betrieb den Rechtsträger, gilt das als Veräußerung oder Aufgabe. Bei der GmbH droht die Liquidationsbesteuerung.",
+    "Neutral wird es erst über das Umwandlungssteuergesetz: gemeiner Wert als Regel, Buchwert nur auf Antrag.",
+    "Daneben helfen nur Einzelnormen, etwa die unentgeltliche Übertragung eines Betriebs.",
+    "Merke: Erst die Sondernorm, dann der Buchwert."
+  ],
+  "dauerS": 35.545,
+  "tempo": 1
+}

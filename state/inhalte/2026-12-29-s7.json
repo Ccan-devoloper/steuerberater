@@ -1,0 +1,49 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "ueberzeile": "Klausurtechnik",
+  "titel": [
+    "Jede Teilfrage:",
+    "Ergebnis zuerst"
+  ],
+  "punkte": [
+    [
+      "Ein Satz Ergebnis vorweg.",
+      "ok",
+      null
+    ],
+    [
+      "Dann Norm, Merkmale, Betrag.",
+      "ok",
+      null
+    ],
+    [
+      "Auch ohne Endzahl gibt es Teilpunkte.",
+      "ok",
+      null
+    ]
+  ],
+  "icon": "tabler:checklist",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtechnik",
+    "Jede Teilfrage:",
+    "Ergebnis zuerst",
+    "Ein Satz Ergebnis vorweg.",
+    "Dann Norm, Merkmale, Betrag.",
+    "Auch ohne Endzahl gibt es Teilpunkte."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

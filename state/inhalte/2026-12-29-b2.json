@@ -1,0 +1,86 @@
+{
+  "format": "kurzvortrag",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-4-30",
+  "caption": "Kurzvortrag für die mündliche Prüfung: Freistellung oder Anrechnung – was entscheidet der Methodenartikel? Ein Aufbau für 10 Minuten.\n\n1. Einstieg: Wohnsitzstaat und der andere Vertragsstaat greifen auf dieselben Einkünfte zu.\n2. Verteilungsartikel (Art. 6 bis 21 OECD-MA): Darf der andere Staat besteuern?\n3. Freistellung (Art. 23 A Abs. 1 OECD-MA): Die Einkünfte bleiben in Deutschland außer Ansatz, wirken aber über den Progressionsvorbehalt auf den Steuersatz (§ 32b Abs. 1 S. 1 Nr. 3, Abs. 2 S. 1 Nr. 2 EStG).\n4. Anrechnung (Art. 23 B Abs. 1 OECD-MA): Die Einkünfte werden voll erfasst, die abkommensgemäße Auslandsteuer wird angerechnet, höchstens bis zur anteiligen deutschen Steuer (§ 34c Abs. 6 S. 2 i. V. m. Abs. 1 S. 2 bis 5 EStG).\n5. Fazit und Ausblick: Maßgeblich ist das konkrete Abkommen; die Freistellung kann nach § 50d Abs. 9 S. 1 Nr. 1 EStG entfallen.\n\nBeispiel: 60.000 € zu versteuerndes Einkommen, 20.000 € freigestellt → Steuersatz aus 80.000 €, angewendet auf 60.000 €.\n\nZum Schluss: § 32b EStG zum Markieren. Speichern für die mündliche Prüfung 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "Art. 6 bis 21 OECD-MA",
+    "Art. 23 A, 23 B OECD-MA",
+    "§ 32b Abs. 1 S. 1 Nr. 3, Abs. 2 S. 1 Nr. 2 EStG",
+    "§ 34c Abs. 6 S. 2 EStG",
+    "§ 50d Abs. 9 S. 1 Nr. 1 EStG"
+  ],
+  "slug": "2026-12-29-b2",
+  "kurztitel": "Freistellung oder Anrechnung: Was entscheidet der Methodenartikel?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Kurzvortrag",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Kurzvortrag",
+      "text": "Kurzvortrag · Freistellung? · Anrechnung? · Art. 23 A, 23 B OECD-MA · in 10 Minuten · + Markier-Guide § 32b EStG",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Dein Vortrag in 5 Teilen · Einstieg: das Problem · Verteilungsartikel zuerst · Art. 6 bis 21 OECD-MA · Freistellung mit Satz · Art. 23 A OECD-MA, § 32b EStG · Anrechnung mit Grenze · Art. 23 B OECD-MA, § 34c Abs. 6 EStG · Fazit und Ausblick · § 50d Abs. 9 EStG · Am Ende: § 32b EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "1 · Einstieg · Zwei Staaten greifen auf dieselben Einkünfte zu. · Das Abkommen löst das in zwei Stufen. · Leitsatz: Der Verteilungsartikel sagt wer, der Methodenartikel wie. · Erst die Frage stellen."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "2 · Verteilungsartikel · Er klärt, ob der andere Staat besteuern darf. · Art. 6 bis 21 OECD-MA · Erst danach fragt der Wohnsitzstaat, wie er die Doppelbesteuerung beseitigt. · Art. 23 A, 23 B OECD-MA · Nie die Steuerfreiheit direkt aus dem Verteilungsartikel ableiten. · Reihenfolge zeigen!"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "3 und 4 · Die Methoden · Freistellung · Einkünfte bleiben außen vor · Art. 23 A Abs. 1 OECD-MA · Aber sie wirken auf den Steuersatz · § 32b Abs. 1 S. 1 Nr. 3 EStG · Anrechnung · Einkünfte voll erfasst · Art. 23 B Abs. 1 OECD-MA · Auslandsteuer angerechnet, gedeckelt · § 34c Abs. 6 S. 2 EStG · Welches DBA?"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Beispiel für den Vortrag · § 32b Abs. 2 S. 1 Nr. 2 EStG · Zu versteuerndes Einkommen · 60.000 € · Freigestellt (nur für den Satz) · 20.000 € · Steuersatz ermittelt aus · 80.000 € · Satz angewendet auf · 60.000 € · Ein Beispiel, das man frei erzählen kann"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "5 · Fazit und Ausblick · Welche Methode gilt, steht im konkreten Abkommen, nicht im Muster. · Freistellung kann entfallen, wenn der andere Staat das Abkommen anders anwendet. · § 50d Abs. 9 S. 1 Nr. 1 EStG · Schlusssatz: Freistellung schont die Basis, nicht den Steuersatz. · Mit Ausblick enden."
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Deine 10 Minuten · 0–1 · Einstieg, Problem · 1–3 · Verteilungsartikel · 3–6 · Freistellung, Beispiel · 6–8 · Anrechnung · 8–10 · Fazit, Ausblick"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "Freistellung: Basis ohne, Satz mit Auslandseinkünften · Anrechnung: alles erfassen, Auslandsteuer abziehen · Wer darf: Verteilung, · Wie: Methodenartikel, · Freistellung + Satz, · Anrechnung + Grenze. · Speichern für die Mündliche · Welches Thema als Nächstes? · Weiterwischen: § 32b EStG markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Internationales Steuerrecht",
+      "text": "§ 32b EStG (Auszug) · DBA-frei · Rechtsfolge · auch negativ · Mündliche Prüfung: · Gesetz ja, Richtlinien nein"
+    }
+  ]
+}

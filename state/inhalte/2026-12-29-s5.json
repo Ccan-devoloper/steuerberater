@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-quiz-k3-11",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "B: mit der",
+    "Zahlung"
+  ],
+  "optionen": [
+    "Erst mit der Leistung",
+    "Mit der Zahlung",
+    "Mit der Rechnung"
+  ],
+  "richtig": 1,
+  "text": "Genauer: mit Ablauf des Voranmeldungszeitraums, in dem die Anzahlung eingeht.",
+  "norm": "§ 13 Abs. 1 Nr. 1 Buchst. a S. 4 UStG",
+  "pairId": "bilanz-quiz-k3-11",
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Auflösung",
+    "B: mit der",
+    "Zahlung",
+    "Erst mit der Leistung",
+    "Mit der Zahlung",
+    "Mit der Rechnung",
+    "Genauer: mit Ablauf des Voranmeldungszeitraums, in dem die Anzahlung eingeht.",
+    "§ 13 Abs. 1 Nr. 1 Buchst. a S. 4 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
