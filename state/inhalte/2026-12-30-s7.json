@@ -1,0 +1,49 @@
+{
+  "slot": "s7",
+  "art": "tipp",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Klausurtechnik",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "ueberzeile": "Klausurtechnik",
+  "titel": [
+    "Zeit nach",
+    "Punkten planen"
+  ],
+  "punkte": [
+    [
+      "360 Minuten, 100 Punkte: gut 3,5 Minuten je Punkt.",
+      "ok",
+      null
+    ],
+    [
+      "Endzeit an jede Teilaufgabe schreiben.",
+      "ok",
+      null
+    ],
+    [
+      "Überzogen? Abbrechen, weiter.",
+      "warn",
+      null
+    ]
+  ],
+  "icon": "tabler:clock",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Klausurtechnik",
+    "Klausurtechnik",
+    "Zeit nach",
+    "Punkten planen",
+    "360 Minuten, 100 Punkte: gut 3,5 Minuten je Punkt.",
+    "Endzeit an jede Teilaufgabe schreiben.",
+    "Überzogen? Abbrechen, weiter."
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-5",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "A: Mehrbetrag",
+    "geschuldet"
+  ],
+  "optionen": [
+    "Mehrbetrag geschuldet",
+    "Nur 7 % geschuldet",
+    "Kunde schuldet Differenz"
+  ],
+  "richtig": 0,
+  "text": "Bis zur Berichtigung gegenüber dem Kunden; sie wirkt wie eine Entgeltänderung.",
+  "norm": "§ 14c Abs. 1 S. 1, 2 UStG",
+  "pairId": "ust-quiz-ust-5",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Auflösung",
+    "A: Mehrbetrag",
+    "geschuldet",
+    "Mehrbetrag geschuldet",
+    "Nur 7 % geschuldet",
+    "Kunde schuldet Differenz",
+    "Bis zur Berichtigung gegenüber dem Kunden; sie wirkt wie eine Entgeltänderung.",
+    "§ 14c Abs. 1 S. 1, 2 UStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

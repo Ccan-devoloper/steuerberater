@@ -1,0 +1,85 @@
+{
+  "format": "fehlerfalle",
+  "fach": "est",
+  "klausur": 2,
+  "fachLabel": "Einkommensteuer",
+  "themaId": "est-aufb-est-ks2-ve-03",
+  "caption": "Betrieb an die Tochter, Gleichstellungsgeld an den Bruder: Entsteht ein Gewinn? Eine Klausurfalle für Klausur 2.\n\n▸ Gleichstellungsgelder an Geschwister sind Entgelt (BMF vom 13.01.1993, Rn. 7).\n▸ Bei einzelnen Wirtschaftsgütern wird aufgeteilt: unentgeltlicher Teil Entnahme, entgeltlicher Teil Veräußerung; übernommene Schulden sind Entgelt (BMF vom 13.01.1993, Rn. 28, 34).\n▸ Bei einem ganzen Betrieb wird nicht aufgeteilt: Übernommene Betriebsschulden sind kein Entgelt (Rn. 29). Liegt das Entgelt nicht über dem steuerlichen Kapitalkonto, werden die Buchwerte fortgeführt, ein Veräußerungsverlust entsteht nicht (§ 6 Abs. 3 S. 1 EStG; Rn. 38). Liegt es darüber, ist der Erwerb entgeltlich und der Gewinn = Entgelt minus Kapitalkonto (§ 16 Abs. 2 S. 1 EStG; Rn. 35).\n▸ Freibetrag 45.000 € auf Antrag ab 55 oder bei dauernder Berufsunfähigkeit, gekürzt um den Gewinn über 136.000 € (§ 16 Abs. 4 EStG); Tarifermäßigung nach § 34 EStG.\n\nBeispiel: Kapitalkonto 300.000 €. Gleichstellungsgeld 250.000 € → kein Gewinn. Gleichstellungsgeld 420.000 € → Gewinn 120.000 €, Aufstockung der Buchwerte beim Übernehmer.\n\nZum Schluss: §§ 6, 16 EStG und BMF vom 13.01.1993 zum Markieren. Speichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#einkommensteuer"
+  ],
+  "quellen": [
+    "§ 6 Abs. 3 S. 1 EStG",
+    "§ 16 Abs. 2 S. 1, Abs. 4 EStG",
+    "§ 34 EStG",
+    "BMF vom 13.01.1993, BStBl I 1993, 80 (geändert durch BMF vom 26.02.2007, BStBl I 2007, 269), Rn. 7, 28, 29, 34, 35, 38"
+  ],
+  "slug": "2026-12-30-b1",
+  "kurztitel": "Betrieb gegen Abfindung übertragen: Wann entsteht ein Gewinn?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Klausurfalle",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Klausurfalle",
+      "text": "Klausurfalle · Betrieb gegen · Abfindung · § 6 Abs. 3 S. 1 EStG · Gewinn? · + Markier-Guide §§ 6, 16 + BMF · an den Bruder · 250.000 € · Gewinn?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Der Fall · Helga, 60, übergibt ihren Gewerbebetrieb an Tochter Mira. · Kapitalkonto 300.000 €, Verkehrswert 1.000.000 €. · Mira zahlt ihrem Bruder 250.000 € und übernimmt Betriebsschulden von 200.000 €. · Entsteht bei Helga ein Gewinn? · Ich bin Helga."
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Die Falle · Falsch: 25 % entgeltlich, also ein Viertel der Reserven als Gewinn. · So teilt man nur bei einzelnen Wirtschaftsgütern auf. · BMF vom 13.01.1993, Rn. 34 · Genau so hätte ich gerechnet!"
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Wirtschaftsgut oder Betrieb? · Einzelnes Wirtschaftsgut · Aufteilen: Entnahme und Veräußerung · BMF vom 13.01.1993, Rn. 34 · Übernommene Schulden sind Entgelt · BMF vom 13.01.1993, Rn. 28 · Ganzer Betrieb · Entgelt mit dem Kapitalkonto vergleichen · BMF vom 13.01.1993, Rn. 38 · Betriebsschulden sind kein Entgelt · BMF vom 13.01.1993, Rn. 29 · Der Betrieb bleibt ganz."
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Die Lösung · § 6 Abs. 3 S. 1 EStG · Gleichstellungsgeld · 250.000 € · Betriebsschulden · kein Entgelt · Kapitalkonto · 300.000 € · Gewinn bei Helga · 0 € · Mira führt die Buchwerte fort"
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Jetzt du · Variante: Mira zahlt ihrem Bruder 420.000 €. · Wie hoch ist Helgas Gewinn, was hilft ihr, und was gilt bei Mira? · Jetzt über dem Konto."
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "Lösung · Entgelt über dem Kapitalkonto: entgeltlich, Gewinn 120.000 €. · § 16 Abs. 2 S. 1 EStG · Helga ist 60: Freibetrag 45.000 € auf Antrag, Rest ermäßigt besteuert. · § 16 Abs. 4, § 34 EStG · Mira stockt die Buchwerte um 120.000 € auf. · BMF vom 13.01.1993, Rn. 35 · Das passt."
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "250.000 €: kein Gewinn, 420.000 €: 120.000 € · Grenze: Kapitalkonto 300.000 € · Betrieb nie aufteilen, · Kapitalkonto als Grenze, · Schulden kein Entgelt, · darüber: § 16, § 34. · Speichern für Klausur 2 · 25 % gerechnet? · Weiterwischen: §§ 6, 16 + BMF markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "§§ 6, 16 EStG (Auszug) · 250.000 €: gratis · Buchwerte · Entgelt · Freibetrag · Weiterwischen: BMF vom 13.01.1993 · Gleichstellungsgeld und Schulden"
+    },
+    {
+      "art": "text",
+      "titel": "Einkommensteuer",
+      "text": "BMF vom 13.01.1993 (Auszug) · Entgelt · Schulden: nein · 420.000 € · 250.000 € · Einzelnes Wirtschaftsgut: aufteilen · BMF vom 13.01.1993, Rn. 34"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slot": "s8",
+  "art": "tipp",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-aufb-persg-melzer-2-7",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Anteil verschenkt,",
+    "Grundstück behalten?"
+  ],
+  "punkte": [
+    [
+      "Wesentliches SBV ins Privatvermögen: kein Buchwert.",
+      "nein",
+      "§ 6 Abs. 3 S. 1 EStG"
+    ],
+    [
+      "SBV bleibt im Betrieb: Buchwert, Beschenkter hält fünf Jahre.",
+      "warn",
+      "§ 6 Abs. 3 S. 2 EStG"
+    ]
+  ],
+  "icon": "tabler:gift",
+  "iconFarbe": "GELB",
+  "sichtbareTexte": [
+    "Personengesellschaften",
+    "Klausurtipp",
+    "Anteil verschenkt,",
+    "Grundstück behalten?",
+    "Wesentliches SBV ins Privatvermögen: kein Buchwert.",
+    "§ 6 Abs. 3 S. 1 EStG",
+    "SBV bleibt im Betrieb: Buchwert, Beschenkter hält fünf Jahre.",
+    "§ 6 Abs. 3 S. 2 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

@@ -1,0 +1,83 @@
+{
+  "format": "schema",
+  "fach": "persg",
+  "klausur": 3,
+  "fachLabel": "Personengesellschaften",
+  "themaId": "persg-aufb-persg-melzer-2-6",
+  "caption": "§ 6b-Gewinn und die KG: Wie viel darf ein Mitunternehmer übertragen? Das Prüfschema in vier Schritten für Klausur 3.\n\n1. Begünstigter Gewinn: Grund und Boden, Gebäude u. a., mindestens sechs Jahre Anlagevermögen einer inländischen Betriebsstätte (§ 6b Abs. 1, 4 S. 1 Nr. 2 EStG). § 6b gilt für den Steuerpflichtigen, also personenbezogen (§ 6b Abs. 1 S. 1 EStG).\n2. Wo ist der Gewinn entstanden? Gewinn im Einzelunternehmen: Übertragung auf eigene Betriebe oder auf Wirtschaftsgüter einer Personengesellschaft, soweit sie dem Steuerpflichtigen als Mitunternehmer zuzurechnen sind (R 6b.2 Abs. 6 S. 1 EStR). Gewinn der Personengesellschaft: Übertragung auf eigene Wirtschaftsgüter eines Mitunternehmers nur, soweit der Gewinn anteilig auf ihn entfällt (R 6b.2 Abs. 7 EStR).\n3. Sperre: Gewerbliche Gewinne nicht auf land- und forstwirtschaftliche oder freiberufliche Betriebe (§ 6b Abs. 4 S. 2 EStG).\n4. Abzug beim begünstigten Mitunternehmer, nicht übertragbarer Rest als Rücklage (§ 6b Abs. 3 EStG).\n\nBeispiel: Gewinn 100.000 € im Einzelunternehmen, KG kauft Grundstück für 150.000 €, Beteiligung 40 % → Abzug 60.000 € in der Ergänzungsbilanz, 40.000 € Rücklage. Variante: KG-Gewinn 80.000 € → 32.000 € auf das Einzelunternehmen.\n\nZum Schluss: R 6b.2 Abs. 6 EStR zum Markieren. Speichern für Klausur 3 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#personengesellschaften"
+  ],
+  "quellen": [
+    "§ 6b Abs. 1 S. 1, Abs. 3, Abs. 4 S. 1 Nr. 2, S. 2 EStG",
+    "R 6b.2 Abs. 6, 7 EStR"
+  ],
+  "slug": "2026-12-30-b2",
+  "kurztitel": "Wie lässt sich eine § 6b-Rücklage bei Mitunternehmern übertragen?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · 6b-Gewinn · und die KG · R 6b.2 Abs. 6, 7 EStR · in 4 Schritten · + Markier-Guide R 6b.2 EStR · Janas Anteil · 40 % · Abzug?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "§ 6b in der KG: 4 Schritte · Gewinn begünstigt? · § 6b Abs. 1, 4 S. 1 EStG · Objekt, sechs Jahre, Bilanz · Wo entstanden? · R 6b.2 Abs. 6, 7 EStR · Einzelbetrieb, KG oder SBV · Wem zuzurechnen? · R 6b.2 Abs. 6 S. 1 EStR · nur der eigene Anteil · Wo abziehen? · § 6b Abs. 3 EStG · Ergänzungsbilanz, Rest Rücklage · Am Ende: R 6b.2 EStR markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Der Fall · Jana bilanziert ihr Einzelunternehmen und hält 40 % an der Hafenlicht KG, beide gewerblich. · 2026 verkauft sie Grund und Boden, Gewinn 100.000 €. Die KG kauft ein Grundstück für 150.000 €. · Wie viel ist übertragbar? · Ich bin Jana."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "1 · Begünstigt? · Grund und Boden, seit 2015 im Betrieb: sechs Jahre erfüllt. · § 6b Abs. 4 S. 1 Nr. 2 EStG · § 6b gilt für den Steuerpflichtigen: Das ist Jana, nicht die KG. · § 6b Abs. 1 S. 1 EStG · Gewerblicher Gewinn darf nicht in einen freiberuflichen Betrieb. · § 6b Abs. 4 S. 2 EStG · Es geht um mich."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "2 · Wo ist der Gewinn entstanden? · Im Einzelunternehmen · auf den eigenen Betrieb · R 6b.2 Abs. 6 S. 1 EStR · auf die KG: nur Janas Anteil · R 6b.2 Abs. 6 S. 1 EStR · In der KG · auf die KG und Sonderbetriebsvermögen · R 6b.2 Abs. 7 EStR · auf eigene Betriebe: nur Gewinnanteil · R 6b.2 Abs. 7 EStR · Hier gilt links."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "3 und 4 · Janas Abzug · R 6b.2 Abs. 6 S. 1 EStR · § 6b Abs. 3 EStG · Gewinn Einzelunternehmen · 100.000 € · Grundstück der KG · 150.000 € · Davon Janas 40 % · 60.000 € · Abzug, Ergänzungsbilanz · 60.000 € · Rest als Rücklage · 40.000 € · Nicht alles bei der KG abziehen"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Jetzt du · Umgekehrt: Die KG verkauft Grund und Boden mit 80.000 € Gewinn. · Jana kauft in ihrem Einzelunternehmen ein Grundstück für 100.000 €. Was darf sie dort abziehen? · Und jetzt andersherum?"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Lösung · Nur ihren Gewinnanteil: 40 % von 80.000 € = 32.000 €. · R 6b.2 Abs. 7 EStR · Beide Betriebe gewerblich: kein Hindernis. · § 6b Abs. 4 S. 2 EStG · Die übrigen 48.000 € stehen den anderen Mitunternehmern zu. · 32.000 € für mich."
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "Abzug 60.000 € bei der KG, 40.000 € Rücklage · Variante: 32.000 € ins Einzelunternehmen · Gewinn je Person, · Anteil am neuen Gut, · Ergänzungsbilanz, · Rest als Rücklage. · Speichern für Klausur 3 · Voll abgezogen? · Weiterwischen: R 6b.2 EStR markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Personengesellschaften",
+      "text": "R 6b.2 Abs. 6 EStR (Auszug) · Ausgang · Sperre! · Ziel KG · nur Anteil · Gewinn der KG selbst: · R 6b.2 Abs. 7 EStR"
+    }
+  ]
+}

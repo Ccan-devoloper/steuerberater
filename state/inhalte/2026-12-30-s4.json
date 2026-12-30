@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "ust",
+  "klausur": 1,
+  "fachLabel": "Umsatzsteuer",
+  "themaId": "ust-quiz-ust-5",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "19 % statt 7 %",
+    "an einen Unternehmer?"
+  ],
+  "optionen": [
+    "Mehrbetrag geschuldet",
+    "Nur 7 % geschuldet",
+    "Kunde schuldet Differenz"
+  ],
+  "pairId": "ust-quiz-ust-5",
+  "sichtbareTexte": [
+    "Umsatzsteuer",
+    "Prüfungsfrage",
+    "19 % statt 7 %",
+    "an einen Unternehmer?",
+    "Mehrbetrag geschuldet",
+    "Nur 7 % geschuldet",
+    "Kunde schuldet Differenz",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

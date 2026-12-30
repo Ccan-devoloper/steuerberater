@@ -1,0 +1,67 @@
+{
+  "slot": "s9",
+  "art": "merksatz",
+  "fach": "ao",
+  "klausur": 1,
+  "fachLabel": "Abgabenordnung",
+  "themaId": "ao-modul-ao-308",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "Bescheid an den",
+    "Steuerberater?"
+  ],
+  "zeilen": [
+    [
+      [
+        "Ohne ",
+        null
+      ],
+      [
+        "Empfangsvollmacht",
+        "a"
+      ]
+    ],
+    [
+      [
+        "kann",
+        "b"
+      ],
+      [
+        " er an ihn,",
+        null
+      ]
+    ],
+    [
+      [
+        "mit ihr ",
+        null
+      ],
+      [
+        "soll",
+        "c"
+      ],
+      [
+        " er an ihn.",
+        null
+      ]
+    ]
+  ],
+  "norm": "§ 122 Abs. 1 S. 3, 4 AO",
+  "sichtbareTexte": [
+    "Abgabenordnung",
+    "Merksatz",
+    "Bescheid an den",
+    "Steuerberater?",
+    "Ohne Empfangsvollmacht",
+    "kann er an ihn,",
+    "mit ihr soll er an ihn.",
+    "§ 122 Abs. 1 S. 3, 4 AO"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

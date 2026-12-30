@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Internationales Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-4-31",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "DBA-frei und",
+    "trotzdem teurer?"
+  ],
+  "norm": "§ 32b EStG",
+  "punkte": [
+    [
+      "Freigestellte Einkünfte erhöhen den Steuersatz.",
+      "warn",
+      "§ 32b Abs. 1 S. 1 Nr. 3 EStG"
+    ],
+    [
+      "Nicht bei bestimmten EU-Einkünften, etwa Vermietung.",
+      "ok",
+      "§ 32b Abs. 1 S. 2 Nr. 3 EStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Internationales Steuerrecht",
+    "Norm des Tages",
+    "DBA-frei und",
+    "trotzdem teurer?",
+    "§ 32b EStG",
+    "Freigestellte Einkünfte erhöhen den Steuersatz.",
+    "§ 32b Abs. 1 S. 1 Nr. 3 EStG",
+    "Nicht bei bestimmten EU-Einkünften, etwa Vermietung.",
+    "§ 32b Abs. 1 S. 2 Nr. 3 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}
