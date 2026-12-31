@@ -1,0 +1,44 @@
+{
+  "slot": "s6",
+  "art": "norm",
+  "fach": "bilanz",
+  "klausur": 3,
+  "fachLabel": "Bilanzsteuerrecht",
+  "themaId": "bilanz-karte-k3-21",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "vGA:",
+    "wo korrigieren?"
+  ],
+  "norm": "§ 8 Abs. 3 S. 2 KStG",
+  "punkte": [
+    [
+      "Bilanz bleibt, Hinzurechnung außerhalb der Bilanz.",
+      "ok",
+      "§ 8 Abs. 3 S. 2 KStG"
+    ],
+    [
+      "Beim Gesellschafter: Kapitalertrag.",
+      "ok",
+      "§ 20 Abs. 1 Nr. 1 S. 2 EStG"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Bilanzsteuerrecht",
+    "Norm des Tages",
+    "vGA:",
+    "wo korrigieren?",
+    "§ 8 Abs. 3 S. 2 KStG",
+    "Bilanz bleibt, Hinzurechnung außerhalb der Bilanz.",
+    "§ 8 Abs. 3 S. 2 KStG",
+    "Beim Gesellschafter: Kapitalertrag.",
+    "§ 20 Abs. 1 Nr. 1 S. 2 EStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

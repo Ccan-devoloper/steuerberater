@@ -1,0 +1,36 @@
+{
+  "slot": "s4",
+  "art": "frage",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-6",
+  "beitragSlot": null,
+  "quellen": null,
+  "frage": [
+    "Streubesitz-Dividende:",
+    "welche Grenze?"
+  ],
+  "optionen": [
+    "Unter 10 % zu Jahresbeginn",
+    "Unter 25 % zum Jahresende",
+    "Unter 1 % im Jahresmittel"
+  ],
+  "pairId": "kst-quiz-kst-6",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Prüfungsfrage",
+    "Streubesitz-Dividende:",
+    "welche Grenze?",
+    "Unter 10 % zu Jahresbeginn",
+    "Unter 25 % zum Jahresende",
+    "Unter 1 % im Jahresmittel",
+    "Auflösung in der nächsten Story"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

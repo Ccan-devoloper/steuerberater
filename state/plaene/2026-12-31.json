@@ -1,0 +1,102 @@
+{
+  "datum": "2026-12-31",
+  "erzeugt": "2026-12-31T01:18:53.002Z",
+  "quelle": "vorproduktion",
+  "providerKostenUsd": 0,
+  "beitraege": [
+    {
+      "slot": "b1",
+      "zeit": "08:30",
+      "format": "anlass",
+      "themaId": "anlass-jahreswechsel-2027",
+      "themaTitel": "Was sich zum 01.01.2027 ändert",
+      "fach": null,
+      "klausur": 0,
+      "status": "geplant"
+    },
+    {
+      "slot": "b2",
+      "zeit": "13:30",
+      "format": "schema",
+      "themaId": "erbst-modul-erbst-529",
+      "themaTitel": "§ 12 BewG vertieft: Fälligkeits-/Tilgungsdarlehen und hoch bzw. niedrig verzinsliche Forderungen",
+      "fach": "erbst",
+      "klausur": 1,
+      "status": "geplant"
+    },
+    {
+      "slot": "b3",
+      "zeit": "19:00",
+      "format": "reel",
+      "themaId": "istr-aufb-istr-gh-4-44",
+      "themaTitel": "Wie viel Auslandssteuer lässt § 34c Abs. 1 EStG anrechnen?",
+      "fach": "istr",
+      "klausur": 2,
+      "status": "geplant"
+    }
+  ],
+  "stories": [
+    {
+      "slot": "s4",
+      "zeit": "07:07",
+      "art": "frage",
+      "themaId": "kst-quiz-kst-6",
+      "status": "geplant"
+    },
+    {
+      "slot": "s5",
+      "zeit": "07:09",
+      "art": "antwort",
+      "themaId": "kst-quiz-kst-6",
+      "status": "geplant"
+    },
+    {
+      "slot": "s1",
+      "zeit": "08:30",
+      "art": "teaser",
+      "beitragSlot": "b1",
+      "status": "geplant"
+    },
+    {
+      "slot": "s6",
+      "zeit": "12:14",
+      "art": "norm",
+      "themaId": "bilanz-karte-k3-21",
+      "status": "geplant"
+    },
+    {
+      "slot": "s2",
+      "zeit": "13:30",
+      "art": "teaser",
+      "beitragSlot": "b2",
+      "status": "geplant"
+    },
+    {
+      "slot": "s7",
+      "zeit": "14:40",
+      "art": "anlass",
+      "status": "geplant"
+    },
+    {
+      "slot": "s8",
+      "zeit": "17:04",
+      "art": "tipp",
+      "themaId": "ust-karte-ust-4",
+      "status": "geplant"
+    },
+    {
+      "slot": "s3",
+      "zeit": "19:00",
+      "art": "teaser",
+      "beitragSlot": "b3",
+      "status": "geplant"
+    },
+    {
+      "slot": "s9",
+      "zeit": "19:12",
+      "art": "merksatz",
+      "themaId": "est-aufb-est-ks2-wl-02",
+      "status": "geplant"
+    }
+  ]
+}

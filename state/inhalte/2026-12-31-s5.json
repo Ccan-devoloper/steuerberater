@@ -1,0 +1,40 @@
+{
+  "slot": "s5",
+  "art": "antwort",
+  "fach": "kst",
+  "klausur": 2,
+  "fachLabel": "Körperschaftsteuer",
+  "themaId": "kst-quiz-kst-6",
+  "beitragSlot": null,
+  "quellen": null,
+  "titel": [
+    "A: unter 10 %",
+    "zu Jahresbeginn"
+  ],
+  "optionen": [
+    "Unter 10 % zu Jahresbeginn",
+    "Unter 25 % zum Jahresende",
+    "Unter 1 % im Jahresmittel"
+  ],
+  "richtig": 0,
+  "text": "Dann ist die Dividende steuerpflichtig. Ein Zukauf von mindestens 10 % gilt als zu Jahresbeginn erfolgt.",
+  "norm": "§ 8b Abs. 4 S. 1, 6 KStG",
+  "pairId": "kst-quiz-kst-6",
+  "sichtbareTexte": [
+    "Körperschaftsteuer",
+    "Auflösung",
+    "A: unter 10 %",
+    "zu Jahresbeginn",
+    "Unter 10 % zu Jahresbeginn",
+    "Unter 25 % zum Jahresende",
+    "Unter 1 % im Jahresmittel",
+    "Dann ist die Dividende steuerpflichtig. Ein Zukauf von mindestens 10 % gilt als zu Jahresbeginn erfolgt.",
+    "§ 8b Abs. 4 S. 1, 6 KStG"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

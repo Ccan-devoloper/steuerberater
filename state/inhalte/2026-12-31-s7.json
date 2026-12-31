@@ -1,0 +1,41 @@
+{
+  "slot": "s7",
+  "art": "anlass",
+  "fach": null,
+  "klausur": 0,
+  "fachLabel": "Steuerberaterexamen",
+  "themaId": null,
+  "beitragSlot": null,
+  "quellen": null,
+  "ueberzeile": "Jahreswechsel",
+  "titel": [
+    "Rechtsstand",
+    "2027"
+  ],
+  "text": "Ab morgen: E-Rechnung über 800.000 € Umsatz, Minijob bis 633 €.",
+  "punkte": [
+    [
+      "Gesetzestexte aktualisieren",
+      "ok"
+    ],
+    [
+      "ESt-Reform: weiter nur Entwurf",
+      "warn"
+    ]
+  ],
+  "sichtbareTexte": [
+    "Steuerberaterexamen",
+    "Jahreswechsel",
+    "Rechtsstand",
+    "2027",
+    "Ab morgen: E-Rechnung über 800.000 € Umsatz, Minijob bis 633 €.",
+    "Gesetzestexte aktualisieren",
+    "ESt-Reform: weiter nur Entwurf"
+  ],
+  "renderer": "open-peeps-v4",
+  "bildStatus": "open-peeps-render",
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "liveVorrangAktiv": true,
+  "regelGeprueft": true
+}

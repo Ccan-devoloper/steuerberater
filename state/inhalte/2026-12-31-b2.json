@@ -1,0 +1,83 @@
+{
+  "format": "schema",
+  "fach": "erbst",
+  "klausur": 1,
+  "fachLabel": "Erbschaftsteuer",
+  "themaId": "erbst-modul-erbst-529",
+  "caption": "Darlehensforderung geerbt: Mit welchem Wert? Das Prüfschema zu § 12 BewG für Klausur 1.\n\n1. Uneinbringliche Forderungen bleiben außer Ansatz (§ 12 Abs. 2 BewG).\n2. Grundsatz: Nennwert, wenn nicht besondere Umstände einen höheren oder geringeren Wert begründen (§ 12 Abs. 1 S. 1 BewG).\n3. Unverzinslich, Laufzeit mehr als ein Jahr, Fälligkeit zu einem bestimmten Zeitpunkt: Abzinsung mit 5,5 % unter Berücksichtigung von Zinseszinsen (§ 12 Abs. 3 BewG). Bei Fälligkeit in einem Betrag: Nennwert mal Vervielfältiger (Tabelle 1), bei Tilgung in Raten: Jahresrate mal Vervielfältiger (Tabelle 2) der gleich lautenden Ländererlasse vom 10.10.2010 (BStBl I 2010 S. 810).\n4. Hohe oder niedrige Verzinsung als besonderer Umstand: nach den Ländererlassen bei unter 3 % oder über 9 %, wenn die Kündbarkeit für mindestens vier Jahre ausgeschlossen ist; Bewertung mit dem Mittelwert aus vor- und nachschüssiger Zahlungsweise (§ 12 Abs. 1 S. 2 BewG).\n\nBeispiel: 50.000 €, zinslos, fällig in vier Jahren → 50.000 € × 0,807 (= 1 : 1,055 hoch 4) = 40.350 €. Fällig in zwei Jahren → × 0,898 = 44.900 €. Fällig in zehn Monaten → Nennwert.\n\nZum Schluss: § 12 BewG und die Ländererlasse vom 10.10.2010 zum Markieren. Speichern für Klausur 1 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#erbschaftsteuer"
+  ],
+  "quellen": [
+    "§ 12 Abs. 1, 2, 3 BewG",
+    "Gleich lautende Ländererlasse vom 10.10.2010, BStBl I 2010 S. 810"
+  ],
+  "slug": "2026-12-31-b2",
+  "kurztitel": "§ 12 BewG vertieft: Fälligkeits-/Tilgungsdarlehen und hoch bzw. niedrig verzinsliche Forderungen",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "coverBadge": "Prüfschema",
+  "folien": [
+    {
+      "art": "titel",
+      "titel": "Prüfschema",
+      "text": "Prüfschema · Darlehen · geerbt · § 12 BewG · in 4 Schritten · + Markier-Guide § 12 + Erlass · zinslos, 4 Jahre · 50.000 € · Wert?",
+      "bild": "op-cover"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Forderung bewerten: 4 Schritte · Einbringlich? · § 12 Abs. 2 BewG · sonst außer Ansatz · Nennwert als Start · § 12 Abs. 1 S. 1 BewG · der Regelfall · Zinslos, über ein Jahr? · § 12 Abs. 3 BewG · mit 5,5 % abzinsen · Zins auffällig? · § 12 Abs. 1 S. 2 BewG · Wert anpassen · Am Ende: § 12 BewG + Erlass markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Der Fall · Lotte erbt von ihrer Tante eine Darlehensforderung: 50.000 €, zinslos, fällig in genau vier Jahren. · Dazu 20.000 € gegen einen früheren Mieter, der vermögenslos ist und nie zahlen wird. · Was setzt Lotte an? · Ich bin Lotte."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "1 und 2 · Einbringlich, Nennwert · Uneinbringliche Forderungen bleiben außer Ansatz: Die 20.000 € fallen weg. · § 12 Abs. 2 BewG · Sonst gilt der Nennwert, wenn keine besonderen Umstände vorliegen. · § 12 Abs. 1 S. 1 BewG · Besonderer Umstand: vier Jahre ohne Zinsen. · Nur was kommt, zählt."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "3 · Abzinsen · § 12 Abs. 3 BewG · Ländererlasse vom 10.10.2010 · Nennwert · 50.000 € · Laufzeit · 4 Jahre · Faktor 1 : 1,055 hoch 4 (Tab. 1) · 0,807 · Ansatz · 40.350 € · In Raten: Jahresrate mal Faktor aus Tabelle 2"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "4 · Hoch oder niedrig verzinst · Ein auffälliger Zins verschiebt den Wert. · § 12 Abs. 1 S. 1 BewG · Verwaltung: unter 3 % oder über 9 %, Kündigung mindestens vier Jahre ausgeschlossen. · Ländererlasse vom 10.10.2010 · Rechnung: Mittel aus vor- und nachschüssiger Zahlung. · § 12 Abs. 1 S. 2 BewG · Selten – aber prüfen."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Jetzt du · Variante 1: Das zinslose Darlehen ist in zwei Jahren fällig, Faktor 0,898. · Variante 2: Es ist schon in zehn Monaten fällig. · Welcher Wert jeweils? · Kurz rechnen."
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "Lösung · Zwei Jahre: 50.000 € mal 0,898 = 44.900 €. · § 12 Abs. 3 BewG · Zehn Monate: Laufzeit nicht über ein Jahr, also Nennwert 50.000 €. · § 12 Abs. 1 S. 1 BewG · Die Ein-Jahres-Grenze zuerst prüfen · Kein Abschlag!"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "4 Jahre zinslos: 50.000 € mal 0,807 = 40.350 € · Bis ein Jahr: Nennwert · Uneinbringlich: null, · Nennwert als Start, · zinslos: 5,5 % ab, · Raten: Jahresrate. · Speichern für Klausur 1 · Jahresgrenze geprüft? · Weiterwischen: § 12 + Erlass markiert"
+    },
+    {
+      "art": "text",
+      "titel": "Erbschaftsteuer",
+      "text": "§ 12 BewG (Auszug) · Regel · null · Voraussetzungen · Zinssatz · Ländererlasse vom 10.10.2010 (Auszug) · 3 % | 9 % · 4 Jahre fest · 0,807 · In Raten: Jahreswert mal Tabelle 2 · Ländererlasse vom 10.10.2010, Tz. 1.2.1"
+    }
+  ]
+}

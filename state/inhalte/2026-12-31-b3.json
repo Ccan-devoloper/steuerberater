@@ -1,0 +1,60 @@
+{
+  "format": "reel",
+  "fach": "istr",
+  "klausur": 2,
+  "fachLabel": "Int. Steuerrecht",
+  "themaId": "istr-aufb-istr-gh-4-44",
+  "caption": "Wie viel Auslandssteuer rechnet Deutschland an? 🌍\n\n▸ Bei unbeschränkt Steuerpflichtigen wird die festgesetzte, gezahlte und um Ermäßigungsansprüche gekürzte ausländische Steuer angerechnet, aber nur auf die deutsche Einkommensteuer, die auf die Einkünfte aus diesem Staat entfällt (§ 34c Abs. 1 S. 1 EStG).\n▸ Diese deutsche Steuer: durchschnittlicher Steuersatz aus der Veranlagung (einschließlich der ausländischen Einkünfte) mal ausländische Einkünfte (§ 34c Abs. 1 S. 2 EStG).\n▸ Bei Einkünften aus mehreren Staaten wird der Höchstbetrag für jeden Staat gesondert berechnet (§ 68a S. 2 EStDV).\n\nBeispiel: 100.000 € zu versteuerndes Einkommen, 30.000 € deutsche Einkommensteuer, Durchschnittssatz 30 %. Auslandseinkünfte 20.000 € → Höchstbetrag 6.000 €. Gezahlte Auslandssteuer 8.000 € → angerechnet 6.000 €, 2.000 € bleiben ohne Anrechnung.\n\nSpeichern für Klausur 2 📌",
+  "hashtags": [
+    "#steuerberaterexamen",
+    "#steuerberaterprüfung",
+    "#examensvorbereitung",
+    "#internationalessteuerrecht"
+  ],
+  "quellen": [
+    "§ 34c Abs. 1 S. 1, 2 EStG",
+    "§ 68a S. 2 EStDV"
+  ],
+  "slug": "2026-12-31-b3",
+  "kurztitel": "Wie viel Auslandssteuer lässt § 34c Abs. 1 EStG anrechnen?",
+  "regelGeprueft": true,
+  "manuellGeprueft": false,
+  "freigabeBetreiber": true,
+  "vorproduktionStatus": "live-freigegeben",
+  "textProviderKostenUsd": 0,
+  "faktencheckProviderKostenUsd": 0,
+  "bildStatus": "open-peeps-render",
+  "renderer": "open-peeps-v4",
+  "liveVorrangAktiv": true,
+  "bild": "op-cover",
+  "reelTyp": "quizfrage",
+  "hookStil": "split",
+  "coverBadge": "Reel",
+  "szenen": [
+    {
+      "art": "hook",
+      "titel": "Auslandssteuer: Wie viel zählt?"
+    },
+    {
+      "art": "schritt",
+      "titel": "Durchschnittssatz"
+    },
+    {
+      "art": "schritt",
+      "titel": "Höchstbetrag"
+    },
+    {
+      "art": "schritt",
+      "titel": "Je Staat"
+    }
+  ],
+  "sprecher": [
+    "Zwanzigtausend Euro Auslandseinkünfte, achttausend Euro Steuer im Ausland gezahlt. Wie viel rechnet Deutschland an?",
+    "Erst der Durchschnittssatz: dreißigtausend Euro deutsche Steuer auf hunderttausend Einkommen, also dreißig Prozent.",
+    "Diesen Satz auf die Auslandseinkünfte: dreißig Prozent von zwanzigtausend sind sechstausend. Das ist der Höchstbetrag.",
+    "Angerechnet werden also sechstausend, und zwar für jeden Staat getrennt.",
+    "Merke: Angerechnet wird höchstens die deutsche Steuer auf diese Einkünfte."
+  ],
+  "dauerS": 34.972,
+  "tempo": 1
+}
