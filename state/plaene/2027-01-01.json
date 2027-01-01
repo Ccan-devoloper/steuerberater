@@ -1,0 +1,104 @@
+{
+  "datum": "2027-01-01",
+  "erzeugt": "2027-01-01T05:44:53.200Z",
+  "anlass": null,
+  "abendAnlass": null,
+  "trocken": false,
+  "beitraege": [
+    {
+      "slot": "b1",
+      "zeit": "09:30",
+      "format": "spickzettel",
+      "themaId": "gewst-aufb-gewst-ks-02",
+      "themaTitel": "Ab wann und bis wann ist ein Betrieb gewerbesteuerpflichtig?",
+      "fach": "gewst",
+      "klausur": 2,
+      "status": "geplant"
+    },
+    {
+      "slot": "b2",
+      "zeit": "17:00",
+      "format": "reel",
+      "themaId": "bilanz-aufb-bil-melzer-8-03",
+      "themaTitel": "Wie werden zweifelhafte und normale Forderungen bewertet?",
+      "fach": "bilanz",
+      "klausur": 3,
+      "lang": false,
+      "status": "geplant"
+    }
+  ],
+  "stories": [
+    {
+      "slot": "s3",
+      "zeit": "07:07",
+      "art": "frage",
+      "themaId": "bilanz-karte-k3-37",
+      "beitragSlot": null,
+      "status": "geplant"
+    },
+    {
+      "slot": "s4",
+      "zeit": "07:07",
+      "art": "antwort",
+      "themaId": "bilanz-karte-k3-37",
+      "beitragSlot": null,
+      "status": "geplant"
+    },
+    {
+      "slot": "s1",
+      "zeit": "09:30",
+      "art": "teaser",
+      "themaId": null,
+      "beitragSlot": "b1",
+      "status": "geplant"
+    },
+    {
+      "slot": "s5",
+      "zeit": "11:15",
+      "art": "norm",
+      "themaId": "istr-aufb-istr-gh-3-12",
+      "beitragSlot": null,
+      "status": "geplant"
+    },
+    {
+      "slot": "s6",
+      "zeit": "13:34",
+      "art": "formel",
+      "themaId": "bilanz-formel-teileinkuenfte",
+      "beitragSlot": null,
+      "status": "geplant"
+    },
+    {
+      "slot": "s7",
+      "zeit": "15:21",
+      "art": "merksatz",
+      "themaId": "ao-modul-ao-301",
+      "beitragSlot": null,
+      "status": "geplant"
+    },
+    {
+      "slot": "s2",
+      "zeit": "17:00",
+      "art": "teaser",
+      "themaId": null,
+      "beitragSlot": "b2",
+      "status": "geplant"
+    },
+    {
+      "slot": "s8",
+      "zeit": "17:45",
+      "art": "begriff",
+      "themaId": "kst-karte-kst-1",
+      "beitragSlot": null,
+      "status": "geplant"
+    },
+    {
+      "slot": "s9",
+      "zeit": "19:40",
+      "art": "fehler",
+      "themaId": "bilanz-aufb-bil-melzer-4-02",
+      "beitragSlot": null,
+      "status": "geplant"
+    }
+  ]
+}
